@@ -9,6 +9,7 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <link rel="stylesheet" href="styleTeori.css">
+<link rel="stylesheet" href="logistisk-vekst.css">
 </head>
 
 <body>
@@ -21,7 +22,7 @@
 <a href="#del-2">Derivasjon av \(\ln u\) og \(e^u\)</a>
 <a href="#del-3">Kjerneregelen</a>
 <a href="#del-4">Produkt- og brøkregelen</a>
-<a href="#del-5">Eksponentiell vekst</a>
+<a href="#del-5">Eksponentiell og logistisk vekst</a>
 </nav>
 
 
@@ -47,7 +48,7 @@
   <li>eksponentiell vekst</li>
   \[   f(x) = a \cdot k^x = a \cdot e^{\ln(k) \cdot x} \;\; \text{ hvor \(k\) er vekstfaktor} \]
   <li>logistisk vekst</li>
-  \[  f(x) = \frac{N}{1 + a \cdot e^{k \cdot x}} \]
+  \[  f(x) = \frac{N}{1 + a \cdot e^{-k \cdot x}} \]
   <img src="logistmod.png" alt="Logistisk modell" style="width: 42%;">
 </ul>
 </section>
@@ -136,7 +137,7 @@
 <section id="del-3">
 <h2>Kjerneregelen</h2>
 <p>Hvis en funksjon har en kjerne, skal vi multiplisere med den deriverte av kjernen når vi deriverer.</p>
-<p>Derivasjonsreglene for ln\(\,u\) og e\(^u\) er eksempler på kjerneregelen</p>
+<p>Derivasjonsreglene for ln\(\,u\) og e\(^u\) er eksempler på kjerneregelen.</p>
 <p>Vi har også kjerneregelen for funksjoner på formen \(f(x)\) = \(u^n\).</p>
 
 <div class="definition">
@@ -224,7 +225,7 @@
 
 <div class="example">
   <h3>Eksempel</h3>
-  <p>I midten av 2026 var verdens befølning 8,3 milliarder. Vi antar at folketallet øker med ca. 1 % per år.</p>
+  <p>I midten av 2026 var verdens befolkning 8,3 milliarder. Vi antar at folketallet øker med ca. 1 % per år.</p>
   <p>Bestem en modell for folketallet \(t\) år etter midten av 2026, og bestem den momentane vekstfarten i midten av 2026 og i midten av 2036.</p>
   <div class="solution"><strong>Løsning</strong>
     <p>Antall milliarder mennesker er gitt ved</p>
@@ -234,7 +235,7 @@
     <p>Vekstfarten i midten av 2026 er</p>
     \[ f'(t) = 8\text{,}3\cdot e^{\ln(1\text{,}01)\cdot0}\cdot\ln(1\text{,}01) \approx 0\text{,}083 \text{ milliarder per år} \]
     <p>Vekstfarten i midten av 2036 er</p>
-    \[ f'(t) = 8\text{,}3\cdot e^{\ln(1\text{,}01)\cdot10}\cdot\ln(1\text{,}01) \approx 0\text{,}091 \text{ milliarder per år} \]
+    \[ f'(10) = 8\text{,}3\cdot e^{\ln(1\text{,}01)\cdot10}\cdot\ln(1\text{,}01) \approx 0\text{,}091 \text{ milliarder per år} \]
   </div>
 </div>
 
@@ -261,6 +262,70 @@
     \[ K(t) = \frac{100}{1+3e^{-0,10\cdot t}} \]
   </div>
 </div>
+
+
+<p>Simpuleringen nedenfor viser hvordan den logistiske modellen endrer seg når vi endrer verdien på parameterne.</p>
+
+<div id="logistisk-vekst">
+
+    <div class="lv-kontroller">
+
+        <!-- Funksjonsuttrykk -->
+
+        <div id="lvFunksjonsuttrykk"></div>
+
+        <!-- N -->
+
+        <label for="lvN">
+            <i>N</i> = <span id="lvNVerdi">80</span>
+        </label>
+
+        <input type="range"
+               id="lvN"
+               min="10"
+               max="100"
+               step="1"
+               value="80">
+
+        <!-- a -->
+
+        <label for="lvA">
+            <i>a</i> = <span id="lvAVerdi">5</span>
+        </label>
+
+        <input type="range"
+               id="lvA"
+               min="1"
+               max="10"
+               step="0.1"
+               value="5">
+
+        <!-- k -->
+
+        <label for="lvK">
+            <i>k</i> = <span id="lvKVerdi">0,3</span>
+        </label>
+
+        <input type="range"
+               id="lvK"
+               min="0.01"
+               max="1"
+               step="0.01"
+               value="0.3">
+
+    </div>
+
+    <div class="lv-grafikk">
+
+        <canvas id="lvCanvas"
+                width="1200"
+                height="800"></canvas>
+
+    </div>
+
+</div>
+
+<script src="logistisk-vekst.js" defer></script>
 </section>
 
 </div>

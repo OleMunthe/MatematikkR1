@@ -9,6 +9,7 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <link rel="stylesheet" href="styleTeori.css">
+<link rel="stylesheet" href="eksponentialfunksjon.css">
 </head>
 
 <body>
@@ -45,11 +46,13 @@
   h(x) \;\;,\;\; x > a
   \end{cases} \]
   <li>grenseverdier</li>
-  \[ \lim_{x \rightarrow a} f(x) = \text{ verdien til }f(x) \text{ når }x \text{ er uendelig nærme }a  \]
+  \[ \lim_{x \rightarrow a} f(x) = \text{ verdien til }f(x) \text{ når }x \text{ er uendelig nær }a  \]
   <li>L'Hôpitals regel</li>
-  \[ \lim_{x \rightarrow a} \frac{f(x)}{g(x)} = \lim_{x \rightarrow a} \frac{f'(x)}{g'(x)} \text{ hvis } f(a) = g(a) = 0, \text{ eller } f(a) \rightarrow \pm \infty \text{ og } g(a) \rightarrow \pm \infty \]
+  \[ \lim_{x \rightarrow a} \frac{f(x)}{g(x)} = \lim_{x \rightarrow a} \frac{f'(x)}{g'(x)}\;,\;\;\;\;\; \text{ hvis } \lim_{x \rightarrow a} f(x) \text{ og } \lim_{x \rightarrow a} g(x) \rightarrow 0 \text{ eller } \infty \]
   <li>definisjonen av den deriverte og grunnleggende derivasjonsregler</li>
   \[  f'(x) = \lim_{h \rightarrow 0} \frac{f(x + h) - f(x)}{h} \;\; \text{ og } \;\; (ax^n + b)' = a\cdot n \cdot x^{n-1} + 0\]
+  <li>derivasjon og \(e^x\) og \(\ln x\)</li>
+  \[  \left(e^x\right)' = e^x \;\;\;\text{ og }\;\;\; \left(\ln x\right)' = \frac{1}{x}  \]
   <li>kontinuitet og deriverbarhet</li>
   \[ 
   f(a) = \lim_{x \rightarrow a^{-}} f(x) = \lim_{x \rightarrow a^{+}} f(x)  \;\; \text{ og } \;\;
@@ -69,9 +72,9 @@
   <h3>Eksempel</h3>
   <img src="Delt.png" alt="Graf til funksjon med delt forskrift" style="width: 70%;">
   <p>Funksjonen har et <strong>delingspunkt</strong> når \(x\) = 2.</p>
-  <p>Når vi nærmer oss punktet nedenfra er funksjonsverdien gitt ved</p>
+  <p>Når vi nærmer oss punktet fra venstre er funksjonsverdien gitt ved</p>
   \[ \lim_{x \rightarrow 2^{-}} f(x) = 2 \]
-  <p>Når vi nærmer oss punktet ovenfra er funksjonsverdien gitt ved</p>
+  <p>Når vi nærmer oss punktet fra høyre er funksjonsverdien gitt ved</p>
   \[ \lim_{x \rightarrow 2^{+}} f(x) = f(2) = 3 \]
 </div>
 <p>Det finnes mange praktiske situasjoner hvor det er aktuelt å bruke funksjoner med delt forskrift, f.eks. i forbindelse med økonomi eller i fysikk.</p>
@@ -96,12 +99,12 @@
 &\lim_{x \rightarrow 3} \left( x + 2 \right) = 3 + 2 = 5\\[1em]
 &\lim_{x \rightarrow 2} \frac{x^2 - 4}{x-2} = \lim_{x \rightarrow 2} \frac{(x-2)(x+2)}{x-2} = \lim_{x \rightarrow 2} (x+2) = 2 + 2 = 4\\[1em]
 &\lim_{x \rightarrow 2} \frac{1}{x-2} \rightarrow \pm \infty \;\text{ (grensen eksisterer ikke)}\\
-&\lim_{x \rightarrow 2^{+}} \frac{1}{x-2} \rightarrow \infty\\
-&\lim_{x \rightarrow 2^{-}} \frac{1}{x-2} \rightarrow -\infty\\
-&\lim_{x \rightarrow 2^{-}} \frac{1}{2-x} \rightarrow \infty\\
+&\lim_{x \rightarrow 2^{+}} \frac{1}{x-2} = \infty\\
+&\lim_{x \rightarrow 2^{-}} \frac{1}{x-2} = -\infty\\
+&\lim_{x \rightarrow 2^{-}} \frac{1}{2-x} = \infty\\
 &\lim_{x \rightarrow \infty} \frac{1}{x-2} = 0 \\
 &\lim_{x \rightarrow \infty} \frac{x}{e^x} = 0 \; \text{ (fordi }x \ll e^{x}\text{ når }x \rightarrow \infty\text{)}\\
-&\lim_{x \rightarrow \infty} \frac{e^x}{x} \rightarrow \infty \; \text{ (fordi }x \ll e^{x}\text{ når }x \rightarrow \infty\text{)}\\
+&\lim_{x \rightarrow \infty} \frac{e^x}{x} = \infty \; \text{ (fordi }x \ll e^{x}\text{ når }x \rightarrow \infty\text{)}\\
 &\lim_{x \rightarrow \infty} \frac{\ln x}{x} = 0 \; \text{ (fordi }\ln x \ll x\text{ når }x \rightarrow \infty\text{)}
 \end{aligned}
 \]
@@ -145,8 +148,22 @@
     <strong>Løsning</strong>
     <p>Vi bruker L'Hôpitals regel for å finne den horisontale:</p>
     \[ y = \lim_{x \rightarrow \infty} \frac{4x - 8}{x + 3} = \lim_{x \rightarrow \infty} \frac{4}{1} = 4 \;\text{ altså }\; \underline{y = 4}\]
-    <p>Den vertikale asymtoten er gitt ved</p>
+    <p>Den vertikale asymptoten er gitt ved</p>
     \[ x + 3 = 0 \;\; \text{altså} \;\; \underline{x = -3} \]
+  </div>
+</div>
+
+<div class="example">
+  <h3>Eksempel</h3>
+  <p>Avgjør om funksjonen har en vertikal asymptote.</p>
+  \[ f(x) = \frac{x^2 - 4}{x - 2} \]
+  <div class="solution">
+    <strong>Løsning</strong>
+    <p>Nevneren har et nullpunkt:</p>
+    \[x - 2 = 0 \;\;\; \Rightarrow \;\;\; x = 2\]
+    <p>Dermed er ikke funksjonen definert når \(x=2\), men funksjonen kan faktoriseres og forkortes:</p>
+\[ f(x) = \frac{(x-2)(x+2)}{x-2} = x + 2 \]
+ Funksjonen har dermed <em>ikke</em> en vertikal asymptote (men den har et "hull" når \(x=2\)). 
   </div>
 </div>
 </section>
@@ -158,7 +175,7 @@
 
 <section id="del-4">
 <h2>Kontinuitet</h2>
-<p>Kontinuerlige funksjoner er funksjoner som ikke "hopper" i definisjonsområdet; Funksjoner vi kan tegne innenfor definisjonsområdet uten å løfte pennen fra arket.</p>
+<p>Kontinuerlige funksjoner er funksjoner som ikke "hopper" i mengdenområdet; Funksjoner vi kan tegne innenfor definisjonsmengden uten å løfte pennen fra arket.</p>
 <div class="example">
   <h3>Eksempel</h3>
   <p>Bestem \(a\) slik at funksjonen nedenfor blir kontinuerlig.</p>
@@ -170,7 +187,7 @@
   </div>
 </div>
 <div class="note">
-  <strong>Merk:</strong> Vi sier at en funksjon er kontinuerlig så lenge den er kontinuerlig innenfor definisjonsområdet. Funksjonen nedenfor er kontinuerlig, selv om den "hopper" når \(x=-3\), siden funksjonen ikke er definert når \(x=-3\). Definisjonsmengden er \(D_f=\mathbb{R}\setminus\{-3\}\).
+  <strong>Merk:</strong> Vi sier at en funksjon er kontinuerlig så lenge den er kontinuerlig innenfor definisjonsmengden. Funksjonen nedenfor er kontinuerlig, selv om den "hopper" når \(x=-3\), siden funksjonen ikke er definert når \(x=-3\). Definisjonsmengden er \(D_f=\mathbb{R}\setminus\{-3\}\).
   <img src="rasj.png" alt="Rasjonal funksjon" style="width: 55%;">
 </div>
 </section>
@@ -184,7 +201,7 @@
 <h2>Derivasjon</h2>
 <div class="definition">
   <h3>Vekstfart</h3>
-  <p>Gjennomsnittlig vekstfarten mellom \((a, f(a))\) og \((b, f(b))\) er</p>
+  <p>Gjennomsnittlig vekstfart mellom \((a, f(a))\) og \((b, f(b))\) er</p>
   \[ \frac{\Delta y}{\Delta x} = \frac{f(b) - f(a)}{b - a} \]
   <p>Momentan vekstfart i et punkt \((a, f(a))\) er definert som</p>
   \[ f'(a) = \lim_{h \rightarrow 0} \frac{f(a+h) - f(a)}{h} = \lim_{h \rightarrow 0} \frac{f(a) - f(a-h)}{h} \]
@@ -251,8 +268,8 @@
 <h2>Tangenter</h2>
 <p>Tangenten til en graf i et punkt \((x_0, f(x_0))\) er en rett linje</p>
 \[ y = ax + b \]
-<p>som tangerer ("toucher") grafen i punktet.</p>
-<p>Stigningstallet til tangente er \(a=f'(x_0)\) og konstantleddet \(b\) finner vi ved å løse likningen</p>
+<p>som tangerer ("toucher") grafen i punktet: Stigningstallet til tangenten er den deriverte i punktet.</p>
+<p>Stigningstallet til tangenten er \(a=f'(x_0)\) og konstantleddet \(b\) finner vi ved å løse likningen</p>
 \[ f(x_0) = a \cdot x_0 + b \]
 <div class="example">
   <h3>Eksempel</h3>
@@ -270,6 +287,64 @@
     \[ \underline{y=-x+5} \]
   </div>
 </div>
+
+<p>Simuleringen nedenfor viser tangenten til funksjonen \(f(x) = e^x\) for ulike \(x\)-verdier. 
+  Legg merke til at stigningstallet til tangenten hele tiden er lik \(y\)-verdien til tangeringspunktet:
+Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
+
+<div id="eksponentialfunksjon">
+
+    <div class="ef-kontroller">
+
+        <div class="ef-funksjon">
+            \(f(x)=e^x\)
+        </div>
+
+        <label for="efX">
+            <i>x</i><sub>0</sub> =
+            <strong id="efXVerdi">1</strong>
+        </label>
+
+        <input type="range"
+               id="efX"
+               min="-2"
+               max="2"
+               step="0.01"
+               value="1">
+
+        <div class="ef-funksjonsverdi">
+            <i>f</i>(<i>x</i><sub>0</sub>) =
+            <span id="efYVerdi"></span>
+        </div>
+
+        <div class="ef-derivert">
+            Stigningstall: 
+            <span id="efStigningstall"></span>
+        </div>
+
+        <div class="ef-tangent">
+
+            <div class="ef-overskrift">
+                Likningen til tangenten:
+            </div>
+
+            <div id="efTangentlikning"></div>
+
+        </div>
+
+    </div>
+
+    <div class="ef-grafikk">
+
+        <canvas id="efCanvas"
+                width="1000"
+                height="1000"></canvas>
+
+    </div>
+
+</div>
+
+<script src="eksponentialfunksjon.js" defer></script>
 </section>
 
 
@@ -291,7 +366,7 @@
     <p>For at stigningstallet skal være det samme må</p>
     \[\begin{aligned}(ax+b)' &= \left(\frac{x^2}{2}\right)'\\a&=x\\a&=2\end{aligned}\]
     <p>For at funksjonen skal være kontinuerlig må</p>
-    \[\begin{aligned}2x+b&=\frac{x^2}{2}\\2\cdot2+b&=\frac{2^2}{2}\\b&=2\end{aligned}\]
+    \[\begin{aligned}2x+b&=\frac{x^2}{2}\\2\cdot2+b&=\frac{2^2}{2}\\b&=-2\end{aligned}\]
   </div>
 </div>
 </section>
@@ -305,8 +380,18 @@
 <h2>Ekstremal- og terrassepunkter</h2>
 <img src="ekstremal.png" alt="Ekstremal- og terrassepunkter" style="width: 42%;">
 <div class="definition">
+<div class="definition">
   <h3>Monotoniegenskaper</h3>
-  <p>Når grafen til en funksjonen stiger og når den synker.</p>
+  <p>
+    Monotoniegenskaper beskriver hvor en
+    funksjon vokser og hvor den avtar.
+  </p>
+  \[
+  \begin{aligned}
+  f'(x) &> 0 \;\Rightarrow\; f \text{ vokser} \\
+  f'(x) &< 0 \;\Rightarrow\; f \text{ avtar}
+  \end{aligned}
+  \]
 </div>
 <div class="example">
   <h3>Eksempel</h3>
@@ -333,8 +418,21 @@
 <h2>Vendepunkter</h2>
 <div class="definition">
   <h3>Vendepunkt</h3>
-  <p>Ekstremalpunktet til den deriverte; \(f''(x)=0\).</p>
+  <p>Ekstremalpunktet til den deriverte; \(f''(x)=0\), og \(f''(x)\) skifter fortegn i punktet.</p>
 </div>
+
+<div class="example">
+  <h3>Eksempel</h3>
+  \[ f(x) =x^4 \]
+  <p>Vis at funksjonen ikke har et vendepunkt.</p>
+  <div class="solution">
+    <strong>Løsning</strong>
+    \[f'(x) = 4x^3 \;\;\; \Rightarrow \;\;\; f''(x) = 12x^2\]
+    <p>Den andrederiverte er null når \(x=0\), men \(f''(O^-) > 0\) og \(f''(O^+) > 0\), så den dobbeltderiverte skifter ikke fortegn.</p>
+  </div>
+</div>
+
+
 <div class="example">
   <h3>Eksempel</h3>
   \[ f(x) = -x^3 + 3x^2 - x + 1 \]

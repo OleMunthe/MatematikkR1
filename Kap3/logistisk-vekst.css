@@ -1,0 +1,114 @@
+#logistisk-vekst {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    max-width: 1000px;
+    margin: 0 auto;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* Kontroller */
+
+#logistisk-vekst .lv-kontroller {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 0 0 230px;
+    gap: 8px;
+}
+
+#logistisk-vekst label {
+    display: block;
+    font-size: 16px;
+}
+
+#logistisk-vekst input[type="range"] {
+    width: 200px;
+    margin: 0 0 12px;
+    cursor: pointer;
+}
+
+
+/* Funksjonsuttrykk */
+
+#logistisk-vekst #lvFunksjonsuttrykk {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-family: "Cambria Math", Georgia, serif;
+    font-size: 21px;
+    font-style: normal;
+
+    color: #2563eb;
+
+    margin-bottom: 20px;
+    white-space: nowrap;
+}
+
+
+/* Brøk */
+
+#logistisk-vekst .lv-brok {
+    display: inline-flex;
+    flex-direction: column;
+
+    text-align: center;
+    vertical-align: middle;
+}
+
+#logistisk-vekst .lv-teller {
+    padding: 4px 8px;
+    border-bottom: 1px solid currentColor;
+}
+
+#logistisk-vekst .lv-nevner {
+    padding: 4px 8px;
+}
+
+#logistisk-vekst sup {
+    font-size: 70%;
+}
+
+
+/* Grafikk */
+
+#logistisk-vekst .lv-grafikk {
+    flex: 1;
+    min-width: 0;
+}
+
+#logistisk-vekst canvas {
+    display: block;
+
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+
+    background: white;
+}
+
+
+/* Mobilvisning */
+
+@media (max-width: 650px) {
+
+    #logistisk-vekst {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #logistisk-vekst .lv-kontroller {
+        flex: none;
+        width: 100%;
+    }
+
+    #logistisk-vekst .lv-grafikk {
+        width: 100%;
+    }
+}
