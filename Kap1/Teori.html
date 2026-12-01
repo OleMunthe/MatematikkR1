@@ -9,6 +9,7 @@
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 
 <link rel="stylesheet" href="styleTeori.css">
+<link rel="stylesheet" href="eksponentialfunksjon.css">
 </head>
 
 <body>
@@ -114,12 +115,43 @@ a^0 &= 1 & a^{-n} &= \frac{1}{a^n} \\
 \]
 </div>
 
+
+
+<div class="videobox no-print">
+    <h3>Video: Utledning/forklaring av potensreglene</h3>
+    <iframe
+        src="https://www.youtube.com/embed/rfeCB0Ai8Zg"
+        title="Utledning av potensreglene"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
+
+
+
 <div class="example">
   <h3>Eksempel</h3>
   \[ \frac{(2a)^{-1} \cdot \left(2^3a^2\right)^2}{\left(2^{-2}a^3\right)^{-2}}
   = \frac{2^{-1}\cdot a^{-1}\cdot2^6\cdot a^4}{2^4\cdot a^{-6}}
   = 2^{-1+6-4}\cdot a^{-1+4+6}
   = 2a^9 \]
+</div>
+
+
+<div class="videobox no-print">
+    <h3>Video: Forenkling av potensuttrykk</h3>
+Videoen går gjennom eksempelet ovenfor.
+    <iframe
+        src="https://www.youtube.com/embed/iQe_ZMirLzE?si=oEvzMw-h9wtQtGyY"
+        title="Forenkling av potensuttrykk"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
 </div>
 
 <div class="definition">
@@ -242,6 +274,60 @@ y-3 &= 5\cdot \sqrt{\frac{x}{7}}  \\
   \[ \left(e^x\right)'=e^x \]
 </div>
 
+<div id="eksponentialfunksjon">
+
+    <div class="ef-kontroller">
+
+        <div class="ef-funksjon">
+            \(f(x)=e^x\)
+        </div>
+
+        <label for="efX">
+            <i>x</i><sub>0</sub> =
+            <strong id="efXVerdi">1</strong>
+        </label>
+
+        <input type="range"
+               id="efX"
+               min="-2"
+               max="2"
+               step="0.01"
+               value="1">
+
+        <div class="ef-funksjonsverdi">
+            <i>f</i>(<i>x</i><sub>0</sub>) =
+            <span id="efYVerdi"></span>
+        </div>
+
+        <div class="ef-derivert">
+            Stigningstall: 
+            <span id="efStigningstall"></span>
+        </div>
+
+        <div class="ef-tangent">
+
+            <div class="ef-overskrift">
+                Likningen til tangenten:
+            </div>
+
+            <div id="efTangentlikning"></div>
+
+        </div>
+
+    </div>
+
+    <div class="ef-grafikk">
+
+        <canvas id="efCanvas"
+                width="1000"
+                height="1000"></canvas>
+
+    </div>
+
+</div>
+
+<script src="eksponentialfunksjon.js" defer></script>
+
 <div class="example">
   <h3>Eksempel</h3>
   <p>Funksjonen \(f\) er gitt ved \(f(x)=5e^x\).</p>
@@ -280,6 +366,8 @@ y-3 &= 5\cdot \sqrt{\frac{x}{7}}  \\
 \log 300 &\approx 2\text{,}48 \;\; \text{ fordi } \;\; 10^{2\text{,}48}\approx300
 \end{aligned}
 \]
+
+
 
 <h3>Den binære logaritmen</h3>
 <div class="definition">
@@ -321,6 +409,19 @@ y-3 &= 5\cdot \sqrt{\frac{x}{7}}  \\
 
 <section id="del-5">
 <h2>Logaritmeregler</h2>
+
+<div class="videobox no-print">
+    <h3>Video: Definisjonen og regnereglene for den Briggske logaritmen</h3>
+    <iframe
+        src="https://www.youtube.com/embed/eaJfW4AsFyE?si=_3ElcW15ZYh7Jz3K"
+        title="Logaritmeregler"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <p>
 Fra definisjonen av logaritmer \(10^{\log x} = x\) og potensregneregler, kan vi utlede tre regneregler for logaritmer.
 <br><br>
@@ -345,6 +446,18 @@ På lignende måte kan vi også utlede de to andre reglene nedenfor.
 \log\left(\frac{a}{b}\right) &= \log a-\log b
 \end{aligned}
 \]
+</div>
+
+<div class="videobox no-print">
+    <h3>Video: Forenkle logaritmeuttrykk</h3>
+    <iframe
+        src="https://www.youtube.com/embed/ycJS0Etm6z8?si=4XuVX1EUamrWffcI"
+        title="Forenkle logaritmeuttrykk"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
 </div>
 
 <div class="example">
@@ -380,6 +493,19 @@ Det er ikke åpenbart hvilket av uttrykkene som er penest. På en prøve vil beg
 <section id="del-6">
 <h2>Logaritme- og eksponentialligninger</h2>
 <h3>Logaritmelikninger</h3>
+
+<div class="videobox no-print">
+    <h3>Video: Logaritmelikning</h3>
+    <iframe
+        src="https://www.youtube.com/embed/FxfhoX2_G-I?si=iNCPJf64a8WI3tDH"
+        title="Logaritmelikning"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <p>Det finnes ikke en bestemt metode vi kan bruke for å løse alle mulige logaritmelikninger,
   men fremgangsmåtene som er brukt i de tre eksemplene nedenfor dekker det viktigste (altså de fleste logaritmelikninger).
 </p>
@@ -443,6 +569,21 @@ x &= e^2
 
 <h2></h2>
 <h3>Eksponentiallikninger</h3>
+
+<div class="videobox no-print">
+    <h3>Video: Eksponential- og logaritmelikninger</h3>
+Videoen viser et eksempel på en enkel eksponentiallikning og et eksempel på en enkel logaritmelikning. 
+Det er lurt å se begge eksemplene, for å se på likhetene og forskjellene i framgangsmåten for å løse disse likningstypene.
+    <iframe
+        src="https://www.youtube.com/embed/iFREdIObIIM?si=F1-n7jRORGliUgU4"
+        title="Eksponential- og logaritmelikninger"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <p>Det finnes ikke en bestemt metode vi kan bruke for å løse alle mulige eksponentialligninger,
   men fremgangsmåtene som er brukt i de to eksemplene nedenfor dekker det viktigste.
 </p>

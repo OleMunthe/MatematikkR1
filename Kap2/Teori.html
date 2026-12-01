@@ -10,6 +10,7 @@
 
 <link rel="stylesheet" href="styleTeori.css">
 <link rel="stylesheet" href="eksponentialfunksjon.css">
+<link rel="stylesheet" href="delt-funksjon.css">
 </head>
 
 <body>
@@ -77,7 +78,79 @@
   <p>Når vi nærmer oss punktet fra høyre er funksjonsverdien gitt ved</p>
   \[ \lim_{x \rightarrow 2^{+}} f(x) = f(2) = 3 \]
 </div>
-<p>Det finnes mange praktiske situasjoner hvor det er aktuelt å bruke funksjoner med delt forskrift, f.eks. i forbindelse med økonomi eller i fysikk.</p>
+
+<p>Simuleringen nedenfor viser funksjonen fra eksempelet over med ulike verdier for delingspunktet.</p>
+
+<div id="delt-funksjon">
+
+    <div class="df-kontroller">
+
+        <div class="df-funksjon">
+
+            <span><i>f</i>(<i>x</i>) =</span>
+
+            <span class="df-klamme">{</span>
+
+            <div class="df-funksjonsdeler">
+
+                <div>
+                    −0,5<i>x</i> + 3,
+                    <span class="df-vilkar">
+                        <i>x</i> &lt;
+                        <span id="dfGrense1">2</span>
+                    </span>
+                </div>
+
+                <div>
+                    −<i>x</i><sup>2</sup> + 5<i>x</i> − 3,
+                    <span class="df-vilkar">
+                        <i>x</i> ≥
+                        <span id="dfGrense2">2</span>
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <label for="dfA">
+            Delingspunkt:
+            <strong>
+                <i>a</i> =
+                <span id="dfAVerdi">2</span>
+            </strong>
+        </label>
+
+        <input type="range"
+               id="dfA"
+               min="0"
+               max="4"
+               step="0.1"
+               value="2">
+
+    </div>
+
+    <div class="df-grafikk">
+
+        <canvas id="dfCanvas"
+                width="1200"
+                height="800"></canvas>
+
+    </div>
+
+</div>
+
+<script src="delt-funksjon.js" defer></script>
+
+<div class="note">
+  <strong>Merk:</strong> I eksempelet over symboliserer en tom sirkel at et punkt såvidt ikke er med i definisjonsmengden, 
+  og en sirkel med farge symboliserer at punktet er med. 
+  Det er også vanlig å bruke en pil ("\(\rightarrow\)"") for å vise at et punkt ikke er med, og en klamme ("[") for å vise at et punkt er med i definisjonsmengden.
+</div>
+
+
+
+<p>Det finnes mange praktiske situasjoner, med plutselige endringer, hvor det er aktuelt å bruke funksjoner med delt forskrift, f.eks. i forbindelse med økonomi eller i fysikk.</p>
 <div class="example">
   <h3>Eksempel</h3>
   <p>Skisse av høydefunksjonen til en ball som spretter:</p>
@@ -140,12 +213,25 @@
   \[ y = \lim_{x \rightarrow \infty} f(x) \]
   <p>Hvis en rasjonal funksjon har en vertikal (loddrett) asymptote er den gitt ved \(x\) = nullpunktet til nevneren.</p>
 </div>
+
+    <div class="videobox no-print">
+    <h3>Video: Rasjonal funksjon</h3>
+    <iframe
+        src="https://www.youtube.com/embed/PN1sTOK7gDI?si=9uvQc138A4BeKQUh"
+        title="Rasjonal funksjon"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <div class="example">
   <h3>Eksempel</h3>
   <p>Bestem den horisontale og vertikale asymptoten til funksjonen</p>
   \[ f(x) = \frac{4x - 8}{x + 3} \]
   <div class="solution">
-    <strong>Løsning</strong>
+    
     <p>Vi bruker L'Hôpitals regel for å finne den horisontale:</p>
     \[ y = \lim_{x \rightarrow \infty} \frac{4x - 8}{x + 3} = \lim_{x \rightarrow \infty} \frac{4}{1} = 4 \;\text{ altså }\; \underline{y = 4}\]
     <p>Den vertikale asymptoten er gitt ved</p>
@@ -158,7 +244,7 @@
   <p>Avgjør om funksjonen har en vertikal asymptote.</p>
   \[ f(x) = \frac{x^2 - 4}{x - 2} \]
   <div class="solution">
-    <strong>Løsning</strong>
+    
     <p>Nevneren har et nullpunkt:</p>
     \[x - 2 = 0 \;\;\; \Rightarrow \;\;\; x = 2\]
     <p>Dermed er ikke funksjonen definert når \(x=2\), men funksjonen kan faktoriseres og forkortes:</p>
@@ -176,12 +262,25 @@
 <section id="del-4">
 <h2>Kontinuitet</h2>
 <p>Kontinuerlige funksjoner er funksjoner som ikke "hopper" i mengdenområdet; Funksjoner vi kan tegne innenfor definisjonsmengden uten å løfte pennen fra arket.</p>
+
+    <div class="videobox no-print">
+    <h3>Video: Kontinuerlige funksjoner</h3>
+    <iframe
+        src="https://www.youtube.com/embed/dETxVugkau8?si=07rEECZaVEKSRwMH"
+        title="Kontinuerlige funksjoner"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <div class="example">
   <h3>Eksempel</h3>
   <p>Bestem \(a\) slik at funksjonen nedenfor blir kontinuerlig.</p>
   <img src="deltfun.png" alt="Delt funksjon" style="width: 60%;">
   <div class="solution">
-    <strong>Løsning</strong>
+    
     <p>Uttrykkene for \(f(x)\) må være like i delingspunktet:</p>
     \[\begin{aligned}(2\cdot 1 - 1)^2 &= \sqrt{1} + a \\ 1 &= 1 + a \\ a &= 0\end{aligned}\]
   </div>
@@ -207,12 +306,30 @@
   \[ f'(a) = \lim_{h \rightarrow 0} \frac{f(a+h) - f(a)}{h} = \lim_{h \rightarrow 0} \frac{f(a) - f(a-h)}{h} \]
   <p>Den momentane vekstfarten kalles den deriverte i punktet.</p>
 </div>
+<br>
+<div class="definition">
+  <h3>Derivasjon</h3>
+  \[ f'(x) = \lim_{h \rightarrow 0} \frac{f(x+h) - f(x)}{h}\]
+</div>
+
+    <div class="videobox no-print">
+    <h3>Video: Definisjonen av den deriverte</h3>
+    <iframe
+        src="https://www.youtube.com/embed/DN6Snysc1NM?si=ftFburgU09s9PEPG"
+        title="Definisjonen av den deriverte"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <div class="example">
   <h3>Eksempel</h3>
   \[ f(x) = x^2 -3x \]
   <p>Hva er gjennomsnittlig vekstfart mellom \((1, f(1))\) og \((3, f(3))\)?<br>Hva er momentan vekstfart når \(x=1\)?</p>
   <div class="solution">
-    <strong>Løsning</strong>
+    
     <img src="vekstNY.png" alt="Illustrasjon av vekstfart" style="width: 72%;">
     <p>Momentan vekstfart:</p>
     \[\begin{aligned}
@@ -222,15 +339,12 @@
     \end{aligned}\]
   </div>
 </div>
-<div class="definition">
-  <h3>Derivasjon</h3>
-  \[ f'(x) = \lim_{h \rightarrow 0} \frac{f(x+h) - f(x)}{h}\]
-</div>
+
 <div class="example">
   <h3>Eksempel</h3>
   <p>Bruk definisjonen til å vise at \(f'(x)=2x-3\) når \(f(x)=x^2-3x\).</p>
   <div class="solution">
-    <strong>Løsning</strong>
+    
     \[\begin{aligned}
     f'(x) &= \lim_{h \rightarrow 0} \frac{f(x+h) - f(x)}{h} \\
     &= \lim_{h \rightarrow 0} \frac{\left((x+h)^2 - 3(x+h)\right) - \left(x^2 - 3x\right)}{h}\\
@@ -240,6 +354,7 @@
     \end{aligned}\]
   </div>
 </div>
+
 <div class="definition">
   <h3>Derivasjonsregler</h3>
   \[\begin{aligned}
@@ -248,6 +363,20 @@
   \left( e^x \right)' &= e^x
   \end{aligned}\]
 </div>
+
+    <div class="videobox no-print">
+    <h3>Video: Derivasjonsregler</h3>
+    Videoen forklarer hva derivasjon er, og den viser derivasjonsreglene fra 1T. I tillegg til disse, må du kunne derivere \(e^x\) og \(\ln x\) (reglene for dette er vist ovenfor).
+    <iframe
+        src="https://www.youtube.com/embed/i4T4XFdVqIo?si=R52Z3zdveCr1nfh6"
+        title="Derivasjonsregler"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <div class="example">
   <h3>Eksempel</h3>
   \[\begin{aligned}
@@ -276,7 +405,7 @@
   <p>Bestem likningen til tangenten i punktet \((2, f(2))\) for funksjonen</p>
   \[ f(x) = -x^3 + 3x^2 - x + 1 \]
   <div class="solution">
-    <strong>Løsning</strong>
+    
     <p>Den deriverte gir</p>
     \[ f'(x) = -3x^2 + 6x - 1 \; \rightarrow \; \underline{a = f'(2)} = -3\cdot 2^2 + 6\cdot 2 - 1 = \underline{-1} \]
     <p>Likningen er dermed</p>
@@ -285,6 +414,24 @@
     \[\begin{aligned}y &= -x+b\\f(-2)&=-(-2)+b\\3&=-2+b\\b&=5\end{aligned}\]
     <p>Dermed er tangenten</p>
     \[ \underline{y=-x+5} \]
+  </div>
+</div>
+
+
+<div class="example">
+  <h3>Eksempel</h3>
+  <p>Bestem likningen til tangenten i punktet \((0, f(0))\) for funksjonen \(f(x) = e^x\).</p>
+
+  <div class="solution">
+    
+    <p>Den deriverte gir</p>
+    \[ f'(x) = e^x \; \rightarrow \; \underline{a = f'(0)} = e^0 = \underline{1} \]
+    <p>Likningen er dermed</p>
+    \[ y = x+b \]
+    <p>hvor konstantleddet \(b\) er gitt ved</p>
+    \[\begin{aligned}y &= x+b\\f(0)&=0+b\\1&= b\end{aligned}\]
+    <p>Dermed er tangenten</p>
+    \[ \underline{y=x+1} \]
   </div>
 </div>
 
@@ -357,12 +504,26 @@ Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
   <h3>Deriverbarhet</h3>
   <p>Et delt funksjonsuttrykk er deriverbart i delingspunktet hvis funksjonen er kontinuerlig og hvis stigningstallet er det samme på begge sider av delingspunktet.</p>
 </div>
+
+    <div class="videobox no-print">
+    <h3>Video: Deriverbarhet</h3>
+    Filmen går gjennom eksempelet som er vist nedenfor (under videoen).
+    <iframe
+        src="https://www.youtube.com/embed/P9BXENJuppo?si=CNB6Iy1ssdRjRqt0"
+        title="Deriverbarhet"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 <div class="example">
   <h3>Eksempel</h3>
   <p>Bestem \(a\) og \(b\) slik at funksjonen blir deriverbar i delingspunktet.</p>
   <img src="deltfun2.png" alt="Delt funksjon som skal gjøres deriverbar" style="width: 63%;">
   <div class="solution">
-    <strong>Løsning</strong>
+    
     <p>For at stigningstallet skal være det samme må</p>
     \[\begin{aligned}(ax+b)' &= \left(\frac{x^2}{2}\right)'\\a&=x\\a&=2\end{aligned}\]
     <p>For at funksjonen skal være kontinuerlig må</p>
@@ -379,7 +540,8 @@ Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
 <section id="del-8">
 <h2>Ekstremal- og terrassepunkter</h2>
 <img src="ekstremal.png" alt="Ekstremal- og terrassepunkter" style="width: 42%;">
-<div class="definition">
+
+
 <div class="definition">
   <h3>Monotoniegenskaper</h3>
   <p>
@@ -393,12 +555,13 @@ Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
   \end{aligned}
   \]
 </div>
+
 <div class="example">
   <h3>Eksempel</h3>
   <p>Bestem monotoniegenskapene og ekstremalpunktene til funksjonen</p>
   \[ f(x) = 2x^3 - 3x^2 - 12x + 6 \]
   <div class="solution">
-    <strong>Løsning</strong>
+    
     <p>Vi lager fortegnsskjema for den deriverte;</p>
     \[\begin{aligned}f'(x)&=0\\6x^2-6x-12&=0\\6\cdot(x^2-x-2)&=0\\6\cdot(x+1)(x-2)&=0\end{aligned}\]
     <img src="ft.png" alt="Fortegnsskjema" style="width: 42%;">
@@ -407,6 +570,19 @@ Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
     <p>B<strong>unnpunkt:</strong> \((2,f(2))=(2,-14)\)</p>
   </div>
 </div>
+
+    <div class="videobox no-print">
+    <h3>Video: Drøfting av tredjegradsfunksjon med fortegnsskjema</h3>
+    <iframe
+        src="https://www.youtube.com/embed/4AiHMLD2jHQ?si=8h-UnJcp9yFYILEB"
+        title="Deriverbarhet"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen>
+    </iframe>
+</div>
+
 </section>
 
 
@@ -418,7 +594,7 @@ Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
 <h2>Vendepunkter</h2>
 <div class="definition">
   <h3>Vendepunkt</h3>
-  <p>Ekstremalpunktet til den deriverte; \(f''(x)=0\), og \(f''(x)\) skifter fortegn i punktet.</p>
+  <p>Ekstremalpunktet til den deriverte; \(f''(x)=0\), hvor også \(f''(x)\) skifter fortegn i punktet.</p>
 </div>
 
 <div class="example">
@@ -426,9 +602,12 @@ Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
   \[ f(x) =x^4 \]
   <p>Vis at funksjonen ikke har et vendepunkt.</p>
   <div class="solution">
-    <strong>Løsning</strong>
+    
     \[f'(x) = 4x^3 \;\;\; \Rightarrow \;\;\; f''(x) = 12x^2\]
     <p>Den andrederiverte er null når \(x=0\), men \(f''(O^-) > 0\) og \(f''(O^+) > 0\), så den dobbeltderiverte skifter ikke fortegn.</p>
+
+    <p>Funksjonen har et bunnpunkt hvor både \(f'(x)\) og \(f''(x)\) er null, men det er ikke et vendepunkt.</p>
+    <img src="x4.png" alt="x^4" style="width: 52%;">
   </div>
 </div>
 
@@ -438,7 +617,7 @@ Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
   \[ f(x) = -x^3 + 3x^2 - x + 1 \]
   <p>Bestem vendepunktet.</p>
   <div class="solution">
-    <strong>Løsning</strong>
+    
     \[\begin{aligned}f'(x)&=-3x^2+6x-1\\f''(x)&=-6x+6=0\;\;\;\rightarrow\;\;x=1\\y=f(1)&=-1^3+3\cdot1^2-1+1=-1+3-1+1=2\end{aligned}\]
     <p>Grafen har altså et vendepunkt i \((1,2)\).</p>
   </div>
@@ -447,7 +626,7 @@ Det er dette som er så "magisk" med tallet \(e\approx 2\text{,}71828...\).</p>
   <h3>Eksempel</h3>
   <p>Bestem <strong>vendetangenten</strong> til funksjonen i forrige eksempel.</p>
   <div class="solution">
-    <strong>Løsning</strong>
+    
     <p>Stigningstallet er \(a=f'(1)=-3+6-1=2\).</p>
     <p>Når \(x=1\) så er \(y=2\), som gir</p>
     \[\begin{aligned}y&=2x+b\\2&=2\cdot1+b\;\;\;\rightarrow\;\;\;b=0\end{aligned}\]

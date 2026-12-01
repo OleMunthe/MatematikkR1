@@ -1,0 +1,120 @@
+#eksponentialfunksjon {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    max-width: 1000px;
+    margin: 0 auto;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* Kontroller */
+
+#eksponentialfunksjon .ef-kontroller {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 0 0 230px;
+    gap: 12px;
+}
+
+#eksponentialfunksjon label {
+    display: block;
+    font-size: 16px;
+}
+
+#eksponentialfunksjon input[type="range"] {
+    width: 200px;
+    margin: 0 0 15px;
+    cursor: pointer;
+}
+
+
+/* Funksjonsuttrykk */
+
+#eksponentialfunksjon .ef-funksjon {
+    font-size: 24px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+
+/* Funksjonsverdi og derivert */
+
+#eksponentialfunksjon .ef-funksjonsverdi,
+#eksponentialfunksjon .ef-derivert {
+    font-family: "Cambria Math", Georgia, serif;
+    font-size: 20px;
+    font-style: normal;
+}
+
+#eksponentialfunksjon .ef-funksjonsverdi {
+    color: #2563eb;
+}
+
+#eksponentialfunksjon .ef-derivert {
+    color: #dc2626;
+}
+
+
+/* Tangentens likning */
+
+#eksponentialfunksjon .ef-tangent {
+    margin-top: 15px;
+}
+
+#eksponentialfunksjon .ef-overskrift {
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+#eksponentialfunksjon #efTangentlikning {
+    font-family: "Cambria Math", Georgia, serif;
+    font-size: 20px;
+    font-style: normal;
+
+    color: #dc2626;
+    white-space: nowrap;
+}
+
+
+/* Grafikk */
+
+#eksponentialfunksjon .ef-grafikk {
+    flex: 1;
+    min-width: 0;
+}
+
+#eksponentialfunksjon canvas {
+    display: block;
+
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+
+    background: white;
+}
+
+
+/* Mobilvisning */
+
+@media (max-width: 650px) {
+
+    #eksponentialfunksjon {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    #eksponentialfunksjon .ef-kontroller {
+        flex: none;
+        width: 100%;
+    }
+
+    #eksponentialfunksjon .ef-grafikk {
+        width: 100%;
+    }
+}
