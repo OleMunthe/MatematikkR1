@@ -1,0 +1,2343 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Funksjonsdrøfting</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+        <style>
+        .subtask > p:first-child > strong:first-child { display: inline; }
+    </style>
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Delt forskrift</a>
+            <a href="#del-2">Grenseverdier</a>
+            <a href="#del-3">Asymptoter</a>
+            <a href="#del-4">Kontinuitet</a>
+            <a href="#del-5">Derivasjon</a>
+            <a href="#del-6">Tangenter</a>
+            <a href="#del-7">Deriverbarhet</a>
+            <a href="#del-8">Ekstremal- og terrassepunkter</a>
+            <a href="#del-9">Vendepunkter</a>
+        </nav>
+
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Funksjonsdrøfting</h1>
+
+            <section id="del-1">
+                <h2>Funksjoner med delt forskrift</h2>
+
+                <article class="exercise" id="oppgave-2A0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                   
+                    <figure>
+    <img src="deltfunk.png" style="width:52%" alt="Figur: deltfunk" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: deltfunk.png</figcaption>
+</figure>
+<p>Grafen til funksjonen \(f\) er vist ovenfor.</p>
+                    <p>Bestem det delte funksjonsuttrykket til funksjonen \(f\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(f(t) = \begin{cases} x^2  \;\;\;\;\;\;\;\,\;\;\;\;\;\;,\; -1 \leq x < 2 \\ -\frac{1}{2}x + 4 \;\;\;,\;\;\; 2 \leq x \leq 4 \end{cases}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-2A1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Johanna hopper fra 5-meteren i svømmehallen. Farten øker jevnt fra 0 km/h til 36 km/h i løpet av 1 sekund. Når hun treffer vannet bremses farten jevnt fra 36 km/h til 0 km/h i løpet av et halvt sekund.</p>
+                    <figure>
+    <img src="johanna.png" style="width:62.5%" alt="Figur: johanna" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: johanna.png</figcaption>
+</figure>
+                    <p>Tegn og lag et funksjonsuttrykk som gir farten \(v(t)\) hennes \(t\) sekunder etter at hun hopper, fra \(t\) = 0 til \(t\) = 1,5 s.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(v(t) = \begin{cases} 36 \cdot t \;\;\;\;\;\;,\;\;\; 0 \leq t \leq 1 \\ 108 - 72 \cdot t \;\;\;,\;\;\; 1 &lt; t \leq 1\text{,}5 \end{cases}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En gjenstand slippes fra et vindu 5 meter over bakken. <br><br>Høyden til gjenstanden \(t\) sekunder etter at den er sluppet er gitt ved</p>
+                    <div class="display-math">\[ h(t) = \begin{cases}
+	-5(t+1)(t-1) \;\;\;,\;\;\;\text{når }0 \leq t &lt; 1\\
+	-5(t-1)(t-2) \;\;\;,\;\;\;\text{når }1 \leq t &lt; 2\\
+	0\;\;\;\;\;\;\;\,\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;,\;\;\;\text{når }t \geq 2
+\end{cases} \]</div>
+                    <p>Tegn en skisse av \(h\) og beskriv bevegelsen med ord.</p>
+                    <figure>
+    <img src="ballsprett.png" style="width:75.0%" alt="Figur: ballsprett" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: ballsprett.png</figcaption>
+</figure>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Høyden avtar fra 5 meter til 0 meter det første sekundet, <br>
+gjenstanden spretter opp til 1,25 meter etter 1,5 sek.,<br>
+og den blir liggende på bakken når den lander etter 2 sekunder. <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="deltoppg22.png" style="width:59.4%" alt="Figur: deltoppg22" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: deltoppg22.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Bestem \(a\) slik at</p>
+</div>
+                    <div class="display-math">\[ \lim_{x\rightarrow a^{-}} f(x) = f(a) \]</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem \(a\) slik at verdimengden blir \(V_f\) = [0, \(\rightarrow\rangle\).</p>
+</div>
+                    <div class="subtask">
+<p>(Repetisjon fra 1T: &quot;Verdimengde&quot; betyr \(y\)-verdiene til \(f\))</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(-6\) eller 2  &emsp;  b) 0 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="deltoppg.png" style="width:59.4%" alt="Figur: deltoppg" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: deltoppg.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Bestem grenseverdiene</p>
+<div class="display-math">\[ \lim_{x \rightarrow 3^{-}}f(x) \;\;\;\text{og}\;\;\;\lim_{x \rightarrow 3^{+}}f(x) \]</div>
+</div>
+                    <p>Vi endrer delingspunktet til \(0\).<br></p>
+                    <div class="subtask"><p><strong>b)</strong> Tegn en skisse av grafen til \(f\) og vis at</p>
+<div class="display-math">\[ \lim_{x \rightarrow 0^{-}}f(x) = \lim_{x \rightarrow 0^{+}}f(x) \]</div>
+</div>
+                    <p>Det finnes enda en verdi \(a\) for delingspunktet slik at</p>
+                    <div class="display-math">\[ \lim_{x \rightarrow a^{-}}f(x) = \lim_{x \rightarrow a^{+}}f(x) \]</div>
+                    <div class="subtask"><p><strong>c)</strong> Bestem denne verdien og tegn en skisse av grafen til \(f\) for denne verdien av delingspunktet.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 6 og 2  &emsp;  b) ...  &emsp;  c) \(-9\)  <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) har delingspunkt i \(x\) = 2, og følgende grenseverdier:</p>
+                    <div class="display-math">\[ \lim_{x \rightarrow 2^{-}}f(x) = 1 \;\;\;\text{og}\;\;\;\lim_{x \rightarrow 2^{+}}f(x) = 2 \]</div>
+                    <p>Verdimengden til \(f\) er \(V_f\) = \(\langle\leftarrow\), 4].<br></p>
+                    <p>Tegn en skisse som viser hvordan grafen til \(f\) kan se ut.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>... <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) har delingspunkt i \(x\) = 1, slik at</p>
+                    <div class="display-math">\[ \lim_{x \rightarrow 1^{-}}f(x) = 1 \;\;\;\text{og}\;\;\;\lim_{x \rightarrow 1^{+}}f(x) = 2 \]</div>
+                    <p>Bestem et mulig funksjonsuttrykk for \(f\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>F.eks. \(f(x) = \begin{cases} x \;\;\;\;\;\;,\;\;\; x &lt; 1 \\ x + 1 \,\;\;\;,\;\;\; x \geq 1  \end{cases}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Absoluttverdien til et tall er definert som avstanden fra tallet til null. For eksempel er absoluttverdien til \(-\)2 lik 2. Vi skriver dette som \(|-2|\) = 2.<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Forklar at vi kan skrive absoluttverdifunksjonen til \(x\) slik:</p>
+<div class="display-math">\[ f(x) = |x| = \begin{cases}
+-x \;\;\;,\;\;\;\text{hvis}\;x &lt; 0\\
+x \;\;\;\;\;\;,\;\;\;\text{hvis}\;x \geq 0
+\end{cases} \]</div>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Tegn grafen til \(f(x)\) = \(|x|\).</p>
+</div>
+                    <p>En annen funksjon er gitt ved \(g(x)\) = \(|x\) + \(5|\). <br></p>
+                    <div class="subtask"><p><strong>c)</strong> Tegn en skisse av grafen til \(g\).</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Bestem \(a\) slik at</p>
+<div class="display-math">\[ g(x) = |x + 5| = \begin{cases}
+-x - 5 \;\;\;,\;\;\;\text{hvis}\;x &lt; a\\
+x + 5 \;\;\;\;\;\;,\;\;\;\text{hvis}\;x \geq a
+\end{cases} \]</div>
+</div>
+                    <p>Funksjonen \(h\) er gitt ved</p>
+                    <div class="display-math">\[ h(x) = |x^2 - 9| \]</div>
+                    <div class="subtask"><p><strong>e)</strong> Skriv \(h(x)\) som et delt funksjonsuttrykk, tilsvarende som det vi har gjort med funksjonsuttrykkene for \(f\) og \(g\). Tegn grafen til \(h\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(-(-a)\) = \(a\)  &emsp;  b) ...  &emsp;  c) ...  &emsp;  d) \(-5\)  &emsp;  e) \(h(x) = \begin{cases} x^2 - 9 \;\;\;,\;\;\; x \leq -3 \\ -x^2 + 9,\;\;\; -3 &lt; x &lt; 3 \\ x^2 - 9 \;\;\;,\;\;\; x \geq 3 \end{cases}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A7.5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt to funksjoner</p>
+                    <div class="display-math">\[ f(x) = \begin{cases} \ln x \;\;\;,\;\; 0 &lt; x &lt; 1 \\ e^x \;\;\;\;\;,\;\;\; x&gt;1 \end{cases}  \;\;\;\;\text{ og }\;\;\;\; g(x) = \begin{cases} e^x \;\;\;,\;\;\;\; x &lt; 1 \\ \ln x \;\;\;,\;\;\; x&gt;1 \end{cases} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Begrunn at \(f\) har en omvendt funksjon.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Har \(g\) en omvendt funksjon?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Bestem den omvendte funksjonen til \(f\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) tegn skisse  &emsp;  b) nei, tegn skisse  &emsp;  c) \(f^{-1}(x) = \begin{cases} e^x \;\;\,\;\;\;,\;\; x &lt; 0 \\ \ln x \;\;\;\;,\;\; x &gt; e \end{cases}\)  <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                
+
+                <article class="exercise" id="oppgave-2A9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>I en litt forenklet modell er skattesatsene for årsinntekten til en person i Norge som følger:</p>
+                    <ul>
+    <li>ingen skatt på inntekt mellom 0 og 115 000 kr</li>
+    <li>25 % skatt på inntekten mellom 115 000 kr og 700 000 kr</li>
+    <li>38 % skatt på inntekten over 700 000 kr</li>
+</ul>
+                    <div class="subtask"><p><strong>a)</strong> Hvor mye skatt betaler en person som tjener 700 000 kr?</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hvor mye skatt betaler en person som tjener 1 000 000 kr?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Lag et funksjonsuttrykk \(S(x)\) som gir hvor mye man betaler i skatt \(S\) som funksjon av inntekt \(x\). Tegn grafen til \(S(x)\) i et koordinatsystem.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 146 250 kr  &emsp;  b) 260 250 kr &emsp;
+c) \(S(x) = \begin{cases} 
+0 \;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;\;,\;\;\;\;\;\;\;\; x &lt; 115\,000 \\
+(x - 115\,000)\cdot 0\text{,}25 \;\;,\;\;\;\;\;\;\;\; 115\,000 \leq x &lt; 700\,000 \\
+146250 + (x - 700\,000)\cdot 0\text{,}38, x \geq 700\,000
+ \end{cases}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                   <article class="exercise" id="oppgave-2A10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Skriv et Python-program basert på skattesystemet i oppgave <span data-oppgave-ref="2A9">2A9</span>.<br></p>
+                    <p>På første linje i programmet skal man kunne legge inn årsinntekten sin, og så skal programmet automatisk beregne og skrive ut hvor mye man betaler i skatt.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Vi kan ta utgangspunkt i uttrykket \(S(x)\) fra oppgave <span data-oppgave-ref="2A9">2A9</span>. <br></p>
+                            <pre class="codebox"><code>x = 700000 # Skriv inn årsinntekten din
+
+if x &lt; 115000:
+	S = 0
+elif x &lt; 700000:
+	S = (x - 115000)*0.25
+else:
+	S = 146250 + (x - 700000)*0.38
+print(&#x27;Du betaler&#x27;, S, &#x27;kr i skatt&#x27;)</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2A8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>I en periode fikk husholdninger strømstøtte fra staten, som beskrevet nedenfor.</p>
+                    <figure>
+    <img src="strøm.png" style="width:62.5%" alt="Figur: strøm" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: strøm.png</figcaption>
+</figure>
+                    <p>Se bort fra merverdiavgift og anta et strømforbruk under 5000 kWh per måned.<br></p>
+                    <p>La \(f(x)\) beskrive strømprisen til husholdningen i øre/kWh, etter at strømstønaden er trukket fra, der \(x\) er spotprisen i øre/kWh.<br></p>
+                    <p>Sett opp et funksjonsuttrykk for \(f(x)\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(f(x) = \begin{cases} x \;\;\;\;\;\;,\;\;\; 0 &lt; x \leq 75 \\ 0\text{,}10x + 67\text{,}5 \;\;,\;\;\; x &gt; 75 \end{cases}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+             
+            </section>
+
+
+
+
+
+
+
+
+            <section id="del-2">
+                <h2>Grenseverdier</h2>
+
+                <article class="exercise" id="oppgave-2B1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem hver av grenseverdiene på to måter;<br>
+1) ved å faktorisere og forkorte,<br>
+2) ved hjelp av L&#x27;Hôpitals regel.</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \lim_{x \rightarrow 3} \, \frac{x-3}{x^2 + x - 12}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\; \lim_{x \rightarrow 1} \, \frac{x-1}{x^2 + x - 2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \lim_{x \rightarrow 0} \, \frac{x}{x^2 + x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \lim_{x \rightarrow -2} \, \frac{4x+8}{x+2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \lim_{x \rightarrow 2} \, \frac{x-2}{\frac{x}{2}-1}\)</div>
+    <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  \lim_{x \rightarrow 3} \, \frac{x^2 - 9}{x^2 - 3x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  \lim_{x \rightarrow \infty} \, \frac{x}{x^2 + x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  \lim_{x \rightarrow \infty} \, \frac{4x+8}{x+2}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac{1}{7}\)  &emsp;  b) \(\frac{1}{3}\)  &emsp;  c) 1  &emsp;  d) 4  &emsp;  e) 2  &emsp;  f) 2  &emsp;  g) 0  &emsp;  h) 4 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem grenseverdiene dersom de eksisterer</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \lim_{x \rightarrow 1} \, \frac{x^3-1}{x^2 - 1}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\; \lim_{x \rightarrow 1} \, \frac{x^3+1}{x^2 - 1}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \lim_{x \rightarrow 1} \, \frac{x^3-1}{x^2 + 1}\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \lim_{x \rightarrow \infty} \, \frac{x^2+1}{x^3-2}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac{3}{2}\)  &emsp;  b) eksisterer ikke (\(\pm\infty\))  &emsp;  c) 0  &emsp;  d) 0  <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem grenseverdiene dersom de eksisterer</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \lim_{x \rightarrow \infty} \, \frac{e^x}{x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\; \lim_{x \rightarrow \infty} \, \frac{x}{e^x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \lim_{x \rightarrow -\infty} \, \frac{e^x}{x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \lim_{x \rightarrow -\infty} \, \frac{e^{x^2}}{x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \lim_{x \rightarrow \infty} \, \frac{x}{e^{x^2}}\)</div>
+    <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  \lim_{x \rightarrow -\infty} \, \frac{x}{e^{x^2}}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\infty\)  &emsp;  b) 0  &emsp;  c) 0  &emsp;  d) \(-\infty\)  &emsp;  e) 0  &emsp;  f) 0 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem grenseverdiene dersom de eksisterer</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \lim_{x \rightarrow \infty} \, \frac{\ln x}{x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\; \lim_{x \rightarrow \infty} \, \frac{x}{\ln x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \lim_{x \rightarrow 0^{+}} \, \frac{x}{\ln x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \lim_{x \rightarrow 0^{+}} \, \frac{\ln x}{x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \lim_{x \rightarrow 0^{+}} \, \frac{e^x}{\ln x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  \lim_{x \rightarrow 0^{+}} \, \frac{\ln x}{e^x}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 0  &emsp;  b) \(\infty\)  &emsp;  c) 0  &emsp;  d) \(-\infty\)  &emsp;  e) 0  &emsp;  f) \(-\infty\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem grenseverdiene dersom de eksisterer</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \lim_{x \rightarrow \infty} \, x \cdot e^{-x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\; \lim_{x \rightarrow 0} \, x \cdot e^{-x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \lim_{x \rightarrow \infty} \, e^{-x} \cdot \ln x\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \lim_{x \rightarrow \infty} \, e^{-x} \cdot x\)</div>
+    <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \lim_{x \rightarrow \infty} \, \frac{\log x}{\ln x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  \lim_{x \rightarrow \infty} \, \frac{\ln x}{\log x}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 0  &emsp;  b) 0  &emsp;  c) 0  &emsp;  d) 0  &emsp;  e) \(\frac{1}{\ln 10}\)  &emsp;  f) \(\ln 10\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem grenseverdien</p>
+                    <div class="display-math">\[ \lim_{x \rightarrow 1} \left( 2x + 3 \cdot \frac{x^2-1}{x^3-1} + \frac{x-1}{2} \right) \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>4</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem et funksjonsuttrykk \(f\) på formen</p>
+                    <div class="display-math">\[ f(x) = \frac{ax+b}{cx+d} \]</div>
+                    <p>hvor nevneren er null når \(x\) = 3 og hvor</p>
+                    <div class="display-math">\[ \lim_{x \rightarrow \infty} f(x) = 2 \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>F.eks. \(f(x)\) = \(\frac{2x}{x-3}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem et funksjonsuttrykk \(f\) på formen</p>
+                    <div class="display-math">\[ f(x) = \frac{ax+b}{cx+d} \]</div>
+                    <p>hvor \(f(0)\) = 2 og hvor</p>
+                    <div class="display-math">\[ \lim_{x \rightarrow 1^{+}} f(x) \rightarrow \infty \;\;\;,\;\;\; \lim_{x \rightarrow 1^{-}} f(x) \rightarrow -\infty \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>F.eks. \(f(x)\) = \(\frac{3x - 2}{x-1}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem et funksjonsuttrykk \(f\) på formen</p>
+                    <div class="display-math">\[ f(x) = \frac{ax+b}{cx+d} \]</div>
+                    <p>hvor \(f(0)\) = 2 og hvor</p>
+                    <div class="display-math">\[ \lim_{x \rightarrow 1^{+}} f(x) \rightarrow -\infty \;\;\;,\;\;\; \lim_{x \rightarrow 1^{-}} f(x) \rightarrow \infty \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>F.eks. \(f(x)\) = \(\frac{x - 2}{x-1}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2B10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafikkfeltet viser grafen til funksjonen \(f\).</p>
+                    <figure>
+    <img src="grensegraf.png" style="width:50.0%" alt="Figur: grensegraf" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: grensegraf.png</figcaption>
+</figure>
+                    <p>Pilene i punktene \((2, 3)\), \((4, 0)\) og \((4, 3)\) viser at disse punktene så vidt ikke er med på grafen. Klammen i punktet \((2, 2)\) viser at dette punktet er med på grafen.<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Bestem grenseverdiene</p>
+<div class="display-math">\[ \lim_{x \rightarrow 2^{-}} f(x) \;\;\;,\;\;\; \lim_{x \rightarrow 2^{+}} f(x) \;\;\;,\;\;\; \lim_{x \rightarrow 4^{-}} f(x) \;\;\;,\;\;\; \lim_{x \rightarrow 4^{+}} f(x) \]</div>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem, hvis det er mulig, funksjonsverdiene \(f(2)\) og \(f(4)\).</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Bestem, hvis det er mulig, grenseverdiene</p>
+<div class="display-math">\[ \lim_{x \rightarrow 2} f(x) \;\;\;,\;\;\; \lim_{x \rightarrow 4} f(x) \]</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 3, 2, 0 og 3  &emsp;  b) \(f(2)\) = 2, \(f(4)\) eksisterer ikke  &emsp;  c) ingen av dem eksisterer <br>
+(forklaring til c): Grenseverdiene er tvetydige, og vi sier da at de ikke eksisterer.)</p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-3">
+                <h2>Funksjoner med asymptoter</h2>
+
+                <article class="exercise" id="oppgave-2C1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem asymptotene til funksjonene</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  a(x) = \frac{3x + 1}{x-2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  b(x) = \frac{x + 1}{2x-2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  c(x) = \frac{3x - 1}{x-2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  d(x) = \frac{4x + 1}{2x}\)</div>
+    <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  e(x) = \frac{x + 1}{4x-2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  f(x) = \frac{x}{x-2}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(x\) = 2 og \(y\) = 3  &emsp;  b) \(x\) = 1 og \(y\) = \(\frac{1}{2}\)  &emsp;  c) \(x\) = 2 og \(y\) = 3  <br>
+d) \(x\) = 0 og \(y\) = 2  &emsp;  e) \(x\) = \(\frac{1}{2}\) og \(y\) = \(\frac{1}{4}\)  &emsp;  f) \(x\) = 2 og \(y\) = 1 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem asymptotene til funksjonene</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  a(x) = \frac{x + 1}{x^2-4}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  b(x) = \frac{x}{x^2 + 5x + 6}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  c(x) = \frac{3}{x^2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  d(x) = \frac{x}{x^2 - 1}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(x\) = \(\pm2\) og \(y\) = 0  &emsp;  b) \(x\) = \(-2\) og \(-3\)  og \(y\) = 0 <br>
+c) \(x\) = 0 og \(y\) = 0  &emsp;  d) \(x\) = \(\pm1\) og \(y\) = 0 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem asymptotene til funksjonene</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  a(x) = \frac{e^{x}-1}{e^{x}-2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  b(x) = \frac{e^{x}+1}{2e^{x}-2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  c(x) = \frac{\ln x - 1}{\ln x - 2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  d(x) = \frac{\ln x}{x - 2}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(x=\ln 2\), \(y=1\) og \(y=\frac12\) &emsp; b) \(x=0\), \(y=\frac12\) og \(y=-\frac12\)<br>c) \(x=e^2\) og \(y=1\) &emsp; d) \(x=0\), \(x=2\) og \(y=0\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem asymptotene til funksjonene</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  a(x) = \frac{e^{x}-1}{e^{2x}-e^{x}-6}\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  b(x) = \frac{e^{x}-1}{x^2-x-6}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  c(x) = \frac{\ln x - 1}{(\ln x)^2 - \ln x - 6}\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  d(x) = \frac{\ln x - 1}{\ln x^2 - \ln x - 6}\)</div>
+    <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  e(x) = \frac{\ln x + 2}{(\ln x)^2 - \ln x - 6}\)</div>
+    <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  f(x) = \frac{e^x + 2}{e^{2x}-e^{x}-6}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(x=\ln 3\), \(y=0\) og \(y=\frac16\) &emsp; b) \(x=-2\), \(x=3\) og \(y=0\) &emsp; c) \(x=e^{-2}\), \(x=e^3\) og \(y=0\)<br>d) \(x=e^6\) og \(y=1\) &emsp; e) \(x=e^3\) og \(y=0\) &emsp; f) \(x=\ln 3\), \(y=0\) og \(y=-\frac13\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Det er ikke bare rasjonale funksjoner som kan ha horisontal asymptote.<br></p>
+                    <p>En funksjon \(f\) er gitt ved \(f(x)\) = \(e^{-x^2}\).<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Forklar at \(y\) = 0 er en asymptote.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Forklar at \(f(a)\) = \(f(-a)\) for alle verdier av \(a\).</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Tegn en skisse av grafen til \(f\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\lim_{x\to\pm\infty}f(x)=0\) &emsp; b) \(a^2=(-a)^2\) &emsp; c) Toppunkt i \((0,1)\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = 1 + e^{x} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Forklar at \(y\) = 1 er en horisontal asymptote.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Tegn en skisse av grafen til \(f\).</p>
+</div>
+                    <p>En annen funksjon \(g\) er gitt ved</p>
+                    <div class="display-math">\[ g(x) = \frac{2}{1 + e^x} \]</div>
+                    <div class="subtask"><p><strong>c)</strong> Vis at grafen til \(g\) har to horisontale asympteter.</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Tegn en skisse av grafen til \(g\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\lim_{x\to-\infty}f(x)=1\) &emsp; b) ... &emsp; c) \(\lim_{x\to-\infty}g(x)=2\) og \(\lim_{x\to\infty}g(x)=0\) &emsp; d) ...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = 1 + e^{-x} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Forklar at \(y\) = 1 er en horisontal asymptote.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Tegn en skisse av grafen til \(f\).</p>
+</div>
+                    <p>En annen funksjon \(g\) er gitt ved</p>
+                    <div class="display-math">\[ g(x) = \frac{4}{1 + e^{-x}} \]</div>
+                    <div class="subtask"><p><strong>c)</strong> Vis at grafen til \(g\) har to horisontale asympteter.</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Tegn en skisse av grafen til \(g\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\lim_{x\to\infty}f(x)=1\) &emsp; b) ... &emsp; c) \(\lim_{x\to\infty}g(x)=4\) og \(\lim_{x\to-\infty}g(x)=0\) &emsp; d) ...</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Akselerasjonen til en fallskjermhopper \(t\) sekunder etter at han/hun har hoppet ut fra flyet, før fallskjermen blir løst ut, er</p>
+                    <div class="display-math">\[ a(t) = 10 \cdot e^{-0\text{,}10 \cdot t} \]</div>
+                    <p>Tiden \(t\) måles i sekunder og strekningen måles i meter.<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Hvor stor er akselerasjonen når \(t\) = 0 s?</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hvor stor er akselerasjonen etter veldig lang tid?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Når er akselerasjonen 5,0 m/s\(^2\)</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 10 m/s\(^2\)  &emsp;  b) 0 m/s\(^2\)  &emsp;  c) 6,9 sekunder <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2C9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Farten til en fallskjermhopper \(t\) sekunder etter at han/hun har hoppet ut fra flyet, før fallskjermen blir løst ut, er</p>
+                    <div class="display-math">\[ v(t) = 100 - 100 \cdot e^{-0\text{,}10 \cdot t} \]</div>
+                    <p>Tiden \(t\) måles i sekunder og strekningen måles i meter.<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Hvor stor er farten når \(t\) = 0 s?</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hvor stor er farten etter lang tid? (før bakken)</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Når er farten 50 m/s</p>
+</div>
+                    <p>Fallskjermhopperen løser ut fallskjermen etter 5,0 sekunder. Etter dette er farten</p>
+                    <div class="display-math">\[ v(t) = C - 10 \cdot e^{-1\text{,}0 \cdot t} \]</div>
+                    <p>hvor \(C\) er en konstant.<br></p>
+                    <div class="subtask"><p><strong>d)</strong> Bestem \(C\) slik at \(v\) er kontinuerlig ved \(t=5\).</p>
+</div>
+                    <div class="subtask"><p><strong>e)</strong> Hvor stor er farten etter lang tid? (før bakken)</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 0 m/s  &emsp;  b) 100 m/s  &emsp;  c) 6,9 sekunder  &emsp;  d) 39,4  &emsp;  e) 39,4 m/s <br></p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-4">
+                <h2>Kontinuitet</h2>
+
+                <article class="exercise" id="oppgave-2D1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="lurekont.png" style="width:57.8%" alt="Figur: lurekont" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: lurekont.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Er \(f\) kontinuerlig? Husk å begrunne svaret.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem verdimengden til \(f\).</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Endre delingspunktet slik at \(D_f\) = \(\mathbb{R}\) og slik at funksjonen er kontinuerlig.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) nei  &emsp;  b) \(V_f\) = \(\langle -\infty, 2\rangle\)  &emsp;  c) \(x\) \(\leq\) \(\frac{8}{3}\) og \(x\) &gt; \(\frac{8}{3}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="deltoppg22.png" style="width:59.4%" alt="Figur: deltoppg22" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: deltoppg22.png</figcaption>
+</figure>
+                    <p>Bestem \(a\) slik at funksjonen blir kontinuerlig.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>2 eller \(-6\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \frac{2}{x-1} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Forklar at \(D_f\) = \(\mathbb{R}\)&#92;{1} og at \(V_f\) = \(\mathbb{R}\)&#92;{0}.</p>
+</div>
+                    <div class="subtask">
+<p>NB: \(D_f\) er definisjonsmengden (hvilke \(x\)-verdier funksjonen kan ha), og \(V_f\) er verdimengden (hvilke \(y\)-verdier funksjonen kan ha).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Er \(f\) kontinuerlig?</p>
+</div>
+                    <p>En annen funksjon \(g\) er</p>
+                    <div class="display-math">\[ g(x) = \frac{2}{x^2-4} \]</div>
+                    <div class="subtask"><p><strong>c)</strong> Hva er definisjonsmengden og verdimengden til \(g\)?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) Nevneren kan ikke være null, og telleren er aldri null. <br>b) Ja, for alle \(x\) i definisjonsmengden. <br>c) \(D_g=\mathbb R\setminus\{-2,2\}\) og \(V_g=\langle-\infty,-\frac12]\cup\langle0,\infty\rangle\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="deltgrense.png" style="width:57.8%" alt="Figur: deltgrense" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: deltgrense.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Bestem \(a\) slik at \(f\) blir kontinuerlig.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hva må \(a\) være hvis verdimengden skal være \(V\) = \(\langle-\infty\), 1]?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Er \(f\) kontinuerlig for \(a\)-verdien i oppgave b)?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(-6\) eller 3  &emsp;  b) 3  &emsp;  c) ja <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[ f(x) = \begin{cases}
+x^2+1 \;\;\;\;\;,\;\;\;\;x&lt;2\\
+ax +b \;\;\;\;\;,\;\;\;\;2 \leq x \leq 3\\
+x^2 + 2\;\;\;\;\;,\;\;\;\;x&gt;3
+\end{cases} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem \(a\) og \(b\) slik at \(f\) er kontinuerlig.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Tegn en skisse av \(f\) med \(a\)- og \(b\)-verdiene fra oppgave a).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(a\) = 6 og \(b\) = \(-7\)  &emsp;  b) ... <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[ f(x) = \begin{cases}
+x^2+1 \;\;\;\;\;,\;\;\;\;x&lt;2\\
+a \;\;\;\;\;\;\;\;\;\;\;\;\;,\;\;\;\;x=2\\
+2x + 1\;\;\;\;\;,\;\;\;\;x&gt;2
+\end{cases} \]</div>
+                    <p>Bestem \(a\) slik at \(f\) er kontinuerlig.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>5 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er et delt funksjonsuttrykk med delingspunkt i \(x\) = 1. Verdimengden til \(f\) er \(V\) = \(\langle 1\), \(\infty\rangle\).<br></p>
+                    <p>Bestem et mulig funksjonsuttrykk for \(f\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>F.eks. \(f(x) = \begin{cases} -x + 2 \;\;\;,\;\;\; x &lt; 1 \\ x + 2 \;\;\;\;,\;\;\; x \geq 1 \end{cases}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2D8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="grensekont2.png" style="width:57.8%" alt="Figur: grensekont2" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: grensekont2.png</figcaption>
+</figure>
+                    <p>Bestem \(a\) slik at verdimengden blir minst mulig.<br>
+Hva er da verdimengden?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a\) = 0  &emsp;  \(V_f\) = \(\langle 0, 1]\)  <br></p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-5">
+                <h2>Derivasjon</h2>
+
+                <article class="exercise" id="oppgave-2E0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Deriver uttrykkene</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  x^3\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  5x^3 + 2x\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \frac{3}{2}5x^3 + 2x\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  e^x\)</div>
+    <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  e^x + \ln x\)</div>
+    <div class="math-cell">\(\displaystyle \text{f)} \;\;\; 3e^x + \ln x + x^5\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(3x^2\)  &emsp;  b) \(15x^2\) + \(2\)  &emsp;  c) \(\frac{45x^2}{2}\) + 2 <br>
+d) \(e^x\)  &emsp;  e) \(e^x\) + \(\frac{1}{x}\)  &emsp;  f) \(3e^x\) + \(\frac{1}{x}\) + \(5x^4\)<br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="funksjon.png" style="width:50.0%" alt="Figur: funksjon" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: funksjon.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Bestem gjennomsnittlig vekstfart mellom (2, \(f(2)\)) og (4, \(f(4)\)).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem omtrent verdien til \(f&#x27;(2)\) og \(f&#x27;(4)\).</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Bestem løsningen av ulikheten \(f&#x27;(x)\) &gt; 0.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 1  &emsp;  b) \(-\frac{1}{2}\) og 3  &emsp;  c) \(x\) &gt; 2,5  <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^2 -3x \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Tegn grafen til \(f(x)\) og grafen til \(f&#x27;(x)\) når \(x\) \(\in\) [\(-1\), 3]</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hva er gjennomsnittlig vekstfart mellom \((0, f(0))\) og \((2 , f(2))\)?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Hva er momentan vekstfart når \(x\) = 0?</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Hva er momentan vekstfart når \(x\) = 2?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ...  &emsp;  b) \(-1\)  &emsp;  c) \(-3\)  &emsp;  d) 1 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^3 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Tegn grafen til \(f(x)\) når \(x\) \(\in\) [\(-2\), 2]</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hva er gjennomsnittlig vekstfart mellom \((0, f(0))\) og \((1 , f(1))\)?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Hva er gjennomsnittlig vekstfart mellom \((-1, f(-1))\) og \((1 , f(1))\)?</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Bestem momentan vekstfart når \(x\) = \(-1\), 0 og 1?</p>
+</div>
+                    <div class="subtask"><p><strong>e)</strong> Hva forteller svaret i oppgave d) om grafen til \(f\)?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Ingen fasit oppgitt.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^4 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Tegn grafen til \(f(x)\) når \(x\) \(\in\) [\(-2\), 2]</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hva er gjennomsnittlig vekstfart mellom \((0, f(0))\) og \((1 , f(1))\)?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Hva er gjennomsnittlig vekstfart mellom \((-1, f(-1))\) og \((1 , f(1))\)?</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Bestem momentan vekstfart når \(x\) = \(-1\), 0 og 1?</p>
+</div>
+                    <div class="subtask"><p><strong>e)</strong> Hva forteller svaret i oppgave d) om grafen til \(f\)?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ... &emsp; b) 1 &emsp; c) 0 &emsp; d) −4, 0 og 4 &emsp; e) Grafen synker før 0 og vokser etter 0, med bunnpunkt i origo.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt funksjonen \(f(x)\) = \(x^4\).<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Bruk definisjonen til å vise at \(f&#x27;(x)\) \(=\) \(4x^3\) .</p>
+</div>
+                    <p>Gitt funksjonen \(g(x)\) = 3\(x^4\). <br></p>
+                    <div class="subtask"><p><strong>b)</strong> Bruk definisjonen til å vise at \(g&#x27;(x)\) \(=\) 12\(x^3\) .</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac{(x+h)^4 - x^4}{h}\) = ... = \(4x^3\)  &emsp;  b) \(\frac{3(x+h)^4 - 3x^4}{h}\) = ... = \(12x^3\)  <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+<pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>def f(x):
+   return -x **3 + 3*x **2 + 9x + 1
+
+h = 0.01
+def Df(x):
+   return ( f(x+h) - f(x) )/h
+
+print (Df (1) )</code></pre>
+                    <p>Forklar hva programkoden skriver ut.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(f&#x27;(1)\) = 12 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>I koordinatsystemet ser du grafene til tre funksjoner, \(f\), \(g\) og \(h\).</p>
+                    <figure>
+    <img src="div.png" style="width:37.5%" alt="Figur: div" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: div.png</figcaption>
+</figure>
+                    <p>Hvilken av funksjonene har gjennomsnittlig vekstfart lik \(\frac{1}{2}\) i intervallet [0, 4], og 
+derivert lik 1 når \(x\) = 1.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(f\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt i grafikkfeltet.</p>
+                    <figure>
+    <img src="Delt.png" style="width:68.8%" alt="Figur: Delt" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: Delt.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Bestem \(a\) slik at \(f&#x27;(a)\) = 0.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem momentan vekstfart når \(x\) = 1.</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Bestem gjennomsnittlig vekstfart mellom (0, \(f(0)\)) og (4, \(f(4)\)).</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Bestem gjennomsnittlig vekstfart mellom (0, \(f(0)\)) og (1, \(f(1)\)).</p>
+</div>
+                    <div class="subtask"><p><strong>e)</strong> Bestem \(a\) slik at</p>
+</div>
+                    <div class="display-math">\[ \frac{f(a) - f(0)}{a - 0} = 0 \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac{5}{2}\)  &emsp;  b) \(-\frac{1}{2}\)  &emsp;  c) \(-\frac{1}{2}\)  &emsp;  d) \(-\frac{1}{2}\)  &emsp;  e) 2 eller 3 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Deriver uttrykkene</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  5x^4 + 13x + 1\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  \frac{1}{3}x^4 + \frac{x}{13} + \frac{2}{3}\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \pi \cdot x + 2\pi\)</div>
+    <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  5e^x + 13\ln x + 1\)</div>
+    <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \frac{1}{3}e^x + \frac{\ln x}{13} + \frac{2}{3}\)</div>
+    <div class="math-cell">\(\displaystyle \text{f)} \;\;\; \ln\left(\frac{x}{2}\right) + \ln x^2 + \ln 2x\)</div>
+    <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  x^4 + x^{-4}\)</div>
+    <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  3x^2 + \frac{3}{x^2}\)</div>
+    <div class="math-cell">\(\displaystyle \text{i)} \;\;\; \frac{3x^4 + 5x + 3}{x}\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(20x^3+13\) &emsp; b) \(\frac{4x^3}{3}+\frac1{13}\) &emsp; c) \(\pi\)<br>d) \(5e^x+\frac{13}{x}\) &emsp; e) \(\frac{e^x}{3}+\frac1{13x}\) &emsp; f) \(\frac4x\)<br>g) \(4x^3-4x^{-5}\) &emsp; h) \(6x-\frac6{x^3}\) &emsp; i) \(9x^2-\frac3{x^2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>To funksjoner \(f\) og \(g\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = e^x \;\;\;\;,\;\;\;\; g(x) = \ln x \]</div>
+                    <p>Vis at</p>
+                    <div class="display-math">\[ f&#x27;(a) = \frac{1}{g&#x27;(e^a)} \;\;\;\; \text{og} \;\;\;\; g&#x27;(a) = \frac{1}{f&#x27;(\ln a)} \]</div>
+                    <p>for alle tall \(a\) &gt; 0.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>bruk at \(f&#x27;(a)\) = \(e^a\), \(f&#x27;(\ln a)\) = \(e^{\ln a}\) = \(a\), \(g&#x27;(a)\) = \(\frac{1}{a}\) og \(g&#x27;(e^a)\) = \(\frac{1}{e^a}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2E11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) og \(g\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = 2x^3 - 6x^2 + 2x + 3 \;\;\;\text{ og }\;\;\; g(x) = 2x + 3 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Vis at grafene skjærer hverandre i ett punkt og tangerer (&quot;toucher&quot;) hverandre i et annet.</p>
+</div>
+                    <p>Einar og Lise jobber med funksjoner på formen</p>
+                    <div class="display-math">\[ F(x) = ax^3 + bx^2 + cx + d \;\;\;\text{ og }\;\;\; G(x) = cx + d \]</div>
+                    <p>De påstår at denne type funksjoner alltid vil tangere hverandre i et punkt.<br></p>
+                    <div class="subtask"><p><strong>b)</strong> Avgjør om påstanden er rett.</p>
+</div>
+                    <p>Lise har funnet en sammenheng mellom \(x\)-koordinaten til skjæringspunktet mellom \(F\) og \(G\), og vendepunktet til \(F\).<br></p>
+                    <div class="subtask"><p><strong>c)</strong> Hvilken sammenheng kan Lise ha funnet?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) bruk at \(f\) = \(g\) gir \(2x^3\) \(-\) \(6x^2\) = 0 \(\rightarrow\) \(x\)= 0 eller \(x\) = 3 <br>
+ &emsp;  (når \(x\) = 0 tangerer de, siden \(f&#x27;(0)\) = \(g&#x27;(0)\) = 2)<br>
+b) ja, siden \(F(0)\) = \(G(0)\) og \(F&#x27;(0)\) = \(G&#x27;(0)\)<br>
+c) skjæringen er \(x\) = \(-\frac{b}{a}\) og vendepunktet er \(x\) = \(-\frac{b}{3a}\)<br></p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-6">
+                <h2>Tangenter</h2>
+
+                <article class="exercise" id="oppgave-2F1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^3 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem et uttrykk for \(f&#x27;(x)\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hva er momentan vekstfart når \(x\) = 1?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Bestem likningen til tangenten i \((1, f(1))\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(3x^2\)  &emsp;  b) 3  &emsp;  c) \(y\) = \(3x\) \(-\) 2 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^4 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem et uttrykk for \(f&#x27;(x)\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hva er momentan vekstfart når \(x\) = 1?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Bestem likningen til tangenten i \((1, f(1))\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(4x^3\)  &emsp;  b) 4  &emsp;  c) \(y\) = \(4x\) \(-\) 3 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^2 -3x \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem et uttrykk for \(f&#x27;(x)\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Løs likningen \(f&#x27;(x)\) = 0.</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Hva er momentan vekstfart når \(x\) = 0?</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Bestem likningen til tangenten i \((0, f(0))\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(2x\) \(-\) 3  &emsp;  b) \(\frac{3}{2}\)  &emsp;  c) \(-3\)  &emsp;  d) \(y\) = \(-3x\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = 2x+1 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem et uttrykk for \(f&#x27;(x)\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hva forteller uttrykket for \(f&#x27;(x)\) om grafen til \(f\)?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 2  &emsp;  b) vekstfarten er alltid 2 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \ln x \]</div>
+                    <p>Grafen til \(f\) har en tangent som går gjennom origo.<br></p>
+                    <p>Bestem likningen til denne tangenten.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(y=\frac{x}{e}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \ln x \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem \(f&#x27;(x)\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Beskriv med ord hvordan vekstfarten til \(f\) endrer seg når \(x\) øker.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac1x\) &emsp; b) Vekstfarten er positiv og avtar når \(x\) øker.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \ln x \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Hva er den momentane vekstfarten når \(x\) = 2?</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem likningen til tangenten når \(x\) = 2.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac12\) &emsp; b) \(y=\frac12x+\ln 2-1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = e^x \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Hva er den momentane vekstfarten når \(x\) = 2?</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem likningen til tangenten når \(x\) = 2.</p>
+</div>
+                    <p>Grafen til \(f\) har en tangent som går gjennom origo.<br></p>
+                    <div class="subtask"><p><strong>c)</strong> Bestem likningen til denne tangenten.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(e^2\)  &emsp;  b) \(y\) = \(e^2x\) \(-\) \(e^2\)  &emsp;  c) \(y\) = \(ex\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2F9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt i grafikkfeltet. Definisjonsområdet er \(D_f\) = [\(-\)2, 4].</p>
+                    <figure>
+    <img src="flere.png" style="width:50.0%" alt="Figur: flere" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: flere.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Bestem likningen for en rett linje gjennom \((-2, f(-2))\) og \((0, f(0))\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hvor mange løsninger har likningen nedenfor?</p>
+</div>
+                    <div class="display-math">\[ \frac{f(x) - f(-2)}{x-(-2)} = \frac{1}{2} \]</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(y\) = \(\frac{1}{2}x\) + 1  &emsp;  b) 6 stk. <br></p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+
+
+
+
+
+
+
+
+
+
+            <section id="del-7">
+                <h2>Deriverbarhet</h2>
+
+                  <article class="exercise" id="oppgave-2G0">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure>
+    <img src="omvderkont.png" style="width:67%" alt="Figur: funksjoner" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: omvderkont.png</figcaption>
+</figure>
+<p>Hvilken er hvilke funksjoner</p>
+                    <div class="subtask"><p><strong>a)</strong> har en omvendt funksjon?</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> er kontinuerlig?</p>
+</div>
+          <div class="subtask"><p><strong>c)</strong> er deriverbar?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(h(x)\)  &emsp;  b) \(f(x)\) og \(g(x)\) &emsp;  c) \(f(x)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-2G1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafikkfeltet viser grafen til en funksjon.</p>
+                    <figure>
+    <img src="deriverbar.png" style="width:62.5%" alt="Figur: deriverbar" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: deriverbar.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> For hvilke \(x\)-verdier er <strong>ikke</strong> funksjonen kontinuerlig?</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> For hvilke \(x\)-verdier er <strong>ikke</strong> funksjonen deriverbar?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 1 og 4  &emsp;  b) 1, 2 og 4 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Om funksjonen \(f\) vet vi at</p>
+                    <ul>
+    <li>den er deriverbar for alle \(x\) utenom \(x\) = 1 og \(x\) = 2.</li>
+    <li>den er kontinuerlig for alle \(x\) utenom \(x\) = 1.</li>
+</ul>
+                    <p>Tegn en skisse som viser hvordan grafen til \(f\) kan se ut.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>...  <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+		x^3 - 2 \;\;\;\;\;\;,\;\;\; x &lt; 2 \\
+		3x^2 - 4 \;\;\;\;,\;\;\; x \geq 2
+\end{cases} \]</div>
+                    <p>Avgjør om funksjonen \(f\) er deriverbar i delingspunktet.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>ikke deriverbar (siden den ikke er kontinuerlig) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+		x^2 + 1 \;\;\;\;,\;\;\; x &lt; 2 \\
+		x - t \;\;\;\;\;,\;\;\; x \geq 2
+\end{cases} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem \(t\) slik at \(f\) blir kontinuerlig.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Er funksjonen deriverbar for \(t\)-verdien i oppgave a)?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(-3\)  &emsp;  b) nei <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+		x^2 \;\;\;\;\;\;\;\;,\;\;\; x &lt; 1 \\
+		ax + b \;\;,\;\;\; x \geq 1
+\end{cases} \]</div>
+                    <p>Bestem \(a\) og \(b\) slik at \(f\) blir deriverbar for alle \(x\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a\) = 2 og \(b\) = \(-1\)<br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+		ae^x + b \;\;\;\;,\;\;\; x &lt; 1 \\
+		\ln(x) \;\;\;\;\;\;\;,\;\;\; x \geq 1
+\end{cases} \]</div>
+                    <p>Bestem \(a\) og \(b\) slik at \(f\) blir deriverbar.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a\) = \(\frac{1}{e}\) og \(b\) = \(-1\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+		ax^2 \;\;\;\;\;\;\;,\;\;\; x &lt; k \\
+		\ln(x) \;\;\;\;\;\;\;,\;\;\; x \geq k
+\end{cases} \]</div>
+                    <p>Bestem \(a\) og \(k\) slik at \(f\) blir deriverbar.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a\) = \(\frac{1}{2e}\) og \(k\) = \(\sqrt{e}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+		kx^2 \;\;\;\;\;\;\;\;\;\;,\;\;\; x \leq 2 \\
+		ax + b \;\;\;\;\;\;\;,\;\;\; 2 &lt; x &lt; 4\\
+		-\frac{1}{4}x + 4 \;\;\;\;,\;\;\; x \geq 4
+\end{cases} \]</div>
+                    <p>Funksjonen er deriverbar når \(x\) = 2 og kontinuerlig når \(x\) = 4.<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Tegn en skisse av grafen til \(f\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem \(a\), \(b\) og \(k\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ... &emsp; b) \(a=1\), \(b=-1\) og \(k=\frac14\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="omvendtluring.png" style="width:62.5%" alt="Figur: omvendtluring" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: omvendtluring.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Bestem \(k\) slik at \(f\) har en omvendt funksjon.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem definisjons- og verdimengden til den omvendte funksjonen med \(k\)-verdien fra oppgave a).</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Finnes det en \(k\)-verdi som gjør at \(f\) er kontinuerlig?</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Finnes det en \(k\)-verdi som gjør at \(f\) er deriverbar?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(k\) &lt; 1  &emsp;  b) \(x\) \(\in\) \(\langle-\infty\), \(\frac{11}{4}\rangle\) og \(y\) \(\in\) \(\mathbb{R}\)  &emsp;  c) ja  &emsp;  d) nei <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2G10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+		-x^2 + (2+k)x \;\;\;\;,\;\;\; x &lt; k \\
+		x^2 + (2-k)x \;\;\;\;\;\;\;,\;\;\; x \geq k
+\end{cases} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Vis at \(f\) er kontinuerlig for alle \(k\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem \(k\) slik at \(f\) blir deriverbar.</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> For hvilke verdier av \(k\) har \(f\) en omvendt funksjon?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ...  &emsp;  b) 0  &emsp;  c) \(-2\leq k\leq 2\) <br></p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-8">
+                <h2>Ekstremal- og terrassepunkter</h2>
+
+                <article class="exercise" id="oppgave-2H1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafikkfeltet viser grafen til funksjonen \(f\).</p>
+                    <figure>
+    <img src="mono.png" style="width:56.2%" alt="Figur: mono" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: mono.png</figcaption>
+</figure>
+                    <p>Gjør avlesninger i grafikkfeltet for å<br></p>
+                    <div class="subtask"><p><strong>a)</strong> tegne en fortegnslinje for \(f(x)\) og en fortegnslinje for \(f&#x27;(x)\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> bestemme monotoniegenskapene og ekstremalpunktene til \(f\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>b) synker når \(x\) &lt; 2 og når 5 &lt; \(x\) &lt; 8, og vokser når 2 &lt; \(x\) &lt; 5 og når \(x\) &gt; 8 <br>
+ &emsp;  bunnpunkter i \((2, -2)\) og \((8, -2)\), og toppunkt i \((5, 0)\)<br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem monotoniegenskapene og ekstremalpunktene til funksjonene</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  f(x) = x^2\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  f(x) = (x - 1)^2\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  f(x) = x^2 - 1\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) synker når \(x\) &lt; 0 og vokser når \(x\) &gt; 0  &emsp;  bunnpunkt i (0, 0) <br>
+	b) synker når \(x\) &lt; 1 og vokser når \(x\) &gt; 1  &emsp;  bunnpunkt i (1, 0) <br>
+	c) synker når \(x\) &lt; 0 og vokser når \(x\) &gt; 0  &emsp;  bunnpunkt i (0, \(-1\)) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="nullnum.png" style="width:56.2%" alt="Figur: nullnum" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: nullnum.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Ta utgangspunkt i figuren for å forklare at det er et nullpunkt mellom \(x\) og \(x\) + \(h\) dersom \(f(x)\) \(\cdot\) \(f(x + h)\) &lt; 0.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Ta utgangspunkt i figuren for å forklare hva slags punkt vi har mellom \(x\) og \(x\) + \(h\) dersom \(f&#x27;(x)\) \(\cdot\) \(f&#x27;(x + h)\) &lt; 0.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) hvis \(f(x)\) \(\cdot\) \(f(x+h)\) &lt; 0 er en av \(f(x)\) og \(f(x+h)\) negativ, og en positiv <br>
+	b) lignende argument som i a)..., topp- eller bunnpunkt<br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[ f(x) = 2x^3 - 9x^2  + 27 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Vis at \(f\) har et nullpunkt når \(x\) er 3.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Vis at \(f\) har ekstremalpunkter når \(x\) er 0 og 3.</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Regn ut \(f(-2)\) og \(f(-1)\), og bruk resultatet til å forklare at \(f\) har et nullpunkt mellom \(-\)2 og \(-\)1.</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Forklar at programmet nedenfor skriver ut et nullpunkt.</p>
+</div>
+                    <div class="subtask">
+<p>Hva annet skriver programmet ut?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(f(3)=0\)<br>b) \(f\prime(x)=6x(x-3)\), med fortegnsskifte ved 0 og 3.<br>c) \(f(-2)=-25\) og \(f(-1)=16\). Kontinuitet gir et nullpunkt mellom −2 og −1.<br>d) Nullpunkt (linje 10–11) og ekstremalpunkt (linje 12–13).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <div class="display-math">\[ f(x) = x^3 + 3x^2 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem ekstremal- og nullpunktene til \(f\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Tegn en skisse av grafen til \(f\).</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Forklar hva programkoden nedenfor skriver ut.</p>
+</div>
+<pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>def f(x):
+return x **3 + 3*x **2
+
+h = 0.01
+def Df(x):
+ return ( f(x+h) - f(x) )/h
+
+def DDf (x):
+   return ( Df(x+h) - Df(x) )/h
+
+x = -10
+while x < 10:
+   if DDf (x) <= 0 and DDf(x+h) > 0:
+      print (’Positiv : ’, (x, f(x)))
+   if DDf (x) >= 0 and DDf(x+h) < 0:
+      print (’Negativ : ’, (x, f(x)))
+   x = x + h</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ekstremalpunkter: \((-2, 4)\) og \((0, 0)\)   &emsp;  nullpunkter: \(-3\) og 0  &emsp;  b) ... <br>
+c) ... <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+    <img src="bunn.png" style="width:56.2%" alt="Figur: bunn" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: bunn.png</figcaption>
+</figure>
+                    <p>Programkoden nedenfor skriver ut (0.18, 0.91). <br></p>
+
+<pre class="codebox" style="background:#0f172a;color:#e5e7eb;padding:1em;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;"><code>def f(x):
+return -x **3 + 3*x **2 - x + 1
+
+h = 0.01
+def Df(x):
+   return ( f(x+h) - f(x) )/h
+
+x = 0.20
+while Df(x) < Df(x + h):
+   x = x + h
+
+print (x, f(x))</code></pre>
+
+                    <div class="subtask"><p><strong>a)</strong> Forklar hvordan programkoden virker.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Juster koden, slik at den skriver ut toppunktet.</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Bestem eksakte verdier for \(x\)-verdiene til ekstremalpunktene.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) så lenge den deriverte er negativ øker \(x\)-verdien <br>
+b) linje 8: x = 1  &emsp;  linje 9: while Df(x) &gt; 0:  &emsp;  c) \(\frac{3\pm\sqrt{6}}{3}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et rektangel \(ABCD\) er begrenset av grafen til \(f\) og \(x\)-aksen slik figuren viser.</p>
+                    <figure>
+    <img src="rektopt.png" style="width:43.8%" alt="Figur: rektopt" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: rektopt.png</figcaption>
+</figure>
+                    <p>Bestem koordinatene til \(A\) slik at rektangelet blir størst mulig.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(3\) \(-\) \(\sqrt{3}\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt trekanten i figuren.</p>
+                    <figure>
+    <img src="trekantopt.png" style="width:46.9%" alt="Figur: trekantopt" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: trekantopt.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Vis at arealet av \(\Delta OPQ\) kan skrives som</p>
+</div>
+                    <div class="display-math">\[ F(x) = \frac{x^3 - 6x^2 + 9x}{4} \]</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem \(x\) slik at arealet blir størst mulig.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac{gh}{2}\) = \(\frac{x\cdot f(x)}{2}\) = \(\frac{x^3-6x^2+9x}{4}\)  &emsp;  b) 1  <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Et trapes \(ABCD\) er begrenset av grafen til \(f\) og \(x\)-aksen slik figuren viser.</p>
+                    <figure>
+    <img src="trapopt.png" style="width:50.0%" alt="Figur: trapopt" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: trapopt.png</figcaption>
+</figure>
+                    <p>Punktene er gitt ved \(A(-3, 0)\), \(B(3, 0)\), \(C(k, f(k))\) og \(D(-k, f(-k))\).<br></p>
+                    <p>Bestem \(k\) slik at trapeset blir størst mulig.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>1 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^3 - 3x^2 - 9x \;\;\;,\;\;\; D_f = [a, b] \]</div>
+                    <p>Funksjonen \(f\) har en omvendt funksjon \(g\). Definisjonsmengden til \(f\) skal være størst mulig, og 1 skal være i definisjonsmengden.<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Bestem definisjonsmengden til \(f\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Vis at punktet (\(-\)11, 1) ligger på \(g\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(D_f\) = [\(-1\), 3]  &emsp;  b) \(f(1)\) = \(-11\) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt funksjonen \(f(x)\) = \(x^3\) \(-\) 6\(x\).<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Bestem topp- og bunnpunktet til \(f\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Bestem det største intervallet \(I\) = [\(a\), \(b\)] slik at 1 \(\in\) \(I\) og \(f\) har en omvendt funksjon når \(I\) er definisjonsmengden til \(f\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \((-\sqrt{2}, 4\sqrt{2})\) og \((\sqrt{2}, -4\sqrt{2})\)  &emsp;  b) \(I\) = [\(-\sqrt{2}\), \(\sqrt{2}\)] <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^n \;\;\;\;,\;\;\; D_f = \mathbb{R} \]</div>
+                    <p>hvor \(n\) er et positivt heltall.<br></p>
+                    <div class="subtask"><p><strong>a)</strong> Forklar hvordan monotoniegenskapene til \(f\) avhenger av \(n\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> For hvilke verdier av \(n\) har \(f\) en omvendt funksjon?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(n\) er partall: synker før 0, og vokser etter  &emsp;  \(n\) er oddetall: vokser før og etter 0   <br>
+b) omvendt funksjon når \(n\) er oddetall, ikke ellers<br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2H13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Vurder om hver påstand er sann eller usann.<br></p>
+                    <div class="subtask"><p><strong>a)</strong> PÅSTAND: En funksjon som både synker og stiger kan ikke ha en omvendt funksjon.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> PÅSTAND: En tredjegradsfunksjon \(f\) med definisjonsmengde \(D_f\) \(\in\) \(\mathbb{R}\) (alle tall) kan ikke ha en omvendt funksjon.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) usann (f.eks. rasjonal funksjon)  &emsp;  b) usann (f.eks. \(f(x)\) = \(x^3\)) <br></p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-9">
+                <h2>Vendepunkter</h2>
+
+                <article class="exercise" id="oppgave-2I1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafikkfeltet viser grafen til funksjonen \(f\).</p>
+                    <figure>
+    <img src="mono.png" style="width:56.2%" alt="Figur: mono" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: mono.png</figcaption>
+</figure>
+                    <p>Gjør avlesninger i grafikkfeltet for å bestemme tilnærmingsverdier for vendepunktene til funksjonen.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>4 og 6 <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2I2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Vis at \(f\) ikke har noe vendepunkt.</p>
+                    <div class="math-grid">
+    <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  f(x) = x^2\)</div>
+    <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  f(x) = (x - 1)^2\)</div>
+    <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  f(x) = x^2 - 1\)</div>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(f&#x27;&#x27;(x)\) = 2 \(\neq\) 0 (både i a, b og c) <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2I3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En generell 3. gradsfunksjon kan skrives som</p>
+                    <div class="display-math">\[ f(x) = ax^3 + bx^2 + cx + d \]</div>
+                    <p>PÅSTAND: Vendepunktet til en tredjegradsfunksjon ligger midt mellom topp- og bunnpunktet.<br> 
+Vurder påstanden.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Påstanden er riktig dersom tredjegradsfunksjonen har både topp- og bunnpunkt.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2I4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^3 - 6x^2 + 12x - 7 \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Bestem vendepunktet til \(f\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Vis at \(f&#x27;(x)\) = 0 bare har én løsning.</p>
+</div>
+                    <p>PÅSTAND: Hvis \(g&#x27;(x)\) = 0 bare har én løsning når \(g(x)\) er en vilkårlig tredjegradsfunksjon, så vil løsningen gi \(x\)-verdien til vendepunktet til \(g\).<br></p>
+                    <div class="subtask"><p><strong>c)</strong> Vurder påstanden.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \((2, 1)\)  &emsp;  b) \(f&#x27;(x)\) = \(3x^2\) \(-\) \(12x\) + 12 = \(3(x-2)^2\)  &emsp;  c) riktig <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2I5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Vurder følgende påstander:<br></p>
+                    <div class="subtask"><p><strong>a)</strong> PÅSTAND: En andregradsfunksjon har alltid nøyaktig ett vendepunkt.</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> PÅSTAND: En tredjegradsfunksjon har alltid nøyaktig ett vendepunkt.</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> PÅSTAND: En polynomfunksjon med høyere grad enn 2 vil alltid ha minst ett vendepunkt.</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) usann  &emsp;  b) sann  &emsp;  c) usann <br></p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2I6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \frac{2x - 3}{x + 6} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> Tegn en skisse av grafen til \(f\).</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Har \(f\) ekstremalpunkter?</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Har \(f\) vendepunkter?</p>
+</div>
+                    <div class="subtask"><p><strong>d)</strong> Bestem monotoniegenskapene til \(f\).</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ... &emsp; b) Nei &emsp; c) Nei &emsp; d) Vokser både for \(x&lt;-6\) og for \(x&gt;-6\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-2I7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+		-x^2 + (2+k)x \;\;\;\;,\;\;\; x &lt; k \\
+		x^2 + (2-k)x \;\;\;\;\;\;\;,\;\;\; x \geq k
+\end{cases} \]</div>
+                    <div class="subtask"><p><strong>a)</strong> For hvilke verdier av \(k\) har \(f\) ekstremalpunkt?</p>
+</div>
+                    <p>I resten av oppgaven setter vi \(k\) = 1.<br></p>
+                    <div class="subtask"><p><strong>b)</strong> Tegn fortegnslinje for \(f(x)\), \(f&#x27;(x)\) og \(f&#x27;&#x27;(x)\).</p>
+</div>
+                    <div class="subtask"><p><strong>c)</strong> Har \(f\) vendepunkt?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(k&lt;-2\) eller \(k&gt;2\) &emsp; b) ... &emsp; c) Ja, grafen skifter krumning i \((1,2)\), men er ikke deriverbar der. Dersom vendepunkt defineres med krav om deriverbarhet, er svaret nei.</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-2I10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Én av grafene nedenfor er grafen til en funksjon på formen \(a^x\). 
+                        <br>Tre av grafene er grafen til funksjoner på formen \(x^b\) + \(c\).</p>
+                    <p>De fire resterende grafene er grafene til de dobbeltderiverte av grafene som er beskrevet over.</p>
+                    <figure>
+    <img src="grafOgDer.png" style="width:81.2%" alt="Figur: grafOgDer" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <figcaption hidden>Figur mangler: grafOgDer.png</figcaption>
+</figure>
+                    <div class="subtask"><p><strong>a)</strong> Sorter grafene i par; grafen til funksjonen og grafen til den dobbeltderiverte. Husk at du må begrunne løsningen din!</p>
+</div>
+                    <div class="subtask"><p><strong>b)</strong> Hvilke av grafene er grafer til funksjoner med en omvendt funksjon?</p>
+</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) G (\(a^x\)) og A , E og H, F og D, B og C  &emsp;  b) A, B, C og G <br></p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

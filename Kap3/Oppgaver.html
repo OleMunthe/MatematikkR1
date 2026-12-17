@@ -1,0 +1,1257 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Sammensatte funksjoner</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Derivasjon av omvendte funksjoner</a>
+            <a href="#del-2">Derivasjon av ln(\(u\)) og e\(^u\)</a>
+            <a href="#del-3">Kjerneregelen</a>
+            <a href="#del-4">Produkt- og brøkregelen</a>
+            <a href="#del-5">Eksponentiell og logistisk vekst</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Sammensatte funksjoner</h1>
+
+            <section id="del-1">
+                <h2>Derivasjon av omvendte funksjoner</h2>
+
+                <article class="exercise" id="oppgave-3A1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^2 \;\;\;,\;\;\; x \leq 0 \]</div>
+                    <p>Funksjonen \(g\) er den omvendte funksjonen til \(f\).<br></p>
+                    <div class="subtask"><strong>a)</strong> Tegn grafen til \(f\) for \(x\) \(\in\) [\(-\)4, 0].</div>
+                    <div class="subtask"><strong>b)</strong> Tegn grafen til \(g\) for \(x\) \(\in\) [0, 16].</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \(g&#x27;(9)\) på to ulike måter.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ...  &emsp;  b) ...  &emsp;  c) \(-\frac{1}{6}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3A2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = x^2 + x \;\;\;,\;\;\; x &gt; 0 \]</div>
+                    <p>Funksjonen \(g\) er den omvendte funksjonen til \(f\).<br></p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(g&#x27;(2)\).</div>
+                    <p>Vi endrer definisjonsmengden til \(x\leq -\frac{1}{2}\).<br></p>
+                    <div class="subtask"><strong>b)</strong> Bestem \(g&#x27;(2)\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac{1}{3}\)  &emsp;  b) \(-\frac{1}{3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3A3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = e^x + 1 \]</div>
+                    <p>Funksjonen \(g\) er den omvendte funksjonen til \(f\).<br></p>
+                    <p>Bestem \(g&#x27;(2)\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>1</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3A4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = e^x \]</div>
+                    <p>Funksjonen \(g\) er den omvendte funksjonen til \(f\).<br></p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(g&#x27;(2)\) ved å bruke regelen \(g&#x27;(b)\) = \(\frac{1}{f&#x27;(a)}\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(g&#x27;(2)\) uten å bruke regelen i oppgave a).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac{1}{2}\)  &emsp;  b) \(\frac{1}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3A5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \frac{1}{3}x^3 -2x^2 - 1 \]</div>
+                    <p>og har definisjonsmengden \(I\) = \([a, b]\), der \(a\), \(b\) \(\in\) \(\mathbb{R}\).<br></p>
+                    <div class="subtask"><strong>a)</strong> Bestem det største intervallet \(I\), slik at \(f\) har en omvendt funksjon \(g\) når \(2\) er i intervallet \(I\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem stigningstallet til tangenten til grafen til \(g\) i punktet \((-10, 3)\).</div>
+                    <p>Grafen til \(g\) har en annen tangent med samme stigningstall som tangenten i punktet \((-10, 3)\).<br></p>
+                    <div class="subtask"><strong>c)</strong> Bestem koordinatene til tangeringspunktet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(I=[0,4]\)  &emsp;  b) \(-\frac{1}{3}\)  &emsp;  c) \(\left(-\frac{8}{3}, 1 \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3A6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafen til \(f\) er vist i grafikkfeltet.</p>
+                    <figure>
+                        <img src="deromv.png" style="width:56.2%" alt="Figur: deromv" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: deromv.png</figcaption>
+                    </figure>
+                    <p>Funksjonen \(g\) er den omvendte funksjonen til \(f\).<br></p>
+                    <p>Gjør avlesninger for å bestemme tilnærmingsverdier for<br></p>
+                    <div class="subtask"><strong>a)</strong> \(g&#x27;(1)\)</div>
+                    <div class="subtask"><strong>b)</strong> \(g&#x27;(4)\)</div>
+                    <div class="subtask"><strong>c)</strong> løsningen av ulikheten \(g&#x27;(x)\) &gt; \(-1\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\approx\) \(-2\)  &emsp;  b) \(\approx\) \(-\frac{1}{3}\)  &emsp;  c) ca. \(x\) &gt; \(-\frac{1}{2}\)</p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-2">
+                <h2>Derivasjon av ln(\(u\)) og e\(^u\)</h2>
+
+                <article class="exercise" id="oppgave-3B1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Deriver uttrykkene.<br></p>
+                    <div class="math-grid">
+                        <div>\(\displaystyle \text{a)} \;\;\;  5e^{2x}\)</div>
+                        <div>\(\displaystyle \text{b)} \;\;\;  e^{2x} + x\)</div>
+                        <div>\(\displaystyle \text{c)} \;\;\;  5e^{2x^3 + x}\)</div>
+                        <div>\(\displaystyle \text{d)} \;\;\;   e^{2x^3 + x} + x\)</div>
+                        <div>\(\displaystyle \text{e)} \;\;\;  5\ln\left(2x+1\right)\)</div>
+                        <div>\(\displaystyle \text{f)} \;\;\;  \ln\left( e^{2x+1} + x \right)\)</div>
+                        <div>\(\displaystyle \text{g)} \;\;\;  5\ln\left(x^3 + x\right)\)</div>
+                        <div>\(\displaystyle \text{h)} \;\;\;  \ln\left( e^{2x^3 + x} + x \right)\)</div>
+                        <div>\(\displaystyle \text{i)} \;\;\;  e^{\ln\left( 2x + 1 \right)}\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 10\(e^{2x}\)  &emsp;  b) 2\(e^{2x}\) + 1  &emsp;  c) 5(\(6x^2\) + 1)\(e^{2x^3+x}\)  &emsp;  d) (\(6x^2\) + 1)\(e^{2x^3+x}\) + 1  &emsp;  e) \(\frac{10}{2x+1}\) <br>
+                              f) \(\frac{2e^{2x+1}+1}{e^{2x+1}+x}\)  &emsp;  g) \(\frac{15x^2+5}{x^3+x}\)  &emsp;  h) \(\frac{(6x^2+1)e^{2x^3+x}+1}{e^{2x^3+x}+x}\)
+                        &emsp;  i) 2</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+                    		e^x \;\;\;\;\;\;\;\;\;\;,\;\;\; x &lt; 0 \\
+                    		a - e^{b \cdot x} \;\;,\;\;\; x \geq 0
+                    \end{cases} \]</div>
+                    <p>Bestem \(a\) og \(b\) slik at \(f\) blir deriverbar for alle \(x\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a\) = 2 og \(b\) = \(-1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+                    		-\ln(a - x) \;\;\;,\;\;\; x &lt; 1 \\
+                    		\ln(b + x) \;\;\;\;\;\,\;,\;\;\; x \geq 1
+                    \end{cases} \]</div>
+                    <p>Bestem \(a\) og \(b\) slik at \(f\) blir deriverbar når \(x\) = 1.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a\) = 2 og \(b\) = 0</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+                    		e^{-(x+a)^2} \;\;\;,\;\;\; x &lt; 0 \\
+                    		e^{b \cdot x} \;\;\;\;\;\,\;,\;\;\; x \geq 0
+                    \end{cases} \]</div>
+                    <p>Bestem \(a\) og \(b\) slik at \(f\) blir deriverbar.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a\) = \(b\) = 0</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved \(f(x)\) = \(e^{-(x-1)^2}\) der \(x\) \(\in\) \(\mathbb{R}\).<br></p>
+                    <p>Bestem likningen til tangenten i punktet \((0, f(0))\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(y\) = \(\frac{2}{e}x\) + \(\frac{1}{e}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved \(f(x)\) = \(e^{2x}\) der \(x\) \(\in\) \(\mathbb{R}\).<br></p>
+                    <p>Grafen til \(f\) har en tangent som går gjennom origo.<br></p>
+                    <p>Bestem eksakte verdier for koordinatene til tangeringspunktet.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\left(\frac{1}{2}, e \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved \(f(x)\) = \(\ln(2x)\) der \(x>0\).<br></p>
+                    <p>Grafen til \(f\) har en tangent som går gjennom origo.<br></p>
+                    <p>Bestem eksakte verdier for koordinatene til tangeringspunktet.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(\left(\frac{e}{2}, 1 \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3B8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved \(f(x)\) = \(\ln((x+1)^2)\) der \(x\) \(\in\) \(\mathbb{R}\) / \(\{-1\}\).<br></p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(f&#x27;(x)\)</div>
+                    <div class="subtask"><strong>b)</strong> Tegn en skisse av grafen til \(f&#x27;(x)\)</div>
+                    <p>Vi begrenser definisjonsmengden til \(x>-1\). Funksjonen \(g\) er den omvendte funksjonen til \(f\) med denne definisjonsmengden.<br></p>
+                    <div class="subtask"><strong>c)</strong> Bruk resultatet i a) og b) for å tegne en skisse av grafen til \(g\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(f&#x27;(x)\) = \(\frac{2}{x+1}\)  &emsp;  b) ...  &emsp;  c) Skisse av \(g(x)=e^{x/2}-1\).</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                 <article class="exercise" id="oppgave-3Bsnøball1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En snøball kastes ned fra en høy bygning.</p>
+                    <figure>
+                        <img src="snøballkast.png" style="width:18%" alt="Figur: snøballkast" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: snøballkast.png</figcaption>
+                    </figure>
+                    <p>Etter \(t\) sekunder er farten, målt i meter per sekund, til snøballen</p>
+                    \[  v(t) = 8\text{,}8 \cdot 7\text{,}8 \cdot e^{- k \cdot t} \]
+                    <p>hvor \(k\) er en konstant.</p>
+                    <div class="subtask">a) Bestem startfarten til snøballen.</div>
+                    <p>Etter 0,50 sekunder er farten til snøballen 4,64 m/s.</p>
+                    <div class="subtask">b) Bestem verdien til \(k\).</div>
+                    <div class="subtask">c)	Lag en formel for tiden som funksjon av farten.</div>
+                     <div class="subtask">d) Hvor lang tid tar det før farten er 6,7 m/s?</div>    
+                           <div class="subtask">e)	Bestem et uttrykk for akselerasjonen til snøballen.</div> 
+                                <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 1,0 m/s &emsp;  b) 1,2572 &emsp;  c) \(t(v) = 0\text{,}7954 \ln \left( \frac{7\text{,}8}{8\text{,}8 - v} \right) \) &emsp;  d) 1,0 s &emsp;  e) \(9\text{,}81 \cdot e^{-1\text{,}26 t}\)
+                            </p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                 <article class="exercise" id="oppgave-3Bsnøball2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Tommy ruller en snøball utfor kanten av en klippe.</p>
+                    <figure>
+                        <img src="TommyPrekestolen.png" style="width:33%" alt="Figur: trekantoptimering" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: trekantoptimering.png</figcaption>
+                    </figure>
+                    <p>Strekningen, målt i meter, snøballen har tilbakelagt etter \(t\) sekunder er gitt ved</p>
+                    \[  s(t) = 100t + 1000e^{-0\text{,}10 \cdot t} - 1000 \]
+                    <p>Tommy har skrevet et program for å beregne hvor lang tid det tar før snøballen har fått farten 50 m/s. Når kodelinjene nedenfor settes sammen i riktig rekkefølge, får vi programmet.</p>
+<figure>
+                        <img src="kodekaos1.png" style="width:52%" alt="Figur: kodekaos" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: kodekaos1.png</figcaption>
+                    </figure>
+                    <div class="subtask">Sett sammen kodelinjene i riktig rekkefølge og forklar hva programmet skriver ut.</div>
+                                <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Programmet skriver ut at det tar 6,9 s, og at den da har falt 192 m.
+                                Se forklaringer i <em>#kommentarene</em> nedenfor 👇
+                            </p>
+                            <pre class="codebox"><code>from math import e
+
+def f(x):
+     return 100*x + 1000*e**(-0.10*x) - 1000
+
+dx = 0.001
+def Df(x):
+    return (f(x + dx) - f(x))/dx # Definerer den deriverte, altså farten
+
+x = 0 # startverdi for x
+while Df(x) < 50: # Så lenge farten er mindre enn 50 m/s...
+     x = x + dx  # ...så øker x-verdien (tiden)
+print(x, f(x)) # Skriver ut tiden og strekningen</code></pre>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <section id="del-3">
+                <h2>Kjerneregelen</h2>
+
+                <article class="exercise" id="oppgave-3C1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Deriver uttrykkene.<br></p>
+                    <div class="math-grid">
+                        <div>\(\displaystyle \text{a)} \;\;\;  (2x^3 + 1)^5\)</div>
+                        <div>\(\displaystyle \text{b)} \;\;\;  \sqrt{2x^3 + 1}\)</div>
+                        <div>\(\displaystyle \text{c)} \;\;\;  (2x^3 + x)^5\)</div>
+                        <div>\(\displaystyle \text{d)} \;\;\;  \sqrt{2x^3 + x}\)</div>
+                        <div>\(\displaystyle \text{e)} \;\;\;  \left( e^{2x} + x \right)^5\)</div>
+                        <div>\(\displaystyle \text{f)} \;\;\;  \left( e^{2x^3 + x} + x \right)^5\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(30x^2(2x^3+1)^4\)  &emsp;  b) \(\frac{3x^2}{\sqrt{2x^3+1}}\)  &emsp;  c) \(5(2x^3+x)^4(6x^2+1)\) <br>
+                            d) \(\frac{6x^2+1}{2\sqrt{2x^3+x}}\)  &emsp;  e) \(5(e^{2x}+x)^4(2e^{2x}+1)\)  &emsp;  f) \(5(e^{2x^3+x}+x)^4((6x^2+1)e^{2x^3+x}+1)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = (2x + 1)^2 \]</div>
+                    <div class="subtask"><strong>a)</strong> Bruk kjerneregelen for å derivere \(f\).</div>
+                    <div class="subtask"><strong>b)</strong> Vis at \(f(x)\) = 4\(x^2\) + 4\(x\) + 1 og bestem \(f&#x27;(x)\) ved hjelp av dette uttrykket.</div>
+                    <div class="subtask"><strong>c)</strong> Vis at svarene i a) og b) er like.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(4(2x+1)\)  &emsp;  b) \(8x\) + 4  &emsp;  c) Gang inn 4-tallet i uttrykket fra a).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \begin{cases}
+                    		x^2 \;\;\;\;\;\;\;\;\;\;\;,\;\;\; x &lt; 1 \\
+                    		\sqrt{ax + b} \;\;,\;\;\; x \geq 1
+                    \end{cases} \]</div>
+                    <p>Bestem \(a\) og \(b\) slik at \(f\) blir deriverbar for alle \(x\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(a\) = 4 og \(b\) = \(-3\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \left( 2x - x^3 \right)^{\frac{1}{3}} \]</div>
+                    <div class="subtask"><strong>a)</strong> Vis at den deriverte kan skrives som
+                    
+                    
+                    <div class="display-math">\[ f'(x) = \frac{2 - 3x^2}{3\left( 2x - x^3 \right)^{\frac{2}{3}}} \]</div>
+                    
+                    </div>
+                    <div class="subtask"><strong>b)</strong> Forklar at \(f&#x27;(x)\) = 0 når 2 \(-\) 3\(x^2\) = 0.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \(x\)-verdien til bunnpunktet til \(f\).</div>
+                    <div class="subtask"><strong>d)</strong> Bestem \(x\)-verdien til toppunktet til \(f\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ...  &emsp;  b) Telleren er null og nevneren er ulik null.  &emsp;  c) \(-\sqrt{\frac{2}{3}}\)  &emsp;  d) \(\sqrt{\frac{2}{3}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = e^{-(x-2)^2} \;\;\;\;,\;\;\; D_f = [2, \rightarrow \rangle \]</div>
+                    <div class="subtask"><strong>a)</strong> Vis/forklar at \(f&#x27;(x)\) = \(-2(x-2)e^{-(x-2)^2}\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem monotoniegenskapene til \(f\).</div>
+                    <div class="subtask"><strong>c)</strong> Har \(f\) en omvendt funksjon?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ...  &emsp;  b) synker i hele def.området  &emsp;  c) ja</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Deriver uttrykkene.<br></p>
+                    <div class="math-grid">
+                        <div>\(\displaystyle \text{a)} \;\;\;  e^{(2x^3 + 1)^5}\)</div>
+                        <div>\(\displaystyle \text{b)} \;\;\;  e^{\sqrt{2x^3 + 1}}\)</div>
+                        <div>\(\displaystyle \text{c)} \;\;\;  \ln((2x^3 + x)^5)\)</div>
+                        <div>\(\displaystyle \text{d)} \;\;\;  \ln(\sqrt{2x^3 + x})\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(30x^2(2x^3+1)^4e^{(2x^3+1)^5}\)  &emsp;  b) \(\frac{3x^2e^{\sqrt{2x^3+1}}}{\sqrt{2x^3+1}}\) <br>
+                            c) \(\frac{5(6x^2+1)}{2x^3+x}\)  &emsp;  d) \(\frac{6x^2+1}{2(2x^3+x)}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem monotoniegenskapene og ekstremalpunktene til funksjonene</p>
+                    <div class="math-grid">
+                        <div>\(\displaystyle \text{a)} \;\;\;  f(x) = e^{-x^2}\)</div>
+                        <div>\(\displaystyle \text{b)} \;\;\;  f(x) = e^{-(x - 1)^2}\)</div>
+                        <div>\(\displaystyle \text{c)} \;\;\;  f(x) = e^{-x^2} - 1\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) vokser før 0 og synker etter, toppunkt i (0, 1) <br>
+                            b) vokser før 1 og synker etter, toppunkt i (1, 1) <br>
+                            c) vokser før 0 og synker etter, toppunkt i (0, 0)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem vendepunktene dersom \(f\) har vendepunkter.</p>
+                    <div class="math-grid">
+                        <div>\(\displaystyle \text{a)} \;\;\;  f(x) = e^{-x^2}\)</div>
+                        <div>\(\displaystyle \text{b)} \;\;\;  f(x) = e^{-(x - 1)^2}\)</div>
+                        <div>\(\displaystyle \text{c)} \;\;\;  f(x) = e^{-x^2} - 1\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\left( \pm\frac{1}{\sqrt{2}}, \frac{1}{\sqrt{e}} \right)\)  &emsp;  b) \(\left( \pm\frac{1}{\sqrt{2}}+1, \frac{1}{\sqrt{e}} \right)\)  &emsp;  c) \(\left( \pm\frac{1}{\sqrt{2}}, \frac{1}{\sqrt{e}}-1 \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3C9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved \(f(x)\) = \(3^{x}\).<br></p>
+                    <div class="subtask"><strong>a)</strong> Forklar at \(f(x)\) = \(e^{\ln(3) \cdot x}\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem \(f&#x27;(x)\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \((a^x)&#x27;\) når \(a>0\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) def. av ln gir \(e^{\ln(3)}\) = 3  &emsp;  b) \(3^x\cdot\ln(3)\)  &emsp;  c) \(a^x\cdot\ln(a)\)</p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-4">
+                <h2>Produkt- og brøkregelen</h2>
+
+                <article class="exercise" id="oppgave-3D1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Deriver uttrykkene</p>
+                    <div class="math-grid">
+                        <div>\(\displaystyle \text{a)} \;\;\;  x^2 \cdot e^x\)</div>
+                        <div>\(\displaystyle \text{b)} \;\;\;  x^2 \cdot \ln x\)</div>
+                        <div>\(\displaystyle \text{c)} \;\;\;  e^x \cdot \ln x\)</div>
+                        <div>\(\displaystyle \text{d)} \;\;\;  x \cdot e^{x^2 + 1}\)</div>
+                        <div>\(\displaystyle \text{e)} \;\;\;  x \cdot \ln(x^2 + 1)\)</div>
+                        <div>\(\displaystyle \text{f)} \;\;\; x \sqrt{x^2 + 1}\)</div>
+                        <div>\(\displaystyle \text{g)} \;\;\;  \frac{e^x}{x}\)</div>
+                        <div>\(\displaystyle \text{h)} \;\;\;  \frac{e^x}{x-1}\)</div>
+                        <div>\(\displaystyle \text{i)} \;\;\; \frac{e^{x^2 + 1}}{x^2-1}\)</div>
+                        <div>\(\displaystyle \text{j)} \;\;\;  \frac{\sqrt{x^2 + 1}}{x}\)</div>
+                        <div>\(\displaystyle \text{k)} \;\;\;  \frac{e^x}{\left( x + 1 \right)^2}\)</div>
+                        <div>\(\displaystyle \text{l)} \;\;\; \frac{e^{x^2}}{\left( x^2 + 1 \right)^2}\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(2xe^x\) + \(x^2e^x\)  &emsp;  b) \(2x\ln x\) + \(x\)  &emsp;  c) \(e^x\ln x\) + \(\frac{e^x}{x}\) <br>
+                            d) \(e^{x^2+1}\) + \(2x^2e^{x^2+1}\)  &emsp;  e) \(\ln(x^2+1)\) + \(\frac{2x^2}{x^2+1}\)  &emsp;  f) \(\sqrt{x^2+1}\) + \(\frac{x^2}{\sqrt{x^2+1}}\)  <br>
+                            g) \(\frac{xe^x-e^x}{x^2}\)  &emsp;  h) \(\frac{xe^x-2e^x}{(x-1)^2}\)  &emsp;  i) \(\frac{2x^3e^{x^2+1}-4xe^{x^2+1}}{(x^2-1)^2}\)  <br>
+                            j) \(\frac{1}{\sqrt{x^2+1}}\) \(-\) \(\frac{\sqrt{x^2+1}}{x^2}\)  &emsp;  k) \(\frac{x^2e^x-e^x}{(x+1)^4}\)  &emsp;  l) \(\frac{2x^3e^{x^2} - 2xe^{x^2}}{(x^2+1)^3}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt funksjonen \(f(x)\) = \(x^3\).<br></p>
+                    <p>Vi kan skrive funksjonen som \(f(x)\) = \(x^2\) \(\cdot\) \(x\).<br></p>
+                    <p>Sett \(u\) = \(x^2\) og \(v\) = \(x\) og bruk produktregelen for å derivere \(f\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(2x\cdot x\) + \(x^2 \cdot 1\) = \(3x^2\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Gitt funksjonen \(f(x)\) = 3\(x^3\).<br></p>
+                    <p>Sett \(u\) = 3 og \(v\) = \(x^3\) og bruk produktregelen for å derivere \(f\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(0 \cdot x^3\) + \(3 \cdot 3x^2\) = \(9x^2\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Funksjonen \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \frac{x}{e^x} \]</div>
+                    <div class="subtask"><strong>a)</strong> Bruk brøkregelen for å derivere \(f\).</div>
+                    <p>Ved hjelp av potensregler kan vi skrive \(f\) som</p>
+                    <div class="display-math">\[ f(x) = x \cdot e^{-x} \]</div>
+                    <div class="subtask"><strong>b)</strong> Bruk produktregelen for å derivere \(f\).</div>
+                    <div class="subtask"><strong>c)</strong> Vis at svarene i oppgave a) og b) er like.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\frac{e^x - xe^x}{e^{2x}}\) = \(\frac{1-x}{e^x}\)  &emsp;  b) \(e^{-x}\) \(-\) \(xe^{-x}\)  &emsp;  c) \(e^{-x}(1-x)=\frac{1-x}{e^x}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En funksjon er gitt ved</p>
+                    \[  f(x) = x \cdot \ln(1 - x^2) \]
+                     <div class="subtask"><strong>a)</strong> Forklar at den største definisjonsmengden \(f\) kan ha er \(D_f = \langle -1, 1 \rangle \)</div>
+                      <div class="subtask"><strong>b)</strong> Forklar at \(f\) har en omvendt funksjon. Bestem definisjons- og verdimengden.</div>
+                       <div class="subtask"><strong>c)</strong> Vis at den omvendte funksjonen går gjennom punktet \(\left( \ln\left(\frac{\sqrt{3}}{2}\right), \frac{1}{2} \right)\)</div>
+<p>Den omvendte funksjonen til \(f\) er \(g\).</p>
+ <div class="subtask"><strong>d)</strong> Bestem \(g'\left( \ln\left( \frac{\sqrt{3}}{2} \right)\right)\).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\ln\) er bare definert for positive verdier, så \(1 - x^2 > 0\), som gir \(-1 < x < 1\) <br>
+                            b) funksjonen \(f\) synker for alle \(x\), og har dermed en omvendt funksjon &emsp; \(D = \langle -\infty , \infty \rangle\) og \(V = \langle -1, 1 \rangle\) <br>
+                        c) \(f\left(\frac{1}{2}\right) = \ln\left(\frac{\sqrt{3}}{2} \)
+                     <br>d) \(g'\left( \ln\left( \frac{\sqrt{3}}{2} \right)\right) = \frac{1}{f'\left(\frac{1}{2}\right)} = \frac{1}{\ln\left(\frac{3}{4}\right) - \frac{2}{3}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+                <article class="exercise" id="oppgave-3D5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Grafikkfeltet viser grafen til funksjonen \(f\).</p>
+                    <figure>
+                        <img src="x3eminx.png" style="width:62.5%" alt="Figur: x3eminx" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: x3eminx.png</figcaption>
+                    </figure>
+                    <div class="subtask"><strong>a)</strong> Bestem eksakte verdier for \(x\)-verdiene til vendepunktene til grafen.</div>
+                    <div class="subtask"><strong>b)</strong> Tegn en fortegnslinje for \(f(x)\) og en fortegnslinje for \(f&#x27;(x)\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem monotoniegenskapene til \(f\).</div>
+                    <div class="subtask"><strong>d)</strong> Bestem ved regning toppunktet og terrassepunktet til \(f\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 0, \(3-\sqrt{3}\) og \(3+\sqrt{3}\)  &emsp;  b) ... <br>
+                            c) vokser når \(x\) &lt; 0 og 0 &lt; \(x\) &lt; 3, og synker når \(x\) &gt; 3 <br>
+                            d) toppunkt: \(\left( 3, \frac{27}{e^3} \right)\), og terrassepunkt: (0, 0)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved \(f(x)\) = \(\frac{2x-3}{e^x}\).<br></p>
+                    <div class="subtask"><strong>a)</strong> Bestem \(f&#x27;(2)\) og \(f&#x27;(3)\).</div>
+                    <div class="subtask"><strong>b)</strong> Hva forteller svarene i a) om grafen til \(f\) når \(x\) \(\in\) [2, 3]?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(f&#x27;(2)\) = \(\frac{1}{e^2}\) og \(f&#x27;(3)\) = \(-\frac{1}{e^3}\)  &emsp;  b) har toppunkt</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon er gitt ved \(f(x)\) = \((x^2-4)(x+3)\).<br></p>
+                    <div class="subtask"><strong>a)</strong> Tegn en fortegnslinje for \(f(x)\) og en fortegnslinje for \(f&#x27;(x)\).</div>
+                    <div class="subtask"><strong>b)</strong> Bestem vendepunktet og tangenten i vendepunktet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ...  &emsp;  b) \((-1, -6)\), \(y\) = \(-7x\) \(-\) 13</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem \(x\)-verdiene til vendepunktene dersom \(f\) har vendepunkter.</p>
+                    <div class="math-grid">
+                        <div>\(\displaystyle \text{a)} \;\;\;  f(x) = x \cdot \ln x\)</div>
+                        <div>\(\displaystyle \text{b)} \;\;\;  f(x) = x^2 \cdot \ln x\)</div>
+                        <div>\(\displaystyle \text{c)} \;\;\;  f(x) = (x+1)^2 \cdot \ln(x+1)\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) har ikke  &emsp;  b) \(\frac{1}{e^{\frac{3}{2}}}\)  &emsp;  c) \(\frac{1}{e^{\frac{3}{2}}}-1\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Bestem monotoniegenskapene og ekstremalpunktene til funksjonene</p>
+                    <div class="math-grid">
+                        <div>\(\displaystyle \text{a)} \;\;\;  f(x) = x \cdot \ln x\)</div>
+                        <div>\(\displaystyle \text{b)} \;\;\;  f(x) = x^2 \cdot \ln x\)</div>
+                        <div>\(\displaystyle \text{c)} \;\;\;  f(x) = (x+1)^2 \cdot \ln(x+1)\)</div>
+                    </div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) synker når 0 &lt; \(x\) &lt; \(\frac{1}{e}\) og vokser når \(x\) &gt; \(\frac{1}{e}\), bunnpunkt i \(\left( \frac{1}{e}, -\frac{1}{e}  \right)\) <br>
+                            b) synker når 0 &lt; \(x\) &lt; \(\frac{1}{\sqrt{e}}\) og vokser når \(x\) &gt; \(\frac{1}{\sqrt{e}}\), bunnpunkt i \(\left( \frac{1}{\sqrt{e}}, -\frac{1}{2e}  \right)\) <br>
+                            c) synker når \(-1\) &lt; \(x\) &lt; \(\frac{1}{\sqrt{e}}-1\) og vokser når \(x\) &gt; \(\frac{1}{\sqrt{e}}-1\)<br>
+                              &emsp;  bunnpunkt i \(\left( \frac{1}{\sqrt{e}}-1, -\frac{1}{2e}  \right)\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>Herman har skrevet programkoden nedenfor.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem omtrent hvilket tall programkoden skriver ut.</div>
+                    <p>Herman endrer linje 4 til print( f(2.0001) ).<br></p>
+                    <div class="subtask"><strong>b)</strong> Bestem omtrent hvilket tall programkoden nå skriver ut.</div>
+                    <pre class="codebox"><code>def f(x):
+    return (x**2 - 4)/(x - 2)
+
+print( ( f(1.0001) - f(1) ) / 0.0001 )</code></pre>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 1  &emsp;  b) 4</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \left( x^2 - 9 \right)^4 \;\; , \;\;\; x \in \langle 0, 3 \rangle \]</div>
+                    <p>Et rektangel \(R\) har hjørner i \((0, 0)\), \((t, 0)\), \((t, f(t))\) og \((0, f(t))\).</p>
+                    <figure>
+                        <img src="x2min94.png" style="width:56.2%" alt="Figur: x2min94" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: x2min94.png</figcaption>
+                    </figure>
+                    <p>Bestem den verdien av \(t\) som gjør at \(R\) har størst areal.<br></p>
+                    <p>Hva er det største arealet?</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(t\) = 1, som gir areal = 4096</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>For å løse oppgave <span data-oppgave-ref="3D11">3D11</span> har en elev skrevet følgende program:</p>
+                    <pre class="codebox"><code>def A(x):
+    return x*(x**2-9)**4
+
+t = 0
+d = 0.01
+
+while A(t) &lt; A(t+d):
+    t = t + d
+
+print(t, A(t))</code></pre>
+                    <p>Forklar strategien eleven har brukt for å løse oppgaven.<br></p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>Øker \(t\)-verdien med 0,01 så lenge arealet øker, og skriver ut tilnærmet maksimalpunkt og største areal.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3D13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="4x2lnx.png" style="width:53.1%" alt="Figur: 4x2lnx" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: 4x2lnx.png</figcaption>
+                    </figure>
+                    <div class="subtask"><strong>a)</strong> Bestem koordinatene til bunnpunktet på grafen til \(f\).</div>
+                    <p>En elev jobber med funksjonen \(f\) og har skrevet programmet nedenfor:</p>
+                    <pre class="codebox"><code>from math import log # log(x) er kode for ln(x)
+
+a = 0.1
+b = 3
+
+maks_avvik = 0.0001
+
+def f(x):
+     return 4*x**2*log(x)
+
+m = (a + b)/2
+
+while abs(f(m)) &gt;= maks_avvik: # abs() finner absoluttverdien
+     if f(a)*f(m) &lt; 0:
+           b = m
+     else:
+          a = m
+     m = (a + b)/2
+
+print(m)</code></pre>
+                    <div class="subtask"><strong>b)</strong> Forklar hva programmet gjør i linje 11 - 20, og forklar hva eleven ønsker å finne ut.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem verdien som blir skrevet ut når eleven kjører programmet.</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(\left(  \frac{1}{\sqrt{e}}, -\frac{2}{e} \right)\) <br>
+                            b) På linje 11 - 20 bruker programmet halveringsmetoden. Eleven ønsker å finne nullpunktet til \(f\). <br>
+                             c) Programmet skriver ut ca. 1 (siden \(\ln(1)\) = 0).</p>
+                        </div>
+                    </details>
+                </article>
+
+
+
+
+                <article class="exercise" id="oppgave-3D14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="xeminusx2.png" style="width:53.1%" alt="Figur: xeminusx2" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: xeminusx2.png</figcaption>
+                    </figure>
+                    <p>John-Bjørn har lagd programkoden nedenfor.</p>
+                    <pre class="codebox"><code>from math import e
+
+def f(x):
+     return x*e**(-x**2)
+
+h = 0.000001
+
+def Df(x):
+    return (f(x + h) - f(x))/h
+
+a = - 1
+verdi = Df(a)
+
+while a &lt; 1:
+     if Df(a)*Df(a + h) &lt; 0:
+            print(a)
+     a = a + h</code></pre>
+                    <p>Hva ønsker John-Bjørn å finne ut?<br>
+                    Forklar hva programmet gjør på linje 14 – 17.<br>
+                    Bestem verdien(e) som blir skrevet ut når John-Bjørn kjører programmet. <br></p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>John-Bjørn vil finne nullpunktene til den deriverte. <br>
+                            Programmet skriver ut \(a\) hvis den deriverte er null mellom \(a\) og \(a\) + \(h\).<br>
+                            Programmet skriver ut ca. \(-\frac{1}{\sqrt{2}}\) og ca. \(\frac{1}{\sqrt{2}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-3D14ekstra">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>En funksjon \(f\) er gitt ved</p>
+                    \[   f(x) = 3x - e^{0\text{,}45x} \]
+                    <p>Likningen til tangenten i punktet \((x_0, f(x_0))\) er \(y = ax + b\).</p>
+                    <figure>
+                        <img src="trekantoptimering.png" style="width:52%" alt="Figur: trekantoptimering" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: trekantoptimering.png</figcaption>
+                    </figure>
+                    <div class="subtask"><strong>a)</strong> Vis/forklar at \(a = f'(x_0)\) og \(b = f(x_0) - f'(x_0) \cdot x_0\).</div>
+                    <p>Når tangenten tangerer grafen i et punkt mellom toppunktet og nullpunktet lengst til høyre, danner tangenten og koordinataksene en trekant.</p>
+                    <p>Når kodelinjene nedenfor settes sammen i riktig rekkefølge, finner programmet hvilket punkt tangenten må tangere grafen i for at denne trekanten skal være så liten som mulig.</p>
+<figure>
+                        <img src="kodekaos.png" style="width:52%" alt="Figur: kodekaos" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: kodekaos.png</figcaption>
+                    </figure>
+                    <div class="subtask"><strong>b)</strong> Sett sammen kodelinjene i riktig rekkefølge og forklar hvordan programmet fungerer.</div>
+                                <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) \(a\) er stigningstallet, altså \(f'(x_0)\). \(y_0 = ax_0 +b\) gir \(b = y - ax = f(x_0 - f'(x_0)\cdot x_0\).</p>
+                            <p>b) Arealet er \(A(x) = \frac{gh}{2} = \frac{\frac{-b}{a} \cdot b }{2} = - \frac{b^2}{2a} = -\frac{\left( f(x_0 - f'(x_0)\cdot x_0\right)^2}{2 \cdot f(x_0)}\).
+                                Resten forklares i <em>#kommentarene</em> nedenfor 👇
+                            </p>
+                            <pre class="codebox"><code>from math import e
+
+def f(x):
+     return 3*x - e**(0.405*2)
+
+def df(x):
+    return (f(x + 0.0001) - f(x))/0.0001 # Definerer den deriverte
+
+def A(x):
+   return -(f(x) - df(x)*x)**2/(2*df(x)) # Definerer arealet av trekanten
+
+x = 5 # startverdi for x
+while A(x) > A(x + 0.001): # Så lenge arealet minker...
+     x = x + 0.001  # ...så øker x-verdien
+print(x) # x-verdien som gir det minste arealet skrives ut</code></pre>
+                        </div>
+                    </details>
+                </article>
+
+
+
+
+            </section>
+
+
+
+
+            </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+            <section id="del-5">
+                <h2>Eksponentiell og logistisk vekst</h2>
+
+                <article class="exercise" id="oppgave-3E1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <figure>
+                        <img src="logmod.png" style="width:68.8%" alt="Figur: logmod" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: logmod.png</figcaption>
+                    </figure>
+                    <p>Bestem et logistisk funksjonsuttrykk for grafen ovenfor.</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(y\) = \(\frac{20}{1 + 4e^{-0\text{,}2x}}\)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En enkel modell for antall millioner mennesker i Norge \(x\) år etter år 2000 er gitt ved</p>
+                    <div class="display-math">\[ F(x) = 4,5 \cdot 1,0085^x \]</div>
+                    <div class="subtask"><strong>a)</strong> Hvor mange mennesker var det i år 2000 ifølge modellen?</div>
+                    <div class="subtask"><strong>b)</strong> Med hvor mange prosent vokser folketallet hvert år ifølge modellen?</div>
+                    <p>En annen modell for folketallet i millioner \(x\) år etter år 2000 er gitt ved</p>
+                    <div class="display-math">\[ G(x) = \frac{18}{1+3e^{-0,01x}} \]</div>
+                    <div class="subtask"><strong>c)</strong> Hvor mange mennesker var det i år 2000 ifølge modellen?</div>
+                    <div class="subtask"><strong>d)</strong> Omtrent når øker folketallet mest ifølge modellen?</div>
+                    <div class="subtask"><strong>e)</strong> Hvor mange mennesker blir det etter lang tid ifølge modellen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 4,5 mill.  &emsp;  b) 0,85 %  &emsp;  c) 4,5 mill.  &emsp;  d) ca. år 2110  &emsp;  e) 18 mill.</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En gruppe reinsdyr ble satt ut på en øy. En modell for antall reinsdyr på øya etter \(t\) år er gitt ved</p>
+                    <div class="display-math">\[ R(t) = \frac{2000}{1+e^{-0,20 \cdot t}} \]</div>
+                    <div class="subtask"><strong>a)</strong> Hvor mange reinsdyr var det ved \(t\) = 0?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor mange reinsdyr er det etter lang tid?</div>
+                    <div class="subtask"><strong>c)</strong> Når endrer antall reinsdyr seg raskest?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) 1000  &emsp;  b) 2000  &emsp;  c) etter 0 år (i starten)</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+
+                    <p>En funksjon er gitt ved</p>
+                    <div class="display-math">\[ f(x) = \frac{N}{1 + a \cdot e^{- k \cdot x}} \]</div>
+                    <p>Anta at \(N>0\), \(a>0\) og \(k>0\). Bruk derivasjon for å vise at vendepunktet er i \(\left(\frac{\ln a}{k}, \frac{N}{2}\right)\).</p>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>\(f&#x27;&#x27;(x)=\frac{Nak^2e^{-kx}(ae^{-kx}-1)}{(1+ae^{-kx})^3}\). Den andrederiverte skifter fortegn når \(x=\frac{\ln a}{k}\), som gir \(y=\frac{N}{2}\).</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>Diagrammet viser hvor mange millioner kroner som ble brukt på strømming av musikk i Norge for noen utvalgte år.</p>
+                    <figure>
+                        <img src="strømming.png" style="width:62.5%" alt="Figur: strømming" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: strømming.png</figcaption>
+                    </figure>
+                    <div class="subtask"><strong>a)</strong> Anslå hvor mange millioner kroner som blir brukt på strømming av musikk etter lang tid hvis trenden fortsetter.</div>
+                    <div class="subtask"><strong>b)</strong> Lag en logistisk modell \(F\) for hvor mange millioner kroner som blir brukt på strømming i Norge \(x\) år etter 2008.</div>
+                    <div class="subtask"><strong>c)</strong> Gi en praktisk tolkning av \(F&#x27;(k)\) når \(F&#x27;&#x27;(k)\) \(=\) \(0\).</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ca. 700 mill.  &emsp;  b) \(F(x)\) = \(\frac{700}{1 + 350e^{-1\text{,}2x}}\)  &emsp;  c) størst økning, ca. 210 millioner kroner per år</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>En viruspandemi bryter ut i en landsby. Tabellen viser hvor mange som har blitt smittet \(x\) døgn etter at de første personene ble smittet.</p>
+                    <table style="border-collapse:collapse;width:100%;text-align:center">
+                        <tr><td style="border:1px solid #999;padding:.35em">Døgn</td><td style="border:1px solid #999;padding:.35em">0</td><td style="border:1px solid #999;padding:.35em">7</td><td style="border:1px solid #999;padding:.35em">14</td><td style="border:1px solid #999;padding:.35em">21</td><td style="border:1px solid #999;padding:.35em">28</td><td style="border:1px solid #999;padding:.35em">35</td><td style="border:1px solid #999;padding:.35em">42</td><td style="border:1px solid #999;padding:.35em">49</td></tr>
+                        <tr><td style="border:1px solid #999;padding:.35em">Antall</td><td style="border:1px solid #999;padding:.35em">2</td><td style="border:1px solid #999;padding:.35em">7</td><td style="border:1px solid #999;padding:.35em">18</td><td style="border:1px solid #999;padding:.35em">56</td><td style="border:1px solid #999;padding:.35em">113</td><td style="border:1px solid #999;padding:.35em">160</td><td style="border:1px solid #999;padding:.35em">197</td><td style="border:1px solid #999;padding:.35em">211</td></tr>
+                    </table>
+                    <div class="subtask"><strong>a)</strong> Tegn punktene inn i et grafikkfelt med døgn på \(x\)-aksen og antall smittede på \(y\)-aksen.</div>
+                    <div class="subtask"><strong>b)</strong> Skisser en logistisk graf som passer greit med punktene fra oppgave a), og bestem et funksjonsuttrykk \(L(x)\) som passer.</div>
+                    <div class="subtask"><strong>c)</strong> Når øker antall smittede mest ifølge modellen \(L\)? Hvor rask er da økningen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) ...  &emsp;  b) \(L(x)\) \(\approx\) \(\frac{220}{1 + 100e^{-0\text{,}13x}}\) c) ca. døgn 35, ca. 7 per døgn</p>
+                        </div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-3E7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+
+                    <p>I 1960 var folketallet på jorda 3,0 milliarder. I 2013 var folketallet 7,1 milliarder. En
+                    modell for utviklingen av folketallet er funksjonen \(f\) gitt ved</p>
+                    <div class="display-math">\[ f(t) = c \cdot e^{k \cdot t} \]</div>
+                    <p>der \(c\) og \(k\) er konstanter og tiden \(t\) er antall år etter 1960. <br></p>
+                    <div class="subtask"><strong>a)</strong> Når vil folketallet passere 10 milliarder ifølge modellen?</div>
+                    <div class="subtask"><strong>b)</strong> Hvor mange prosent stiger folketallet med hvert år ifølge modellen?</div>
+
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+                            <p>a) i 2034  &emsp;  b) 1,6 %</p>
+                        </div>
+                    </details>
+                </article>
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                document.querySelectorAll('[data-oppgave-ref]').forEach(ref => {
+                    if ('oppgave-' + ref.dataset.oppgaveRef === oppgave.id) ref.textContent = index + 1;
+                });
+            });
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>

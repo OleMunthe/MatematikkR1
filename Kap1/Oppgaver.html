@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="no">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Oppgaver – Potenser og logaritmer</title>
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+        <link rel="stylesheet" href="styleOppgaver.css">
+    </head>
+    <body>
+        <nav class="side-menu" aria-label="Innholdsfortegnelse">
+            <a href="../index.html" class="back-link">👈 Tilbake til hovedsiden</a>
+            <a href="Teori.html" class="back-link">🧐 Til teorisiden</a>
+            <strong>Innhold</strong>
+            <a href="#del-1">Potensregning</a>
+            <a href="#del-2">Funksjoner og omvendte funksjoner</a>
+            <a href="#del-3">Logaritmer</a>
+            <a href="#del-4">Logaritmeregler</a>
+            <a href="#del-5">Logaritme- og eksponentialligninger</a>
+            <a href="#del-6">Praktiske oppgaver</a>
+        </nav>
+        <main>
+            <button class="print-button" onclick="window.print()">🖨️ Skriv til PDF</button>
+            <h1>Oppgaver – Potensregning, omvendte funksjoner og logaritmer</h1>
+
+            <section id="del-1">
+                <h2>Potensregning (og andre regneregler)</h2>
+
+                <article class="exercise" id="oppgave-1A1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Plasser parenteser slik at utregningen til venstre stemmer med svaret.</p>
+                    <div class="subtask"><strong>a)</strong> \(20\) \(:\) \(5\) \(+\) \(5\) \(\cdot\) \(2\) \(=\) \(14\)</div>
+                    <div class="subtask"><strong>b)</strong> \(20\) \(:\) \(5\) \(+\) \(5\) \(\cdot\) \(2\) \(=\) \(4\)</div>
+                    <div class="subtask"><strong>c)</strong> \(20\) \(:\) \(5\) \(+\) \(5\) \(\cdot\) \(2\) \(=\) \(1\)</div>
+                    <div class="subtask"><strong>d)</strong> \(20\) \(:\) \(5\) \(+\) \(5\) \(\cdot\) \(2\) \(=\) \(18\)</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) ingen parenteser &emsp; b) 20 : (5 + 5) \(\cdot\) 2 &emsp; c) 20 : ((5 + 5) \(\cdot\) 2) &emsp; d) (20 : 5 + 5) \(\cdot\) 2</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bestem tallet \(n\) når</p>
+                    <div class="display-math">\[ 2^3 + 2^3 + 2^3 + 2^3 = 2^n \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">5</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Regn ut</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  2^{20} \cdot 2^{-18}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  \frac{3^{42}}{3^{40}}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \frac{13^6}{13^6}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \left( 3^2 \right)^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \left( 3 \cdot 2 \right)^2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; \left( \frac{28}{14} \right)^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  4^{10} \cdot 2^{-18}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  \frac{3^{42}}{9^{20}}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{i)} \;\;\;  123^0\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 4 &emsp; b) 9 &emsp; c) 1 &emsp; d) \(3^6\) = 729  &emsp; e) 36 &emsp;
+f) 8 &emsp; g) 4 &emsp; h) 9 &emsp; i) 1</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Regn ut</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  2\cdot 3^2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  -3^2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; (-3)^2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \sqrt{3^2 + 4^2}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \left( 3 + 5 \right)^2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; \left( 3 - 5 \right)^2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  \frac{13 \cdot 37}{37}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  \frac{10 + 20}{10}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{i)} \;\;\; 130\cdot \frac{5 + 7}{13}\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 18 &emsp; b) -9 &emsp; c)  9 &emsp; d) 5 &emsp; e) 64&emsp; f) 4 &emsp; g) 13 &emsp; h) 3 &emsp; i) 120</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Regn ut</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  2\cdot 3^2 + \left( 2 - 3^2 \right)^2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  5 \cdot 2^3 - 6 \cdot 2^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \left( \frac{1}{2} - 1 \right)^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \left( \frac{1}{3} - 1 \right)^2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  5^6 - \left( 5^2 \right)^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  7 \cdot 2^3 - 6 \cdot 2^3\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 67 &emsp; b) \(-\)8 &emsp; c) \(-\frac{1}{8}\) &emsp; d) \(\frac{4}{9}\) &emsp; e) 0 &emsp; f) 8</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Skriv så enkelt som mulig</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  5 \cdot a^3 - 6 \cdot a^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  5 \cdot 2^x - 6 \cdot 2^x\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \left( \frac{a}{2} - a \right)^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  2 \cdot a^6 - \left( a^2 \right)^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  2 \cdot 9^x - \left( 3^2 \right)^x\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  2 \cdot 9^x - \left( 3^x \right)^2\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(-a^3\) &emsp; b) \(-2^x\) &emsp; c) \(-\frac{a^3}{8}\) &emsp; d) \(a^6\) &emsp; e) \(9^x\) &emsp; f) \(9^x\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Regn ut</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  10^3 \cdot 10^2 + 10^4\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  \frac{10^6}{10^4 + 10^4}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \frac{10^6}{10^4 \cdot 10^4}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \frac{10^4 + 10^4}{10^6}\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 110 000 &emsp; b) 50 &emsp; c) 0,01 &emsp; d) 0,02</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Regn ut</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  2^3 \cdot 2 + 2^4\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  \frac{2^6}{2^4 + 2^4}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \frac{2^6}{2^4 \cdot 2^4}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \frac{2^4 + 2^4}{2^6}\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 32 &emsp; b) 2 &emsp; c) \(\frac{1}{4}\) &emsp; d) \(\frac{1}{2}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Sorter tallene i stigende rekkefølge, fra minst til størst.</p>
+                    <div class="display-math">\[ 2\cdot 10^{-1} \;\;\;,\;\;\; 10^{-1} \;\;\;,\;\;\; 1^{-2} \;\;\;,\;\;\; 2^{-1} \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(10^{-1}\), \(2\cdot10^{-1}\), \(2^{-1}\), \(1^{-2}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Sorter tallene i stigende rekkefølge, fra minst til størst.</p>
+                    <div class="display-math">\[ \sqrt{10} \;\;\;,\;\;\; 9^{\frac{2}{3}} \;\;\;,\;\;\; 9^{\frac{3}{2}} \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(\sqrt{10}\), \(9^{\frac{2}{3}}\), \(9^{\frac{3}{2}}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Hvilke av tallene er mindre enn 10?</p>
+                    <div class="display-math">\[\sqrt{3} \cdot \sqrt{33} \;\;\;,\;\;\;  \sqrt{3}\cdot\sqrt{50} \;\;\;,\;\;\; 3\sqrt{11} \;\;\;,\;\;\; 50\sqrt{3} \;\;\;,\;\;\; 50\sqrt{5}    \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(\sqrt{3}\cdot\sqrt{33}\) og \(3\sqrt{11}\) (begge er \(\sqrt{99}\))</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Hvilke av tallene er større enn 4?</p>
+                    <div class="display-math">\[ 2\cdot 10^{\frac{1}{3}} \;\;\;,\;\;\; \sqrt{17} \;\;\;,\;\;\; 9^{\frac{2}{3}} \;\;\;,\;\;\; 7^{\frac{2}{3}} \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(2 \cdot 10^{\frac{1}{3}}\), \(\sqrt{17}\) og \(9^{\frac{2}{3}}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Hvilket tall er størst?</p>
+                    <div class="display-math">\[ 6^{\frac{1}{6}} \;\;\;,\;\;\; 4^{\frac{1}{4}} \;\;\;,\;\;\; 3^{\frac{1}{3}} \;\;\;,\;\;\; \sqrt{2} \;\;\;,\;\;\; 1 \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(3^{\frac{1}{3}}\) (Tips til løsning: Opphøy alle tallene i 12)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Skriv så enkelt som mulig.</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \frac{x^2 - 3}{x^2 - 9} + \frac{1}{x+3} + \frac{5}{x-3}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  \frac{2x+10}{x^2 - 25} + \frac{x}{x+5} - \frac{4}{2x-10}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; \frac{x+12}{x^2 - 16} + \frac{x}{x+4} - \frac{2}{x-4}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;    \frac{x-2}{x^2 + 2x} + \frac{2}{x} + \frac{x+2}{x^2 - 2x} - \frac{3x}{x^2 - 4}\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(\frac{x+3}{x-3}\) &emsp; b) \(\frac{x}{x+5}\) &emsp; c) \(\frac{x-1}{x+4}\) &emsp; d) \(\frac{x}{x^2-4}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A15">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Skriv så enkelt som mulig.</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \frac{(a-b)^2 + 2b(a-b)}{a+b} + b\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  \frac{(a+b)^2 + b(a-b)}{a+3b}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  \frac{a\sqrt{ab^4}}{\left( \sqrt{ab} \right)^3}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \frac{a^2 \left(b^2 \right)^2}{a^{-3}b^0}\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) a &emsp; b) a &emsp; c) \(\sqrt{b}\) &emsp; d) \(a^5b^4\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler*</span>
+                    </header>
+                    <p>To tall \(x\) og \(y\) er slik at \(x \cdot y\) \(\neq\) \(0\) og \(x\) \(&lt;\) \(y\).</p>
+                    <p>Hvilken påstand er da helt sikkert sann?</p>
+                    <div class="display-math">\[
+	\text{A.} \;\;\; x + \frac{1}{10} \leq y \;\;\;\;\;\;
+	\text{B.} \;\;\; \frac{1}{x^3} &lt; \frac{1}{y^3} \;\;\;\;\;\;
+	\text{C.} \;\;\; x^2 &lt; y^2 \;\;\;\;\;\;
+	\text{D.} \;\;\; x^3 &lt; y^3 \;\;\;\;\;\;
+	\text{E.} \;\;\; \frac{1}{x} &gt; \frac{1}{y} 
+\]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">D (Tips: Prøv å finne moteksempler)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler*</span>
+                    </header>
+                    <p>Hvilket alternativ er kvadratroten av \(2^{2^{100}}\)?</p>
+                    <div class="display-math">\[
+	\text{A.} \;\;\; 2^{2^{50}} \;\;\;\;\;\;
+	\text{B.} \;\;\; 2^{100} \;\;\;\;\;\;
+	\text{C.} \;\;\; 2^{2^{99}}\;\;\;\;\;\;
+	\text{D.} \;\;\; 2^{2^{\sqrt{100}}}\;\;\;\;\;\;
+	\text{E.} \;\;\; \sqrt{2}^{\sqrt{2}^{100}}
+\]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">C</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1A18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler*</span>
+                    </header>
+                    <p>For to tall \(a\) og \(b\) gjelder \(3^a\) \(=\) \(4^b\) \(=\) \(6\).</p>
+                    <p>Bestem verdien av \((a-1)(2b-1)\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">1 (Hint: Vis/forklar at \(3^{a-1}\) = 2 og \(2^{2b-1}\) = 3)</div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-2">
+                <h2>Funksjoner og omvendte funksjoner</h2>
+
+                <article class="exercise" id="oppgave-1B1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure>
+                        <img src="omvendtefghk.png" style="width:43.8%" alt="Figur: omvendtefghk" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: omvendtefghk.png</figcaption>
+                    </figure>
+                    <div class="subtask"><strong>a)</strong> Hvilke av funksjonene ovenfor har en omvendt funksjon?</div>
+                    <div class="subtask"><strong>b)</strong> Tegn en skisse av de omvendte funksjonene.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem definisjons- og verdimengden til de omvendte funksjonene.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(g\), \(h\) og \(k\) &emsp; b) Tips: Les av punkter i starten, midten og slutten av grafene.<br>c) For \(g\): \(x\) \(\in\) [2, 5] og \(y\) \(\in\) \([4, 7]\)<br>&emsp; For \(h\): \(x\) \(\in\) \([-1, 1]\) og \(y\) \(\in\) \([-2, 4]\)<br>&emsp; For \(k\): \(x\) \(\in\) [0, 2] og \(y\) \(\in\) \([6, 12]\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure>
+                        <img src="omdelt.png" style="width:56.2%" alt="Figur: omdelt" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: omdelt.png</figcaption>
+                    </figure>
+                    <p>Hvilke av funksjonene ovenfor har en omvendt funksjon?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">de to første</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <div class="display-math">\[ f(x) = 3x \;\;\;\text{ og }\;\;\; g(x) = \frac{x}{3} \]</div>
+                    <p>Regn ut \(f(g(x))\) og \(g(f(x))\) og avgjør om \(f\) og \(g\) er omvendte funksjoner.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(x\) og \(x\), dermed er de omvendte funksjoner</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <div class="display-math">\[ f(x) = x^2 \;\;\;,\;\;\; x \leq 0 \]</div>
+                    <p>Bestem den omvendte funksjonen til \(f\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(f^{-1}(x)\) = \(-\sqrt{x}\), \(x\) \(\geq\) 0</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Gitt funksjonene</p>
+                    <div class="display-math">\[ f(x) = 2x - 3 \;\;\;\text{ og }\;\;\; g(x) = \frac{x}{2} + \frac{3}{2} \]</div>
+                    <div class="subtask"><strong>a)</strong> Tegn grafen til \(f\) og grafen til \(g\) i et koordinatsystem.</div>
+                    <div class="subtask"><strong>b)</strong> Vis at \(f\) og \(g\) er omvendte funksjoner.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) ... &emsp; b) f.eks. \(f(g(x))\) = \(g(f(x))\) = \(x\) (ha med mellomregning!)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Gitt funksjonene</p>
+                    <div class="display-math">\[ f(x) = \sqrt{x^2 + 1} \;\;\;\text{ og }\;\;\; g(x) = \sqrt{x^2 - 1} \]</div>
+                    <div class="subtask"><strong>a)</strong> Regn ut \(f(g(x))\) for å vise at \(f\) og \(g\) kan være omvendte funksjoner.</div>
+                    <div class="subtask"><strong>b)</strong> Forklar at \(f\) og \(g\) er omvendte funksjoner hvis \(D_f\) = \([0\), \(\rightarrow\rangle\).</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \(D_g\) dersom \(f\) og \(g\) skal være omvendte funksjoner.</div>
+                    <div class="subtask"><strong>d)</strong> Tegn skisser av \(f(x)\) og \(g(x)\) med definisjonsområdene fra b) og c).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(x\) &emsp; b) \(D_f\) = \(V_g\) \(\geq\) 0 &emsp; c) \(D_g\) = [1, \(\infty\rangle\) &emsp; d) ...</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Gitt funksjonen</p>
+                    <div class="display-math">\[ f(x) = 2^x \]</div>
+                    <div class="subtask"><strong>a)</strong> Lag en verditabell og tegn grafen til \(f\) når \(x\) \(\in\) \([-2, 3]\).</div>
+                    <div class="subtask"><strong>b)</strong> Tegn grafen til den omvendte funksjonen til \(f\).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) ... &emsp; b) ...</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Gitt funksjonen</p>
+                    <div class="display-math">\[ f(x) = x^2 + x - 6 \]</div>
+                    <div class="subtask"><strong>a)</strong> Tegn en skisse av grafen til \(f\).</div>
+                    <p>La definisjonsområdet til \(f\) være \(x\) \(\in\) \([a, 5]\).</p>
+                    <div class="subtask"><strong>b)</strong> Bestem \(a\) slik at definisjonsområdet til \(f\) blir størst mulig, samtidig som \(f\) har en omvendt funksjon.</div>
+                    <div class="subtask"><strong>c)</strong> Tegn en skisse av grafen til den omvendte funksjonen til \(f\) med \(a\)-verdien fra oppgave b).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) ... &emsp; b) \(-\frac{1}{2}\) &emsp; c) ...</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1B9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Andregradsfunksjoner har bare omvendte funksjoner dersom definisjonsområdet er begrenset til før eller etter topp/bunnpunktet.</p>
+                    <p>For å bestemme den omvendte funksjonen \(g(x)\) til en andregradsfunksjon \(f(x)\), kan vi bruke \(abc\)-formelen slik:</p>
+                    <div class="display-math">\[\begin{aligned}
+f(x) &amp;= ax^2 + bx + c\\
+0 &amp;= ax^2 + bx + c - f(x)\\
+x &amp;= \frac{-b \pm \sqrt{b^2 - 4a(c-f(x))}}{2a}\\
+g(x) &amp;= \frac{-b \pm \sqrt{b^2 - 4a(c-x)}}{2a}
+\end{aligned}\]</div>
+                    <p>Bestem den omvendte funksjonen til \(f\).</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  f(x) = x^2 + 2x + 1 \;\;\text{når}\;\;x&gt;-1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  f(x) = x^2 + 2x + 1 \;\;\text{når}\;\;x&lt;-1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  f(x) = x^2 - 2x - 8 \;\;\text{når}\;\;x&gt;1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  f(x) = x^2 - 2x - 8 \;\;\text{når}\;\;x&lt;1\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(g(x)\) = \(-1\) + \(\sqrt{x}\) &emsp; b) \(g(x)\) = \(-1\) \(-\) \(\sqrt{x}\)&emsp; c) \(g(x)\) = \(1\) + \(\sqrt{9 + x}\) &emsp; d) \(g(x)\) = \(1\) \(-\) \(\sqrt{9 + x}\)</div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-3">
+                <h2>Logaritmer</h2>
+
+                <article class="exercise" id="oppgave-1D1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure>
+                        <img src="10x.png" style="width:75.0%" alt="Figur: 10x" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: 10x.png</figcaption>
+                    </figure>
+                    <p>Gjør nødvendige avlesninger for å bestemme</p>
+                    <div class="math-grid">
+                        <div>a) \(10^{0,6}\)</div>
+                        <div>&emsp; b) \(10^{0\text{,}9}\)</div>
+                        <div>&emsp; c) \(10^{0\text{,}7}\)</div>
+                        <div>d) \(10^{0\text{,}4}\)</div>
+                        <div>&emsp;e) \(10^{0\text{,}3}\)</div>
+                        <div>&emsp; f) \(\log 10\)</div>
+                        <div>g) \(\log 5\)</div>
+                        <div>&emsp; h) \(\log 2\)</div>
+                        <div>&emsp; i) \(\log 20\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 4 &emsp; b) 8 &emsp; c) 5 &emsp; d) 2,5 &emsp; e) 2 &emsp; f) 1 &emsp; g) 0,7 &emsp; h) 0,3 &emsp; i) 1,3</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure>
+                        <img src="2x.png" style="width:30%" alt="Figur: 2x" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: 2x.png</figcaption>
+                    </figure>
+                    <p>Gjør nødvendige avlesninger for å bestemme</p>
+                    <div class="math-grid">
+                        <div class="math-cell">a) \(2^{0\text{,}6}\)</div>
+                        <div class="math-cell">b) \(2^{1\text{,}6}\)</div>
+                        <div class="math-cell">c) \(2^{1\text{,}8}\)</div>
+                        <div class="math-cell">d) \(2^{1}\)</div>
+                        <div class="math-cell">e) \(\log_2 1\text{,}5\)</div>
+                        <div class="math-cell">f) \(\log_2 3\)</div>
+                        <div class="math-cell">g) \(\log_2 3\text{,}5\)</div>
+                        <div class="math-cell">h) \(\log_2 2\)</div>
+                        <div class="math-cell">i) \(\log_2 16\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 1,5 &emsp; b) 3 &emsp; c) 3,5 &emsp; d) 2 &emsp; e) 0,6 &emsp; f) 1,6 &emsp; g) 1,8 &emsp; h) 1 &emsp; i) 4</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <figure>
+                        <img src="ex.png" style="width:75.0%" alt="Figur: ex" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: ex.png</figcaption>
+                    </figure>
+                    <p>Gjør nødvendige avlesninger for å bestemme</p>
+                    <div class="math-grid">
+                        <div>a) \(\ln 2\)</div>
+                        <div>&emsp; b) \(\ln 3\)</div>
+                        <div>&emsp; c) \(\ln 4\)</div>
+                        <div>d) \(\ln 5\)</div>
+                        <div>&emsp; e) \(\ln 6\)</div>
+                        <div>&emsp; f) \(\ln 12\)</div>
+                    </div>
+                    <p>Ole påstår at \(\ln\left( a \cdot b \right)\) = \(\ln a\) + \(\ln b\).</p>
+                    <p>&emsp; g) Sett \(a=2\) og \(b=3\), og bruk grafen til å undersøke om det Ole sier er riktig.<br>
+                    &emsp; \(\text{ }\)&emsp; Undersøk om det stemmer for noen andre verdier av \(a\) og \(b\)</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 0,7 &emsp; b) 1,1 &emsp; c) 1,4 &emsp; d) 1,6 &emsp; e) 1,8 &emsp; f) 2,5
+                            <br>g) \(\ln(2\cdot 3)\) = \(\ln 6\) = 1,8 = 0,7 + 1,1, og det stemmer for andre verdier også</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Figuren viser sammenhengen mellom logaritmen til et tall og vanlige tall. F.eks. ser vi at logaritmen til 5 er ca. 0,7.</p>
+                    <figure>
+                        <img src="skala.png" style="width:75.0%" alt="Figur: skala" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: skala.png</figcaption>
+                    </figure>
+                    <div class="subtask"><strong>a)</strong> Bestem logaritmen til 2, 4, 8, 20, 40 og 80.</div>
+                    <div class="subtask"><strong>b)</strong> Bestem logaritmen til 200, 400 og 800.</div>
+                    <div class="subtask"><strong>c)</strong> Lag en regel basert på oppgave a) og b).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(0\text{,}3\), \(0\text{,}6\), \(0\text{,}9\), \(1\text{,}3\), \(1\text{,}6\) og \(1\text{,}9\)  &emsp;
+                            b) \(2\text{,}3\), \(2\text{,}6\) og \(2\text{,}9\)<br>
+                            c) en ekstra null gir +1, f.eks. er \(\lg 20\) = \(\lg 2\) + 1, eller generelt: \(\log(a \cdot 10) = \log a + 1\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>På en logaritmisk skala er det samme avstand mellom 1 og 10, som det er mellom 10 og 100, osv.</p>
+                    <p>Blåhvaler blir omtrent 30 meter lange, mennesker blir omtrent 2 meter høye, insekter er ca. 1 cm lange, bakterier ca. \(10^{-5}\) meter, virus ca. \(10^{-7}\) meter, 
+                        store atomer ca. \(5 \cdot 10^{-10}\) meter
+                         og små atomer ca. \(10^{-10}\) meter.</p>
+                    <figure>
+                        <img src="skalacm.png" style="width:75.0%" alt="Figur: skalacm" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: skalacm.png</figcaption>
+                    </figure>
+                    <p>Plasser blåhvaler, mennesker, insekter, bakterier, virus og atomer på den logaritmiske skalaen ovenfor.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer"><figure>
+                        <img src="logaritmefasit.png" style="width:80.0%" alt="Figur: skalacm" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: logaritmestørrelser</figcaption>
+                    </figure></div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Figuren viser en logaritmisk tidslinje for 100 milliarder år. Universets begynnelse, The Big Bang, skjedde for ca. 14 milliarder år siden.</p>
+                    <p>Omtrent 100 000 år etter The Big Bang ble de første atomene dannet, og 300 millioner år etter The Big Bang oppsto de første stjernene.</p>
+                    <figure>
+                        <img src="Tidslinje.png" style="width:75.0%" alt="Figur: Tidslinje" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: Tidslinje.png</figcaption>
+                    </figure>
+                    <p>Plasser tidspunktene for når de første atomene og når de første stjernene ble dannet på tidslinjen.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">...</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Grafene viser en vanlig graf og en graf med logaritmisk skala for folketallet i verden mellom år \(-\)10 000 og år 2100.</p>
+                    <figure>
+                        <img src="verden.png" style="width:75.0%" alt="Figur: verden" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: verden.png</figcaption>
+                    </figure>
+                    <p>a) Bestem folketallet i år \(-\)10 000, år \(-\)2000, år 0 og år 1500.</p>
+                    <p>b) Hva er fordelen med logaritmisk skala?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) I milliarder: \(4\text{,}0\cdot 10^{-3}\), \(3\text{,}0\cdot 10^{-2}\), \(2\text{,}0\cdot 10^{-1}\) og \(5\text{,}0\cdot 10^{-1}\)
+                            <br>b) Når grafen vokser veldig raskt, er det mye enklere å lese av verdier på en logaritmisk skala.
+                        </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-1D4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Argumenter for at</p>
+                    <div class="display-math">\[ \log 1 = \log_2 1 = \ln 1 = 0 \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(10^0\) = \(2^0\) = \(e^0\) = 1</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bestem verdiene</p>
+                    <div class="math-grid">
+                        <div>a) \(\log 10\)</div>
+                        <div>&emsp; b) \(\log 10000\)</div>
+                        <div>&emsp; c) \(\log 0,001\)</div>
+                        <div>d) \(\log \frac{1}{100}\)</div>
+                        <div>&emsp;e) \(\log_2 8\)</div>
+                        <div>&emsp; f) \(\log_2 16\)</div>
+                        <div>g) \(\log_2 0,5\)</div>
+                        <div>&emsp; h) \(\log_2 \frac{1}{16}\)</div>
+                        <div>&emsp; i) \(2^{\log_2 8}\)</div>
+                        <div>j) \(e^{\ln 3}\)</div>
+                        <div>&emsp; k) \(\left( e^{\ln 3} \right)^2\)</div>
+                        <div>&emsp; l) \(10^{\log 2}\cdot 10^{\log 3}\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 1 &emsp; b) 4 &emsp; c) \(-\)3 &emsp; d) \(-\)2
+                            &emsp; e) 3 &emsp; f) 4 &emsp; g) \(-\)1 &emsp; h) \(-\)4 &emsp; i) 8 &emsp; j) 3 &emsp; k) 9 &emsp; l) 6</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bestem verdien av \(\left( \log_2 \left( \log 10\,000 \right) \right)^2\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">4</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Avgjør for hvert av uttrykkene om det er mindre enn 10.</p>
+                    <div class="display-math">\[ 5 \ln 9 \;\;\; , \;\;\; 10 \ln 3 \;\;\; , \;\;\; 10 \lg 9 \;\;\; , \;\;\; e^{\log 100} \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">
+    Mindre enn 10: \(10\lg 9\) og \(e^{\log 100}\)
+</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Skriv tallene i stigende rekkefølge</p>
+                    <div class="display-math">\[ \lg 10\;\;\;,\;\;\;\lg 2\;\;\;,\;\;\;\lg e\;\;\;,\;\;\;\ln 2\;\;\;,\;\;\;\ln 10 \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(\lg 2\), \(\lg e\), \(\ln 2\), \(\lg 10\), \(\ln 10\)</div>
+                    </details>
+                </article>
+
+                
+
+                <article class="exercise" id="oppgave-1D13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Grafen til funksjonen \(f(x)\) = \(\log_a(x)\) er vist nedenfor.</p>
+                    <figure>
+                        <img src="loga.png" style="width:67%" alt="Figur: loga" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: loga.png</figcaption>
+                    </figure>
+                    <p>Bestem \(a\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">3</div>
+                    </details>
+                </article>
+
+                            <article class="exercise" id="oppgave-1D13log5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Grafen til funksjonen \(f(x)\) er vist nedenfor.</p>
+                    <figure>
+                        <img src="log5.png" style="width:67%" alt="Figur: loga" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: loga.png</figcaption>
+                    </figure>
+                    <p>Bestem \(f(25)\) og \(f\left(0\text{,}04\right)\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">2 og \(-2\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1D14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p><em>NB: Denne oppgaven er ganske vanskelig (vanskeligere enn det man kan forvente å få på en prøve).</em></p>
+                    <p>Grafen til funksjonen \(f(x)\) er vist nedenfor.</p>
+                    <figure>
+                        <img src="logaomv.png" style="width:56.2%" alt="Figur: logaomv" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: logaomv.png</figcaption>
+                    </figure>
+                    <p>Funksjonen \(g(x)\) er den omvendte funksjonen til \(f(x)\).</p>
+                    <p>Bestem funksjonsuttrykket for \(g(x)\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(g(x)\) = 2\(^{x-1}\) + 1 (Tips: Tegn grafen til \(g(x)\) først)</div>
+                    </details>
+                </article>
+            </section>
+
+
+
+
+
+
+
+            <section id="del-4">
+                <h2>Logaritmeregler</h2>
+
+                <article class="exercise" id="oppgave-1E1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Vis at reglene nedenfor stemmer når \(n\) = 3, \(a\) = 100 og \(b\) = 100 000.</p>
+                    <div class="display-math">\[
+\log a^n = n \cdot \log a  \;\;\;,\;\;\;
+\log \left( a \cdot b \right) = \log a + \log b  \;\;\;,\;\;\;
+\log \left( \frac{a}{b} \right) = \log a - \log b 
+\]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">... (sett inn tall og bruk at \(\lg 100 = 2\), osv.)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Skriv så pent som mulig</p>
+                    <div class="math-grid">
+                        <div>a) &emsp; \(\log 100\) + \(\log\left( \frac{4}{10} \right)\) \(-\) \(\log \left( \frac{4}{1000} \right)\)</div>
+                        <div>&emsp; b) &emsp; \(\log_2 16\) \(-\) \(\log_2\left( \frac{3}{8} \right)\) + \(\log_2\left( \frac{3}{2} \right)\)</div>
+                        <div>c) &emsp; \(\log\sqrt{10}\) + \(\log\left(\frac{100}{5}\right)\) \(-\) 0,5 + \(\log 5\)</div>
+                        <div>&emsp; d) &emsp; \(\log_2 \sqrt{2 \cdot 3^3}\) + \(\log_2\left(\frac{8 \cdot 3}{3}\right)\)</div>
+                        <div>e) &emsp; \(\ln a^2\) \(-\) \(\ln \left(\frac{1}{ab^2} \right)\) + \(\ln \left( ab^3 \right)\) \(-\) 4 \(\ln a\)</div>
+                        <div>&emsp; f) &emsp; 2\(\ln \left( a^{-3} b^2 \right)\) + \(\ln 1\) \(-\) 3\(\ln \left( \frac{b}{a^2} \right)\)</div>
+                        <div>g) &emsp; 3\(\lg x\) + 2\(\lg x^2\) + \(\lg \frac{1}{x^9}\) + \(\lg 1\)</div>
+                        <div>&emsp; h) &emsp; \(\ln \sqrt{2x^3}\) + \(\frac{\ln 8x}{2}\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 4 &emsp; b) 6 &emsp; c) 2 &emsp; d) \(\frac{7}{2}\) + \(\frac{3}{2}\log_23\)
+                           &emsp; e) 5\(\ln b\) &emsp; f) \(\ln b\) &emsp; g) \(-2\lg x\) &emsp; h) \(2\ln2\) + \(2\ln x\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Skriv uttrykkene i stigende rekkefølge: \(2\ln e^3\), \(3\lg 70\) og \(e^{3\ln 2}\).</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(3\lg 70\), \(2\ln e^{3}\), \(e^{3\ln 2}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Definisjonen av \(\log\) er \(10^{\log x}\) = \(x\).</p>
+                    <div class="subtask"><strong>a)</strong> Bruk potensregneregler og definisjonen til å forklare at</div>
+                    <div class="display-math">\[ 10^{\log a + \log b} = 10^{\log a} \cdot 10^{\log b} = a \cdot b \]</div>
+                    <div class="subtask"><strong>b)</strong> Bevis regelen \(\log \left( a \cdot b \right)\) = \(\log a\) + \(\log b\).</div>
+                    <div class="subtask"><strong>c)</strong> Bevis regelen \(\log \left( \frac{a}{b} \right)\) = \(\log a\) \(-\) \(\log b\).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) ... &emsp; b) Hint: Bruk \(10^{\log(a \cdot b)} = 10^{\log a + \log b}\) og potensregler 
+                            &emsp; c) Hint: Bruk \(10^{\log a - \log b}\) = \(\frac{10^{\log a}}{10^{\log b}}\) = \(\frac{a}{b}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1E5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Avgjør i hvert tilfelle om påstanden er sann eller usann.</p>
+                    <div class="subtask"><strong>a)</strong> PÅSTAND: Hvis \(x\) \(&gt;\) \(0\) så er \((\log x)^4\) \(=\) \(4 \log x\).</div>
+                    <div class="subtask"><strong>b)</strong> PÅSTAND: \(\log x^4\) \(=\) \(4 \log x\) for alle verdier av \(x\).</div>
+                    <div class="subtask"><strong>c)</strong> PÅSTAND: \(\ln(a \cdot b)\) \(=\) \(\ln a\) \(+\) \(\ln b\) for alle verdier av \(a\) og \(b\).</div>
+                    <div class="subtask"><strong>d)</strong> PÅSTAND: Hvis \(\log a\) \(&lt;\) \(0\) så er \(a\) \(&lt;\) \(1\).</div>
+                    <div class="subtask"><strong>e)</strong> PÅSTAND: For alle \(x\) \(&gt;\) \(1\), er \(\log x\) \(&lt;\) \(\log_2 x\).</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) usann &emsp; b) usann (bare når \(x\) &gt; 0) &emsp; c) usann (bare når \(a\), \(b\) &gt; 0) &emsp; d) sann &emsp; e) sann</div>
+                    </details>
+                </article>
+            </section>
+
+            <section id="del-5">
+                <h2>Logaritme- og eksponentialligninger</h2>
+
+                <article class="exercise" id="oppgave-1F1">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bestem \(x\)-verdiene (uten mellomregning)</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  10^x = 1000\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  10^x = 0\text{,}001\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; 5\cdot 10^x = 0\text{,}5\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  2^x = 8\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  2^x = \frac{1}{8}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; 3\cdot 2^x = 12\)</div>
+                        <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  e^x = \frac{1}{e^2}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  e^x = 1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{i)} \;\;\; e^{x^2} = e^2\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 3 &emsp; b) \(-3\) &emsp; c) \(-1\) &emsp; d) 3 &emsp; e) \(-3\) &emsp; f) 2 &emsp; g) \(-2\) &emsp; h) 0 &emsp; i) \(\pm\sqrt{2}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F2">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bestem \(x\)-verdiene (uten mellomregning)</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \log x = 3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  \log x = -3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; \log x^2 = 2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \log_2 x = 3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \log_2 x = -3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; \log_2 x^2 = 2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  \ln x = 3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  \ln x = -3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{i)} \;\;\; \ln x^2 = 2\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 1000 &emsp; b) 0,001 &emsp; c) \(\pm\)10 &emsp; d) 8 &emsp; e) \(\frac{1}{8}\) &emsp; f) \(\pm\)2 &emsp; g) \(e^3\) &emsp; h) \(\frac{1}{e^3}\) &emsp; i) \(\pm e\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F3">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bestem \(x\)-verdiene dersom det finnes en løsning.</p>
+                    <p>Skriv løsningene på formen \(\log a\), \(\log_2 a\) eller \(\ln a\).</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  2^x = 3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  2^x = -3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; 2\cdot 2^x = 12\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  10^x = 3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  10^x = -3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; 5\cdot 10^x = 15\)</div>
+                        <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  e^x = 3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  e^x = -3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{i)} \;\;\; e^{x+1} = 3e\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(\log_2 3\) &emsp; b) ingen løsning &emsp; c) \(\log_2 6\) &emsp; d) \(\log 3\) &emsp; e) ingen løsning<br>f) \(\log 3\) &emsp; g) \(\ln 3\) &emsp; h) ingen løsning &emsp; i) \(\ln 3\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F4">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Løs likningene</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;   2 \log x + 10 = 24\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  2 \log x + 3 \log x = 15\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; 3 \log x - 5 \log x = \log x\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  3 \log x - 2 \log x = \log 100\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\; 3 \log x - 5 \log x = \log 10\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; 2 \log x - 3 \log x = \log 100\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(10^7\) &emsp; b) 1000 &emsp; c) 1 &emsp; d) 100 &emsp; e) \(\frac{1}{\sqrt{10}}\) &emsp; f) 0,01</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F5">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Løs likningene</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\; \log\left( x + 2 \right) = \log 5\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  2 \log\left(x + 10\right) = 6\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; \log\left( 8x - 10 \right)- \log\left( x + 4 \right) = \log\left( x - 1 \right)\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \log\left( x^2 + x \right) = \log\left( x + 3 \right) + \log 2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;   \log\left( x^2 + 3x \right) = \log\left( x + 3 \right) + \log 2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; 2 \log\left(x - 2 \right) = \log 1\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 3 &emsp; b) 990 &emsp; c) 2 eller 3 &emsp; d) \(-2\) eller 3 &emsp; e) 2 &emsp; f) 3</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F6">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Løs likningene</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  \log x^2 - \log x = 6\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  \left( \log x \right)^2 - \log x = 6\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; \log_2 x^2 - \log_2 x = 0\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  \left( \log_2 x \right)^2 - \log_2 x = 0\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  \ln x^2 - \ln x = 6\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  \left( \ln x \right)^2 - \ln x = 6\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(10^6\) &emsp; b) 1000 eller 0,01 &emsp; c) 1 &emsp; d) 1 eller 2 &emsp; e) \(e^6\) &emsp; f) \(e^3\) eller \(\frac{1}{e^2}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F7">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Løs likningene</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  2\cdot 2^x + 1 = 5\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  2^{x^2 - 1} = 8\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; 3 \cdot 2^{x^2+2x} = 24\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  2\cdot e^x + 1 = 5\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  e^{x^2 - 1} = e^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; 3 \cdot e^{x^2+2x} = 3e^3\)</div>
+                        <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  2\cdot 10^x + 1 = 5\)</div>
+                        <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  10^{x^2 - 1} = 1000\)</div>
+                        <div class="math-cell">\(\displaystyle \text{i)} \;\;\; 3 \cdot 10^{x^2+2x} = 3000\)</div>
+                        <div class="math-cell">\(\displaystyle \text{j)} \;\;\;  2\cdot 4^x + 1 = 5\)</div>
+                        <div class="math-cell">\(\displaystyle \text{k)} \;\;\;  4^{x^2 - 1} = 64\)</div>
+                        <div class="math-cell">\(\displaystyle \text{l)} \;\;\; 3 \cdot 4^{x^2+x} = 48\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 1 &emsp; b) \(\pm2\) &emsp; c) \(-3\) eller 1&emsp; d) \(\ln 2\) &emsp; e) \(\pm 2\) &emsp; f) \(-3\) eller 1<br>g) \(\log 2\) &emsp; h) \(\pm2\) &emsp; i) \(-3\) eller 1 &emsp; j) \(\frac{1}{2}\) &emsp; k) \(\pm2\) &emsp; l) \(-2\) eller 1</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F8">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Løs likningene</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\; 2x - 1 = 7\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  x^2 - 2x = 0\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; x^2 - x = 2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  2^x - 1 = 7\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;   4^x - 2\cdot2^x = 0\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; 4^x - 2^x = 2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  3^x - 1 = 7\)</div>
+                        <div class="math-cell">\(\displaystyle \text{h)} \;\;\;   9^x - 2\cdot3^x = 0\)</div>
+                        <div class="math-cell">\(\displaystyle \text{i)} \;\;\; 9^x - 3^x = 2\)</div>
+                        <div class="math-cell">\(\displaystyle \text{j)} \;\;\;  e^x - 1 = 7\)</div>
+                        <div class="math-cell">\(\displaystyle \text{k)} \;\;\;  e^{2x} - 2\cdot e^x = 0\)</div>
+                        <div class="math-cell">\(\displaystyle \text{l)} \;\;\; e^{2x} - e^x = 2\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 4 &emsp; b) 0 eller 2 &emsp; c) \(-1\) eller 2 &emsp; d) 3 &emsp; e) 1 &emsp; f) 1<br>g) \(\log_3 8\) = \(\frac{\ln 8}{\ln 3}\) &emsp; h) \(\log_3 2\) = \(\frac{\ln 2}{\ln 3}\) &emsp; i)  \(\log_3 2\) = \(\frac{\ln 2}{\ln 3}\) &emsp; j) \(\ln 8\) &emsp; k) \(\ln 2\) &emsp; l) \(\ln 2\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F9">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Løs likningene</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;   x - \frac{2}{x} = 1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  2^x - \frac{2}{2^x} = 1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\; 100^x + 10 = 11\cdot 10^x\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  e^{2x} - e^x - 6 = 0\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;   e^x -2e^{-x} - 1 = 0\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\; e^{2x} + 7e^x = 8\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(-1\) eller 2 &emsp; b) 1 &emsp; c) 0 eller 1 &emsp; d) \(\ln 3\) &emsp; e) \(\ln 2\) &emsp; f) 0</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F10">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Vis at \(x\) \(=\) \(-1\), \(x\) \(=\) \(1\) og \(x\) \(=\) \(3\) er løsninger av likningen</p>
+                    <div class="display-math">\[ x^3 - 3x^2 - x + 3 = 0 \]</div>
+                    <p>og bruk resultatet til å løse likningen</p>
+                    <div class="display-math">\[ e^{3x} - 3e^{2x} - e^x + 3 = 0 \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">sett inn \(-1\), 1 og 3 &emsp; 0 eller \(\ln 3\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F11">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Løs likningen</p>
+                    <div class="display-math">\[ 5^5 \cdot \left( \frac{x}{5} \right)^{\log x} = x^{\log x} \]</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">100 000 (Hint: Ta log på begge sider)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F12">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Bestem den omvendte funksjonen til \(f\).</p>
+                    <div class="math-grid">
+                        <div class="math-cell">\(\displaystyle \text{a)} \;\;\;  f(x) = 2x + 1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{b)} \;\;\;  f(x) = 2e^x + 1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{c)} \;\;\;  f(x) = 2\ln(x) + 1\)</div>
+                        <div class="math-cell">\(\displaystyle \text{d)} \;\;\;  f(x) = 2\sqrt{x + 1}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{e)} \;\;\;  f(x) = 2e^{x+1}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{f)} \;\;\;  f(x) = 2\ln(x + 1)\)</div>
+                        <div class="math-cell">\(\displaystyle \text{g)} \;\;\;  f(x) = \sqrt{2x + 1}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{h)} \;\;\;  f(x) = e^{2x+1}\)</div>
+                        <div class="math-cell">\(\displaystyle \text{i)} \;\;\;  f(x) = \ln(2x + 1)\)</div>
+                    </div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(f^{-1}\) = \(\frac{x-1}{2}\) &emsp; b) \(f^{-1}\) = \(\ln\left(\frac{x-1}{2}\right)\) &emsp; c) \(f^{-1}\) = \(e^{\frac{x-1}{2}}\)<br>d) \(f^{-1}\) = \(\frac{x^2}{4} - 1\) &emsp; e) \(f^{-1}\) = \(\ln\left(\frac{x}{2}\right) - 1\) &emsp; f) \(f^{-1}\) = \(e^{\frac{x}{2}} - 1\)<br>g) \(f^{-1}\) = \(\frac{x^2 - 1}{2}\) &emsp; h) \(f^{-1}\) = \(\frac{\ln x - 1}{2}\) &emsp; i) \(f^{-1}\) = \(\frac{e^x - 1}{2}\)</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F13">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Argumenter for at likningen</p>
+                    <div class="display-math">\[ 2 \log\left(x - 2 \right) = 0 \]</div>
+                    <p>har én løsning mens likningen</p>
+                    <div class="display-math">\[ \log\left(x - 2 \right)^2 = 0 \]</div>
+                    <p>har to løsninger.</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">*forklaring...* \(\log 1\) = 0 og \(\log (\pm 1)^2\) = 0</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F14">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Uten hjelpemidler</span>
+                    </header>
+                    <p>Gitt funksjonene</p>
+                    <div class="display-math">\[ f(x) = e^{1-x^2} \;\;\;\text{ og }\;\;\; g(x) = \sqrt{1 - \ln(x)} \]</div>
+                    <div class="subtask"><strong>a)</strong> Regn ut \(f(g(x))\) for å vise at \(f\) og \(g\) kan være omvendte funksjoner.</div>
+                    <div class="subtask"><strong>b)</strong> Forklar at \(D_g\) = \(\langle\)0, \(e\)] dersom \(f\) og \(g\) skal være omvendte funksjoner.</div>
+                    <div class="subtask"><strong>c)</strong> Bestem \(D_f\) dersom \(f\) og \(g\) skal være omvendte funksjoner.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(f(g(x))\) = \(e^{1-\sqrt{1-\ln x}^2}\) = \(e^{\ln x}\) = \(x\)<br>b) \(x\) \(\leq\) \(e\), hvis ikke blir det et negativt tall i kvadratrota<br>c) \(D_f\) = [0, \(\infty\rangle\) (siden \(g(x)\) \(\geq\) 0 må \(D_f\) \(\geq\) 0)</div>
+                    </details>
+                </article>
+</section>
+
+
+
+
+
+
+
+
+<section id="del-6">
+                <h2>Praktiske oppgaver</h2>
+<article class="exercise" id="oppgave-1F16ballslipp">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure>
+                        <img src="ballslipp.png" style="width:20.0%" alt="Figur: ball slippes" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: ballslipp.png</figcaption>
+                    </figure>
+                    <p>En ball slippes fra ro fra en høy bygning.</p>
+                    <p>Etter \(t\) sekunder er farten, målt i meter per sekund, til ballen
+                  \(v(t) = 3 - 3 \cdot e^{-k \cdot t} \)
+                  hvor \(k\) er en konstant.</p>
+                    <div class="subtask"><strong>a)</strong> Hvor stor er farten etter lang tid?</div>
+                    <p>Etter 0,5 sekunder er farten til ballen 2,4 m/s.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem verdien til \(k\).</div>
+                    <div class="subtask"><strong>c)</strong> Lag en formel for tiden som funksjon av farten.</div>
+                    <div class="subtask"><strong>d)</strong> Bruk formelen i c) for å bestemme når farten er 2,6 m/s.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 3 m/s &emsp; b) 3,2189 &emsp; c) \(t(v) = \frac{\ln\left(\frac{3}{3-v}\right)}{k}\) &emsp;  d) 0,63 s</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F16satellitt">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure>
+                        <img src="satellitt.png" style="width:20.0%" alt="Figur: satellitt rundt jorda" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: satellitt.png</figcaption>
+                    </figure>
+                    <p>For en satellitt som går i sirkelbanen rundt jorda, er rundetiden \(T\) avhengig av avstanden \(x\) til jorda. </p>
+                    <p>Sammenhengen er gitt ved</p>
+                    <div class="display-math">\[ T(x) = \frac{\left( 6400 + x \right)^{\frac{3}{2}}}{3\text{,}6\cdot 10^5} \]</div>
+                    <p>hvor tiden \(T\) måles i timer og høyden \(x\) måles i km.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem den omvendte funksjonen til \(T(x)\).</div>
+                    <p>Månen bruker ca. 27 døgn (ca. 650 timer) på en runde rundt jorda.</p>
+                    <div class="subtask"><strong>b)</strong> Bestem avstanden til månen.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) \(x(T) = \left(T \cdot 3\text{,}6 \cdot 10^5\right)^{\frac{2}{3}} - 6400\) &emsp; b) 373 332 km <br>
+                        (Egentlig går månen i en ellipsebane, hvor avstanden varier mellom 363 000 km og 405 000 km) </div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-1F16lufttrykk">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure>
+                        <img src="lufttrykk.jpg" style="width:30.0%" alt="Figur: illustrasjon til oppgaven" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: lufttrykk.jpg</figcaption>
+                    </figure>
+                    <p>Lufttrykket \(P\) avtar med høyden \(h\) over havet. For å bestemme høyde har treningsklokker en trykkmåler som regner om lufttrykk til høyde.</p>
+                    <p>Sammenhengen mellom lufttrykk og høyde er gitt ved</p>
+                    <div class="display-math">\[ h = 44300 \cdot \left( 1 - \left(\frac{P}{P_0}\right)^{\frac{1}{5}} \right) \]</div>
+                    <p>hvor høyden \(h\) måles i meter og lufttrykket \(P\) måles i hPa. Ved havnivået er \(h = 0\) og \(P_0 = 1013\) hPa.</p>
+                    <div class="subtask"><strong>a)</strong> Hva er høyden når lufttrykket er 900 hPa?</div>
+                    <div class="subtask"><strong>b)</strong> Bestem den omvendte funksjonen til funksjonen \(h\).</div>
+                    <div class="subtask"><strong>c)</strong> Bruk formelen i b) for å bestemme lufttrykket 1500 meter over havet.</div>
+                    <div class="subtask"><strong>d)</strong> Hva er den maksimale høyden sammenhengen mellom \(h\) og \(P\) kan gjelde for?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 1036 m &emsp; b) \(P = P_0 \cdot \left(  1- \frac{h}{44300} \right)^5\) &emsp; c) 853 hPa &emsp;  d) Matematisk øvre grense: 44 300 m</div>
+                    </details>
+                </article>
+
+
+                <article class="exercise" id="oppgave-1F17">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Ved havoverflaten er lufttrykket 1013 hPa. I en litt forenklet modell for lufttrykk, sier vi at
+                        lufttrykket avtar eksponentielt når vi beveger oss oppover, på en slik måte at det halveres for hver 5. kilometer.</p>
+                    <p>Hva er lufttrykket 1 km over havet?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">\(1013 \cdot 0\text{,}5^{\frac{1}{5}}\) = 882 hPa</div>
+                    </details>
+                </article>
+
+
+
+                <article class="exercise" id="oppgave-1F16">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure>
+                        <img src="børns.png" style="width:25.0%" alt="Figur: børns" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: børns.png</figcaption>
+                    </figure>
+                    <p>Mr. Børns har en klump med 100 mg av en radioaktiv poloniumisotop. Etter \(t\) minutter er mengden polonium, målt i mg, gitt ved</p>
+                    <div class="display-math">\[ P = 100 \cdot 0\text{,}794^{t} \]</div>
+                    <div class="subtask"><strong>a)</strong> Hvor mye polonium har han etter 5 minutter?</div>
+                    <div class="subtask"><strong>b)</strong> Bestem en omvendt funksjon for \(P\).</div>
+                    <div class="subtask"><strong>c)</strong> Hvor lang tid tar det før han bare har 50 mg med polonium?</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 32 mg &emsp; b) \(t = \frac{\ln\left( \frac{P}{100} \right)}{\ln 0\text{,}794}\) &emsp; c) 3,0 min.</div>
+                    </details>
+                </article>
+
+
+
+                <article class="exercise" id="oppgave-1F18">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En bufferløsning kan bestå av en svak syre og dens korresponderende base. Surheten, altså pH-verdien, er en funksjon av forholdet \(x\) mellom base- og syrekonsentrasjonen,</p>
+                    <div class="display-math">\[  pH = pK_a + \log x \]</div>
+                    <p>\(pK_a\) er en konstant som avhenger av hvilken syre vi har.</p>
+                    <p>For eddiksyre er \(pK_a\) \(=\) 4,8.</p>
+                    <p>Hva er forholdet mellom base- og syrekonsentrasjonen i en eddiksyre-bufferløsning hvor \(pH\)-verdien er 5,2?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">2,5</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F19">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <figure>
+                        <img src="kameraNam.png" style="width:15%" alt="Figur: kameraNam" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: kameraNam.png</figcaption>
+                    </figure>
+                    <p>Når du bruker blitsen på et fotokamera, vil batteriet lade den opp igjen. Ladningen \(Q\) i blitsen \(t\) sekunder etter at den går av, er gitt ved</p>
+                    <div class="display-math">\[ Q = Q_0 \left( 1 - e^{-2\text{,}3t} \right) \]</div>
+                    <p>Her er \(Q_0\) den maksimale ladningen i blitsen.</p>
+                                        <p>Hvor lang tid tar det før blitsen har fått 90 prosent av den maksimale ladningen? 
+(Tips: Du kan sette \(Q_0\) = 100 %)</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">1,0 sekund</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F20">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Ifølge Newtons avkjølingslov vil temperaturen \(T\) til et objekt etter \(t\) minutter være
+gitt ved</p>
+                    <div class="display-math">\[ \ln \left( T - T_0 \right) = - k\cdot t + r \]</div>
+                    <p>hvor \(T_0\) er romtemperaturen, og der \(k\) og \(r\) er konstanter.</p>
+                    <p>I et rom med temperatur 22\(^\text{o}\)C setter vi en kopp med kaffe. Når \(t\) \(=\) \(0\) er temperaturen i kaffen 82\(^\text{o}\)C. Etter 2 minutter er temperaturen 66\(^\text{o}\)C.</p>
+                    <p>Hvor lang tid tar det før temperaturen i kaffen er mindre enn 40\(^\text{o}\)C?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">7,8 min.</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F21">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>En kanne med is-te blir tatt ut av kjøleskapet. Temperaturen \(T\), målt i grader celsius, til is-teen er etter \(t\) minutter gitt ved uttrykket</p>
+                    <div class="display-math">\[ T = T_0 - C \cdot e^{-k\cdot t} \]</div>
+                    <p>hvor \(T_0\) er temperaturen til omgivelsene, og der \(C\) og \(k\) er konstanter.</p>
+                    <p>Vi tenker oss at temperaturen til omgivelsene er 25\(^{\text{ o}}\)C, temperaturen til isteen er 10\(^{\text{ o}}\)C til å begynne med og 15\(^{\text{ o}}\)C etter 20 minutter.</p>
+                    <p>Hvor lang tid tar det før temperaturen er over 20\(^{\text{ o}}\)C?</p>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">54 min.</div>
+                    </details>
+                </article>
+
+                <article class="exercise" id="oppgave-1F22">
+                    <header>
+                        <h3>Oppgave</h3>
+                        <span class="aid">Med kalkulator</span>
+                    </header>
+                    <p>Sammenhengen mellom lydstyrken \(L\) dB og lydintensiteten \(I\) W/m\(^2\) er</p>
+                    <div class="display-math">\[ L = 120 + 10 \cdot \log I \]</div>
+                    <p>Menneskets øre har en smertegrense for lydstyrke som ligger omkring 130 dB.</p>
+                    <div class="subtask"><strong>a)</strong> Bestem lydintensiteten når lydstyrken er 130 dB.</div>
+                    <div class="subtask"><strong>b)</strong> Lydstyrken øker med 2 dB; Hvor mange prosent øker lydintensiteten?</div>
+                    <p>Dersom effekten til lyden som sendes ut fra en lydkilde er \(E\) , vil lydintensiteten \(I\) på en avstand \(r\) (målt i m) fra denne lydkilden være</p>
+                    <div class="display-math">\[ I = \frac{E}{4 \pi r^2} \]</div>
+                    <p>Lydstyrken fra et fly er 140 dB dersom du er 50 m fra flyet.</p>
+                    <figure>
+                        <img src="f16.png" style="width:30%" alt="Figur: f16" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+                        <figcaption hidden>Figur mangler: f16.png</figcaption>
+                    </figure>
+                    <div class="subtask"><strong>c)</strong> Bestem avstanden til dette flyet der lydstyrken er 130 dB.</div>
+                    <details class="screen-answer">
+                        <summary>Fasit</summary>
+                        <div class="answer">a) 10 W/m\(^2\) &emsp; b) 58,5 % &emsp; c) 158 meter (\(50\sqrt{10}\) meter)</div>
+                    </details>
+                </article>
+            </section>
+
+            <section class="print-answers" id="fasit">
+                <h2>Fasit</h2>
+            </section>
+        </main>
+        <script>
+            // Nummerer oppgavene og bygg utskriftsfasiten fra samme kilde.
+            // Kjøres ved innlasting, før MathJax behandler formlene.
+            const fasit = document.getElementById('fasit');
+            document.querySelectorAll('article.exercise').forEach((oppgave, index) => {
+                const nummer = index + 1;
+                const overskrift = oppgave.querySelector('header h3');
+                if (overskrift) overskrift.textContent = `Oppgave ${nummer}`;
+                const svar = oppgave.querySelector('.screen-answer .answer');
+                const rad = document.createElement('div');
+                rad.className = 'print-answer';
+                const etikett = document.createElement('strong');
+                etikett.textContent = nummer;
+                const innhold = document.createElement('div');
+                if (svar) innhold.innerHTML = svar.innerHTML;
+                else innhold.textContent = 'Ingen fasit oppgitt.';
+                rad.append(etikett, innhold);
+                fasit.append(rad);
+            });
+        </script>
+    </body>
+</html>
